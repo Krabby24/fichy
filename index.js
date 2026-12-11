@@ -66,6 +66,92 @@ function getServerMessage(language, key) {
   return SERVER_MESSAGES[normalizedLanguage][key];
 }
 
+const MIN_NUMERIC_QUESTIONS = 2;
+
+function needsNumericQuestion(round, totalRounds, history) {
+  const numericCount = history.filter(item => item.answerType === 'number').length;
+  const numericNeeded = MIN_NUMERIC_QUESTIONS - numericCount;
+  return numericNeeded > 0 && totalRounds - round + 1 <= numericNeeded;
+}
+
+function normalizeQuestionText(text) {
+  return text.toLowerCase().normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();
+}
+
+const FALLBACK_QUESTIONS = [
+  {
+    category: 'science', answerType: 'number', answer: '206',
+    it: ['Quante ossa ha in genere lo scheletro umano adulto?', 'Nei neonati le ossa sono più numerose perché alcune si fondono durante la crescita.'],
+    en: ['How many bones are typically in the adult human skeleton?', 'Babies have more bones because some fuse together as they grow.']
+  },
+  {
+    category: 'music', answerType: 'number', answer: '88',
+    it: ['Quanti tasti ha un pianoforte moderno standard?', 'Un pianoforte standard ha 52 tasti bianchi e 36 neri.'],
+    en: ['How many keys does a standard modern piano have?', 'A standard piano has 52 white keys and 36 black keys.']
+  },
+  {
+    category: 'geography', answerType: 'name', answer: 'Wellington',
+    it: ['Qual è la capitale della Nuova Zelanda?', 'La capitale si trova all’estremità meridionale dell’Isola del Nord.'],
+    en: ['What is the capital of New Zealand?', 'The capital is at the southern end of the North Island.']
+  },
+  {
+    category: 'sport', answerType: 'name', answer: 'Tennis',
+    it: ['In quale sport si usa il termine “love” per indicare un punteggio di zero?', 'Nel tennis la parola “love” indica zero punti.'],
+    en: ['In which sport does “love” mean a score of zero?', 'In tennis, “love” means zero points.']
+  },
+  {
+    category: 'brands', answerType: 'name', answer: 'Leone',
+    it: ['Quale animale compare sul logo della Peugeot?', 'Il leone è l’emblema della casa automobilistica.'],
+    en: ['Which animal appears on the Peugeot logo?', 'The lion is the carmaker’s emblem.', 'Lion']
+  },
+  {
+    category: 'culture', answerType: 'name', answer: 'Bruxelles',
+    it: ['Quale città ospita il quartier generale della NATO?', 'La sede dell’Alleanza Atlantica si trova in Belgio.'],
+    en: ['Which city hosts NATO headquarters?', 'The alliance’s headquarters are in Belgium.', 'Brussels']
+  }
+];
+
+function getFallbackQuestion(language, round, totalRounds, history) {
+  const lang = normalizeLanguage(language);
+  const requireNumeric = needsNumericQuestion(round, totalRounds, history);
+  const previous = new Set(history.map(item => normalizeQuestionText(item.question)));
+  const categories = new Set(history.map(item => item.category));
+  const recent = new Set(globalUsedQuestions[lang].map(normalizeQuestionText));
+
+  const eligible = FALLBACK_QUESTIONS
+    .filter(item => !requireNumeric || item.answerType === 'number')
+    .map(item => {
+      const [question, hint, answer = item.answer] = item[lang];
+      return { question, hint, answer, category: item.category, answerType: item.answerType };
+    });
+  const unused = eligible.filter(item => !previous.has(normalizeQuestionText(item.question)));
+  const unusedNames = unused.filter(item => item.answerType === 'name');
+  const preferred = unusedNames.length > 0 ? unusedNames : unused;
+
+  return preferred.find(item => !recent.has(normalizeQuestionText(item.question)) && !categories.has(item.category))
+    || preferred.find(item => !recent.has(normalizeQuestionText(item.question)))
+    || preferred.find(item => !categories.has(item.category))
+    || preferred[0]
+    || eligible[0];
+}
+
+function rememberQuestion(room, question) {
+  room.questionHistory.push({
+    question: question.question,
+    category: question.category,
+    answerType: question.answerType
+  });
+
+  const questionBuffer = globalUsedQuestions[normalizeLanguage(room.language)];
+  questionBuffer.push(question.question);
+  if (questionBuffer.length > QUESTION_BUFFER_SIZE) {
+    questionBuffer.shift();
+  }
+}
+
 async function generateQuestion(language = 'it', gameContext = {}) {
   const normalizedLanguage = normalizeLanguage(language);
   const languageName = normalizedLanguage === 'en' ? 'inglese' : 'italiano';
@@ -78,22 +164,18 @@ async function generateQuestion(language = 'it', gameContext = {}) {
   } = gameContext;
 
   const usedStr = usedQuestions.length > 0
-    ? `NON ripetere queste domande già usate: ${usedQuestions.join('; ')}. `
+    ? `NON ripetere queste domande già usate, nemmeno riformulandole: ${usedQuestions.join('; ')}. `
     : '';
 
   const usedCategories = history.map(item => item.category);
   const numericCount = history.filter(item => item.answerType === 'number').length;
-  const remainingRounds = totalRounds - round + 1;
+  const requireNumeric = needsNumericQuestion(round, totalRounds, history);
 
-  let numericRule;
-
-  if (numericCount >= 2) {
-    numericRule = 'La risposta NON deve essere numerica.';
-  } else if (numericCount === 0 && remainingRounds <= 2) {
-    numericRule = 'La risposta DEVE essere numerica: una data, un anno o una quantità.';
-  } else {
-    numericRule = 'La risposta può essere numerica oppure un nome. Nell’intera partita devono esserci almeno 1 e massimo 2 risposte numeriche.';
-  }
+  const numericRule = requireNumeric
+    ? 'La risposta DEVE essere un numero intero: un anno o una quantità.'
+    : numericCount >= MIN_NUMERIC_QUESTIONS
+      ? 'Preferisci una risposta non numerica: la partita ha già raggiunto la quota di numeriche.'
+      : 'La risposta può essere un nome o un numero intero. La partita deve includere almeno due risposte numeriche.';
 
   const gameHistory = history.length > 0
     ? `
@@ -117,10 +199,10 @@ Round attuale: ${round}/${totalRounds}.
 Domanda, risposta e hint devono essere interamente in ${languageName}.
 
 OBIETTIVO PRINCIPALE:
-Anche chi NON conosce la risposta deve riuscire a inventare subito diverse risposte false credibili con cui ingannare gli altri.
+Anche chi NON conosce la risposta deve riuscire a inventare subito diverse risposte false credibili su cui gli altri sarebbero disposti a puntare fiches.
 
 REGOLA FONDAMENTALE:
-Se un giocatore medio che non conosce la risposta non riuscirebbe a pensare rapidamente ad almeno 3-5 risposte plausibili, scegli un'altra domanda.
+Se un giocatore medio che non conosce la risposta non riuscirebbe a pensare rapidamente ad almeno 3 risposte false credibili, scegli un'altra domanda.
 
 La domanda deve essere breve, semplice e immediatamente comprensibile.
 
@@ -135,41 +217,44 @@ EVITA:
 - argomenti specialistici, oscuri o troppo specifici;
 - curiosità arbitrarie che chi non conosce può solo indovinare a caso;
 - dettagli, retroscena e spiegazioni narrative nella domanda;
-- parole, traduzioni, etimologie o indizi che suggeriscono direttamente la risposta;
+- la risposta o una sua variante nella domanda, anche se compare in una traduzione, un soprannome o un nome composto;
+- indizi o associazioni che fanno emergere una sola risposta anche per chi ignora il fatto;
 - formulazioni lunghe;
 - fatti controversi, ambigui o con più risposte corrette.
 
 Non raccontare la curiosità nella domanda.
 La domanda deve contenere SOLO ciò che serve per capire cosa viene chiesto.
-I dettagli interessanti appartengono all'hint.
+I dettagli interessanti appartengono all'hint. Conserva però il riferimento che rende la risposta unica: la scena precisa, la versione o l'evento (per esempio brevetto o primo utilizzo). La risposta deve soddisfare esattamente il legame chiesto.
 
 Prima di scegliere la domanda chiediti:
 1. Chi non sa la risposta può bluffare facilmente?
 2. La risposta non è ovvia?
 3. La domanda è breve?
-4. La domanda non suggerisce la risposta?
-Se una risposta è NO, genera mentalmente un'altra domanda.
+4. Anche senza conoscere il fatto, chi vota potrebbe credere a più di un bluff?
+5. La domanda identifica una sola risposta corretta?
+Se una risposta è NO, scegli un'altra domanda. Scarta anche riformulazioni dello stesso fatto già chiesto.
 
 ${gameHistory}
 
 VARIETÀ NUMERICA:
 ${numericRule}
+Per anni e quantità, scegli fatti familiari che diano un riferimento per inventare numeri credibili. Varia tra anni e quantità quando possibile.
 
 ESEMPI GIUSTI:
-"Quale paese possiede il maggior numero di isole al mondo?"
-"Quale paese ha più piramidi antiche al mondo?"
+Prendi questi esempi come modelli di struttura e non riutilizzare i relativi fatti:
 "Quale azienda automobilistica diede a un suo modello il nome di una tempesta atlantica?"
 "In quale anno fu inviato il primo SMS?"
+"Quanti tasti ha un pianoforte moderno standard?"
 
 ESEMPI DA EVITARE:
 "Quale paese ha inventato la pizza moderna?"
 → troppo ovvia.
 
-"Quale paese ha dato il nome al cioccolato 'swiss'?"
-→ la risposta è suggerita dalla domanda.
+"Quale animale dà il nome ai Chicago Bulls?"
+→ basta tradurre il nome, anche senza sapere nulla di basket.
 
-"Quale famoso romanzo fu scritto da Bram Stoker, che non visitò mai la Transilvania?"
-→ la risposta è praticamente regalata.
+"Quale oggetto da cucina fu inventato dopo che Percy Spencer notò gli effetti delle microonde?"
+→ la domanda anticipa il nome dell'oggetto; sposta il retroscena nell'hint.
 
 RISPOSTA:
 Deve essere un nome breve oppure un numero puro.
@@ -224,7 +309,7 @@ Rispondi esclusivamente con JSON valido:
             },
             answerType: {
               type: 'string',
-              enum: ['name', 'number']
+              enum: requireNumeric ? ['number'] : ['name', 'number']
             }
           },
           required: [
@@ -244,7 +329,21 @@ Rispondi esclusivamente con JSON valido:
     throw new Error(`OpenAI question generation failed: ${response.status}`);
   }
 
-  return JSON.parse(response.output_text);
+  const question = JSON.parse(response.output_text);
+  const isIntegerAnswer = /^\d+$/.test(question.answer.trim());
+
+  if ((question.answerType === 'number') !== isIntegerAnswer ||
+      (requireNumeric && !isIntegerAnswer)) {
+    throw new Error('Question answer does not match the required answer type');
+  }
+
+  const questionKey = normalizeQuestionText(question.question);
+  if (!questionKey || usedQuestions.some(item => normalizeQuestionText(item) === questionKey) ||
+      history.some(item => normalizeQuestionText(item.question) === questionKey)) {
+    throw new Error('Question is empty or already used');
+  }
+
+  return question;
 }
 
 const STARTING_FICHES = 20;
@@ -578,76 +677,39 @@ async function startRound(code) {
 
   io.to(code).emit('roundStarting', { round: room.round, total: ROUNDS_PER_GAME });
 
+  const history = room.questionHistory;
+  let question;
+
   try {
-    const q = await generateQuestion(room.language, {
+    question = await generateQuestion(room.language, {
       round: room.round,
       totalRounds: ROUNDS_PER_GAME,
-      history: room.questionHistory || []
+      history
     });
-    room.currentQuestion = q;
-    room.questionHistory.push({
-      question: q.question,
-      category: q.category,
-      answerType: q.answerType
-    });
-    // Add to the language-specific global sliding window — remove oldest if over limit
-    const questionBuffer = globalUsedQuestions[normalizeLanguage(room.language)];
-    questionBuffer.push(q.question);
-
-    if (questionBuffer.length > QUESTION_BUFFER_SIZE) {
-      questionBuffer.shift();
-    }
-
-    io.to(code).emit('questionReady', {
-      round: room.round,
-      total: ROUNDS_PER_GAME,
-      question: q.question,
-      timeLimit: ANSWER_TIME
-    });
-
-    room.timer = setTimeout(() => {
-      // Fill missing answers
-      Object.keys(room.players).forEach(pid => {
-        if (!room.answers[pid]) room.answers[pid] = '???';
-      });
-      startBetting(code);
-    }, ANSWER_TIME * 1000);
-
   } catch (e) {
     console.error('Question generation failed:', e);
-    // Fallback question
-    if (normalizeLanguage(room.language) === 'en') {
-      room.currentQuestion = {
-        question: 'How many bones are in the adult human body?',
-        answer: '206',
-        hint: 'Babies have around 270 bones, but some fuse together as they grow.'
-      };
-    } else {
-      room.currentQuestion = {
-        question: 'Quante ossa ha il corpo umano adulto?',
-        answer: '206',
-        hint: 'I neonati ne hanno circa 270, poi alcune si fondono.'
-      };
-    }
-    room.questionHistory.push({
-      question: room.currentQuestion.question,
-      category: 'science',
-      answerType: 'number'
-    });
-
-    io.to(code).emit('questionReady', {
-      round: room.round,
-      total: ROUNDS_PER_GAME,
-      question: room.currentQuestion.question,
-      timeLimit: ANSWER_TIME
-    });
-    room.timer = setTimeout(() => {
-      Object.keys(room.players).forEach(pid => {
-        if (!room.answers[pid]) room.answers[pid] = '???';
-      });
-      startBetting(code);
-    }, ANSWER_TIME * 1000);
+    question = getFallbackQuestion(room.language, room.round, ROUNDS_PER_GAME, history);
   }
+
+  // The room can be deleted while generation is in progress.
+  if (rooms[code] !== room) return;
+
+  room.currentQuestion = question;
+  rememberQuestion(room, question);
+
+  io.to(code).emit('questionReady', {
+    round: room.round,
+    total: ROUNDS_PER_GAME,
+    question: question.question,
+    timeLimit: ANSWER_TIME
+  });
+
+  room.timer = setTimeout(() => {
+    Object.keys(room.players).forEach(pid => {
+      if (!room.answers[pid]) room.answers[pid] = '???';
+    });
+    startBetting(code);
+  }, ANSWER_TIME * 1000);
 }
 
 function startBetting(code) {
