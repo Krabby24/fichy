@@ -112,81 +112,22 @@ Round attuale: ${round}/${totalRounds}.
 È la prima domanda: scegli liberamente la categoria.
 `;
 
-  const prompt = `${usedStr}Genera UNA sola domanda trivia in ${languageName} per Fichy, un gioco tra amici basato sul bluff.
+  const prompt = `${usedStr}Genera una sola domanda per Fichy, un gioco di bluff tra amici. Scrivi domanda, risposta e hint in ${languageName}.
 
-Domanda, risposta e hint devono essere interamente in ${languageName}.
+Chi non sa la risposta deve poter inventare una bugia convincente su cui gli altri punterebbero fiches. Prima di scegliere la domanda, verifica che un giocatore medio possa pensare in pochi secondi ad almeno tre risposte false credibili, senza conoscenze specialistiche. Non mostrarle nell'output.
 
-OBIETTIVO PRINCIPALE:
-Anche chi NON conosce la risposta deve riuscire a inventare subito diverse risposte false credibili con cui ingannare gli altri.
+Scegli un fatto poco noto su un tema familiare. Scarta la domanda se la formulazione suggerisce la soluzione o se un'associazione ovvia rende una risposta nettamente più credibile delle altre. Per anni e quantità, scegli casi in cui i giocatori abbiano un riferimento per inventare numeri verosimili.
 
-REGOLA FONDAMENTALE:
-Se un giocatore medio che non conosce la risposta non riuscirebbe a pensare rapidamente ad almeno 3-5 risposte plausibili, scegli un'altra domanda.
+Scrivi una domanda breve, con una sola risposta difendibile. Verifica che la risposta soddisfi esattamente il legame richiesto dalla domanda. Aggiungi un dettaglio solo se serve a escludere altre risposte corrette. Se non sei sicuro del fatto, scegli un'altra domanda.
 
-La domanda deve essere breve, semplice e immediatamente comprensibile.
-
-PREFERISCI:
-- argomenti familiari: paesi, città, aziende, marchi, sport, cinema, musica, cibo, animali, oggetti comuni, personaggi famosi, spazio e cultura generale;
-- fatti non ovvi dentro argomenti conosciuti da tutti;
-- domande in cui molte risposte diverse sembrano plausibili;
-- risposte che sorprendono senza richiedere conoscenze specialistiche.
-
-EVITA:
-- risposte banalissime o di dominio comune;
-- argomenti specialistici, oscuri o troppo specifici;
-- curiosità arbitrarie che chi non conosce può solo indovinare a caso;
-- dettagli, retroscena e spiegazioni narrative nella domanda;
-- parole, traduzioni, etimologie o indizi che suggeriscono direttamente la risposta;
-- formulazioni lunghe;
-- fatti controversi, ambigui o con più risposte corrette.
-
-Non raccontare la curiosità nella domanda.
-La domanda deve contenere SOLO ciò che serve per capire cosa viene chiesto.
-I dettagli interessanti appartengono all'hint.
-
-Prima di scegliere la domanda chiediti:
-1. Chi non sa la risposta può bluffare facilmente?
-2. La risposta non è ovvia?
-3. La domanda è breve?
-4. La domanda non suggerisce la risposta?
-Se una risposta è NO, genera mentalmente un'altra domanda.
-
+Evita anche domande che riformulano un fatto già usato.
 ${gameHistory}
+Varietà numerica: ${numericRule}
 
-VARIETÀ NUMERICA:
-${numericRule}
+La risposta deve essere un nome breve o un numero senza unità. L'hint è una frase breve che spiega perché la risposta è corretta.
 
-ESEMPI GIUSTI:
-"Quale paese possiede il maggior numero di isole al mondo?"
-"Quale paese ha più piramidi antiche al mondo?"
-"Quale azienda automobilistica diede a un suo modello il nome di una tempesta atlantica?"
-"In quale anno fu inviato il primo SMS?"
-
-ESEMPI DA EVITARE:
-"Quale paese ha inventato la pizza moderna?"
-→ troppo ovvia.
-
-"Quale paese ha dato il nome al cioccolato 'swiss'?"
-→ la risposta è suggerita dalla domanda.
-
-"Quale famoso romanzo fu scritto da Bram Stoker, che non visitò mai la Transilvania?"
-→ la risposta è praticamente regalata.
-
-RISPOSTA:
-Deve essere un nome breve oppure un numero puro.
-Se numerica, NON includere unità di misura.
-
-HINT:
-Una sola frase breve che spiega la risposta o aggiunge il dettaglio curioso escluso dalla domanda.
-
-CATEGORIA:
-Scegli UNA sola categoria tra:
-geography, history, sport, cinema, music, technology, brands, food, science, nature, space, everyday, culture.
-
-answerType deve essere:
-"name" oppure "number".
-
-Rispondi esclusivamente con JSON valido:
-{"question":"...","answer":"...","hint":"...","category":"...","answerType":"..."}`;
+Scegli una categoria tra: geography, history, sport, cinema, music, technology, brands, food, science, nature, space, everyday, culture.
+Rispondi solo con JSON valido: {"question":"...","answer":"...","hint":"...","category":"...","answerType":"name oppure number"}. Per answerType usa esattamente "name" o "number".`;
 
   const response = await openai.responses.create({
     model: 'gpt-5.6-luna',
