@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env*
+candidates.json
+*.log
+*.png
+.DS_Store

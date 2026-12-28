@@ -1,16 +1,22 @@
 {
-  "name": "fichy-server",
-  "version": "1.0.0",
-  "main": "index.js",
+  "name": "fichy-beta",
+  "version": "1.0.0-beta.1",
+  "private": true,
   "scripts": {
+    "build": "node build.js",
     "start": "node index.js",
-    "dev": "nodemon index.js"
+    "test": "node --test test/*.test.js",
+    "simulate": "node scripts/simulate.js",
+    "staging": "node scripts/staging.js"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "socket.io": "^4.7.2",
-    "cors": "^2.8.5",
-    "@anthropic-ai/sdk": "^0.24.0",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "qrcode": "1.5.4",
+    "esbuild": "^0.25.0",
     "openai": "^6.0.0"
   }
 }

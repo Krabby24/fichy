@@ -1,0 +1,129 @@
+.brand img {
+  vertical-align: -5px;
+}
+.invite,
+.utility {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.utility {
+  position: absolute;
+  top: 8px;
+  right: max(12px, calc((100vw - 1100px) / 2));
+  z-index: 3;
+}
+.table-header {
+  padding-right: clamp(170px, 19vw, 230px);
+}
+.table-home .table-header {
+  padding-right: 135px;
+}
+.utility button {
+  font-size: 0.77rem;
+  min-height: 44px;
+}
+.invite {
+  margin: 18px 0;
+}
+.invite img {
+  border-radius: 16px;
+}
+.invite > div {
+  display: grid;
+  gap: 6px;
+  max-width: 100%;
+}
+.invite p,
+.prizes p {
+  overflow-wrap: anywhere;
+}
+.prizes {
+  margin: 20px auto;
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: var(--ink-on-table);
+}
+.prizes p:last-of-type {
+  margin-bottom: 8px;
+}
+.bet-selection {
+  flex-basis: 100%;
+  font-weight: 700;
+  color: var(--action-primary);
+  overflow-wrap: anywhere;
+}
+.bet-tray {
+  position: sticky;
+  bottom: max(4px, env(safe-area-inset-bottom));
+  background: #0e3027;
+  z-index: 6;
+  border: 1px solid var(--line);
+  box-shadow: 0 -8px 26px #0e302782;
+}
+.answer-tile {
+  scroll-margin-bottom: 210px;
+}
+.toast {
+  z-index: 100;
+}
+@media (max-width: 680px) {
+  .table-header {
+    padding-right: 112px;
+    gap: 6px;
+  }
+  .table-home .table-header {
+    padding-right: 120px;
+  }
+  .table-header:has(+ .table-body .lobby-grid) {
+    padding-right: 175px;
+  }
+  .table-label {
+    font-size: 11px;
+  }
+  .table-home .brand {
+    font-size: 1.26rem;
+  }
+  .brand img {
+    width: 23px;
+    height: 23px;
+  }
+  .utility {
+    gap: 4px;
+    right: 9px;
+  }
+  .utility button {
+    padding: 7px 9px;
+  }
+  .bet-tray {
+    gap: 6px;
+    padding: 8px;
+  }
+  .bet-tray .button {
+    padding: 7px;
+    font-size: 0.73rem;
+  }
+  .bet-selection {
+    font-size: 0.86rem;
+  }
+  .bet-tray .chip-row {
+    margin: auto;
+  }
+}
+@media (max-width: 360px) {
+  .table-home .brand img {
+    display: none;
+  }
+  .table-home .table-header {
+    padding-right: 100px;
+    padding-left: 9px;
+  }
+}
+@media (max-height: 460px) {
+  .bet-tray {
+    position: static;
+  }
+}

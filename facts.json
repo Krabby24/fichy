@@ -1,0 +1,3041 @@
+{
+ "geography": {
+  "source": "https://www.cia.gov/the-world-factbook/field/capital/",
+  "kind": "name",
+  "rows": [
+   [
+    "geography-Nuova Zelanda/New Zealand",
+    "Paese: Nuova Zelanda. Qual è la capitale?",
+    "What is the capital of New Zealand?",
+    "Wellington",
+    "Wellington",
+    "Nuova Zelanda · Wellington",
+    "New Zealand · Wellington"
+   ],
+   [
+    "geography-Canada",
+    "Paese: Canada. Qual è la capitale?",
+    "What is the capital of Canada?",
+    "Ottawa",
+    "Ottawa",
+    "Canada · Ottawa",
+    "Canada · Ottawa"
+   ],
+   [
+    "geography-Australia",
+    "Paese: Australia. Qual è la capitale?",
+    "What is the capital of Australia?",
+    "Canberra",
+    "Canberra",
+    "Australia · Canberra",
+    "Australia · Canberra"
+   ],
+   [
+    "geography-Brasile/Brazil",
+    "Paese: Brasile. Qual è la capitale?",
+    "What is the capital of Brazil?",
+    "Brasilia",
+    "Brasília",
+    "Brasile · Brasilia",
+    "Brazil · Brasília"
+   ],
+   [
+    "geography-Turchia/Turkey",
+    "Paese: Turchia. Qual è la capitale?",
+    "What is the capital of Turkey?",
+    "Ankara",
+    "Ankara",
+    "Turchia · Ankara",
+    "Turkey · Ankara"
+   ],
+   [
+    "geography-Marocco/Morocco",
+    "Paese: Marocco. Qual è la capitale?",
+    "What is the capital of Morocco?",
+    "Rabat",
+    "Rabat",
+    "Marocco · Rabat",
+    "Morocco · Rabat"
+   ],
+   [
+    "geography-Islanda/Iceland",
+    "Paese: Islanda. Qual è la capitale?",
+    "What is the capital of Iceland?",
+    "Reykjavík",
+    "Reykjavík",
+    "Islanda · Reykjavík",
+    "Iceland · Reykjavík"
+   ],
+   [
+    "geography-Finlandia/Finland",
+    "Paese: Finlandia. Qual è la capitale?",
+    "What is the capital of Finland?",
+    "Helsinki",
+    "Helsinki",
+    "Finlandia · Helsinki",
+    "Finland · Helsinki"
+   ],
+   [
+    "geography-Norvegia/Norway",
+    "Paese: Norvegia. Qual è la capitale?",
+    "What is the capital of Norway?",
+    "Oslo",
+    "Oslo",
+    "Norvegia · Oslo",
+    "Norway · Oslo"
+   ],
+   [
+    "geography-Svezia/Sweden",
+    "Paese: Svezia. Qual è la capitale?",
+    "What is the capital of Sweden?",
+    "Stoccolma",
+    "Stockholm",
+    "Svezia · Stoccolma",
+    "Sweden · Stockholm"
+   ],
+   [
+    "geography-Argentina",
+    "Paese: Argentina. Qual è la capitale?",
+    "What is the capital of Argentina?",
+    "Buenos Aires",
+    "Buenos Aires",
+    "Argentina · Buenos Aires",
+    "Argentina · Buenos Aires"
+   ],
+   [
+    "geography-Perù/Peru",
+    "Paese: Perù. Qual è la capitale?",
+    "What is the capital of Peru?",
+    "Lima",
+    "Lima",
+    "Perù · Lima",
+    "Peru · Lima"
+   ],
+   [
+    "geography-Cile/Chile",
+    "Paese: Cile. Qual è la capitale?",
+    "What is the capital of Chile?",
+    "Santiago",
+    "Santiago",
+    "Cile · Santiago",
+    "Chile · Santiago"
+   ],
+   [
+    "geography-Colombia",
+    "Paese: Colombia. Qual è la capitale?",
+    "What is the capital of Colombia?",
+    "Bogotá",
+    "Bogotá",
+    "Colombia · Bogotá",
+    "Colombia · Bogotá"
+   ],
+   [
+    "geography-Uruguay",
+    "Paese: Uruguay. Qual è la capitale?",
+    "What is the capital of Uruguay?",
+    "Montevideo",
+    "Montevideo",
+    "Uruguay · Montevideo",
+    "Uruguay · Montevideo"
+   ],
+   [
+    "geography-Vietnam",
+    "Paese: Vietnam. Qual è la capitale?",
+    "What is the capital of Vietnam?",
+    "Hanoi",
+    "Hanoi",
+    "Vietnam · Hanoi",
+    "Vietnam · Hanoi"
+   ],
+   [
+    "geography-Thailandia/Thailand",
+    "Paese: Thailandia. Qual è la capitale?",
+    "What is the capital of Thailand?",
+    "Bangkok",
+    "Bangkok",
+    "Thailandia · Bangkok",
+    "Thailand · Bangkok"
+   ],
+   [
+    "geography-Corea del Sud/South Korea",
+    "Paese: Corea del Sud. Qual è la capitale?",
+    "What is the capital of South Korea?",
+    "Seul",
+    "Seoul",
+    "Corea del Sud · Seul",
+    "South Korea · Seoul"
+   ],
+   [
+    "geography-India",
+    "Paese: India. Qual è la capitale?",
+    "What is the capital of India?",
+    "Nuova Delhi",
+    "New Delhi",
+    "India · Nuova Delhi",
+    "India · New Delhi"
+   ],
+   [
+    "geography-Pakistan",
+    "Paese: Pakistan. Qual è la capitale?",
+    "What is the capital of Pakistan?",
+    "Islamabad",
+    "Islamabad",
+    "Pakistan · Islamabad",
+    "Pakistan · Islamabad"
+   ],
+   [
+    "geography-Egitto/Egypt",
+    "Paese: Egitto. Qual è la capitale?",
+    "What is the capital of Egypt?",
+    "Il Cairo",
+    "Cairo",
+    "Egitto · Il Cairo",
+    "Egypt · Cairo"
+   ],
+   [
+    "geography-Kenya",
+    "Paese: Kenya. Qual è la capitale?",
+    "What is the capital of Kenya?",
+    "Nairobi",
+    "Nairobi",
+    "Kenya · Nairobi",
+    "Kenya · Nairobi"
+   ],
+   [
+    "geography-Nigeria",
+    "Paese: Nigeria. Qual è la capitale?",
+    "What is the capital of Nigeria?",
+    "Abuja",
+    "Abuja",
+    "Nigeria · Abuja",
+    "Nigeria · Abuja"
+   ],
+   [
+    "geography-Croazia/Croatia",
+    "Paese: Croazia. Qual è la capitale?",
+    "What is the capital of Croatia?",
+    "Zagabria",
+    "Zagreb",
+    "Croazia · Zagabria",
+    "Croatia · Zagreb"
+   ],
+   [
+    "geography-Slovenia",
+    "Paese: Slovenia. Qual è la capitale?",
+    "What is the capital of Slovenia?",
+    "Lubiana",
+    "Ljubljana",
+    "Slovenia · Lubiana",
+    "Slovenia · Ljubljana"
+   ],
+   [
+    "geography-Slovacchia/Slovakia",
+    "Paese: Slovacchia. Qual è la capitale?",
+    "What is the capital of Slovakia?",
+    "Bratislava",
+    "Bratislava",
+    "Slovacchia · Bratislava",
+    "Slovakia · Bratislava"
+   ],
+   [
+    "geography-Estonia",
+    "Paese: Estonia. Qual è la capitale?",
+    "What is the capital of Estonia?",
+    "Tallinn",
+    "Tallinn",
+    "Estonia · Tallinn",
+    "Estonia · Tallinn"
+   ],
+   [
+    "geography-Lettonia/Latvia",
+    "Paese: Lettonia. Qual è la capitale?",
+    "What is the capital of Latvia?",
+    "Riga",
+    "Riga",
+    "Lettonia · Riga",
+    "Latvia · Riga"
+   ],
+   [
+    "geography-Lituania/Lithuania",
+    "Paese: Lituania. Qual è la capitale?",
+    "What is the capital of Lithuania?",
+    "Vilnius",
+    "Vilnius",
+    "Lituania · Vilnius",
+    "Lithuania · Vilnius"
+   ],
+   [
+    "geography-Bulgaria",
+    "Paese: Bulgaria. Qual è la capitale?",
+    "What is the capital of Bulgaria?",
+    "Sofia",
+    "Sofia",
+    "Bulgaria · Sofia",
+    "Bulgaria · Sofia"
+   ],
+   [
+    "geography-Romania",
+    "Paese: Romania. Qual è la capitale?",
+    "What is the capital of Romania?",
+    "Bucarest",
+    "Bucharest",
+    "Romania · Bucarest",
+    "Romania · Bucharest"
+   ],
+   [
+    "geography-Serbia",
+    "Paese: Serbia. Qual è la capitale?",
+    "What is the capital of Serbia?",
+    "Belgrado",
+    "Belgrade",
+    "Serbia · Belgrado",
+    "Serbia · Belgrade"
+   ],
+   [
+    "geography-Austria",
+    "Paese: Austria. Qual è la capitale?",
+    "What is the capital of Austria?",
+    "Vienna",
+    "Vienna",
+    "Austria · Vienna",
+    "Austria · Vienna"
+   ],
+   [
+    "geography-Ungheria/Hungary",
+    "Paese: Ungheria. Qual è la capitale?",
+    "What is the capital of Hungary?",
+    "Budapest",
+    "Budapest",
+    "Ungheria · Budapest",
+    "Hungary · Budapest"
+   ],
+   [
+    "geography-Irlanda/Ireland",
+    "Paese: Irlanda. Qual è la capitale?",
+    "What is the capital of Ireland?",
+    "Dublino",
+    "Dublin",
+    "Irlanda · Dublino",
+    "Ireland · Dublin"
+   ],
+   [
+    "geography-Belgio/Belgium",
+    "Paese: Belgio. Qual è la capitale?",
+    "What is the capital of Belgium?",
+    "Bruxelles",
+    "Brussels",
+    "Belgio · Bruxelles",
+    "Belgium · Brussels"
+   ],
+   [
+    "geography-Portogallo/Portugal",
+    "Paese: Portogallo. Qual è la capitale?",
+    "What is the capital of Portugal?",
+    "Lisbona",
+    "Lisbon",
+    "Portogallo · Lisbona",
+    "Portugal · Lisbon"
+   ],
+   [
+    "geography-Polonia/Poland",
+    "Paese: Polonia. Qual è la capitale?",
+    "What is the capital of Poland?",
+    "Varsavia",
+    "Warsaw",
+    "Polonia · Varsavia",
+    "Poland · Warsaw"
+   ],
+   [
+    "geography-Cuba",
+    "Paese: Cuba. Qual è la capitale?",
+    "What is the capital of Cuba?",
+    "L’Avana",
+    "Havana",
+    "Cuba · L’Avana",
+    "Cuba · Havana"
+   ],
+   [
+    "geography-Giamaica/Jamaica",
+    "Paese: Giamaica. Qual è la capitale?",
+    "What is the capital of Jamaica?",
+    "Kingston",
+    "Kingston",
+    "Giamaica · Kingston",
+    "Jamaica · Kingston"
+   ],
+   [
+    "geography-Venezuela",
+    "Paese: Venezuela. Qual è la capitale?",
+    "What is the capital of Venezuela?",
+    "Caracas",
+    "Caracas",
+    "Venezuela · Caracas",
+    "Venezuela · Caracas"
+   ],
+   [
+    "geography-Costa Rica",
+    "Paese: Costa Rica. Qual è la capitale?",
+    "What is the capital of Costa Rica?",
+    "San José",
+    "San José",
+    "Costa Rica · San José",
+    "Costa Rica · San José"
+   ],
+   [
+    "geography-Ecuador",
+    "Paese: Ecuador. Qual è la capitale?",
+    "What is the capital of Ecuador?",
+    "Quito",
+    "Quito",
+    "Ecuador · Quito",
+    "Ecuador · Quito"
+   ],
+   [
+    "geography-Paraguay",
+    "Paese: Paraguay. Qual è la capitale?",
+    "What is the capital of Paraguay?",
+    "Asunción",
+    "Asunción",
+    "Paraguay · Asunción",
+    "Paraguay · Asunción"
+   ],
+   [
+    "geography-Filippine/Philippines",
+    "Paese: Filippine. Qual è la capitale?",
+    "What is the capital of Philippines?",
+    "Manila",
+    "Manila",
+    "Filippine · Manila",
+    "Philippines · Manila"
+   ],
+   [
+    "geography-Nepal",
+    "Paese: Nepal. Qual è la capitale?",
+    "What is the capital of Nepal?",
+    "Kathmandu",
+    "Kathmandu",
+    "Nepal · Kathmandu",
+    "Nepal · Kathmandu"
+   ],
+   [
+    "geography-Messico/Mexico",
+    "Paese: Messico. Qual è la capitale?",
+    "What is the capital of Mexico?",
+    "Città del Messico",
+    "Mexico City",
+    "Messico · Città del Messico",
+    "Mexico · Mexico City"
+   ],
+   [
+    "geography-Danimarca/Denmark",
+    "Paese: Danimarca. Qual è la capitale?",
+    "What is the capital of Denmark?",
+    "Copenaghen",
+    "Copenhagen",
+    "Danimarca · Copenaghen",
+    "Denmark · Copenhagen"
+   ]
+  ]
+ },
+ "olympics": {
+  "source": "https://www.olympedia.org/editions/results",
+  "kind": "name",
+  "rows": [
+   [
+    "olympics-1900",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1900?",
+    "Which city hosted the 1900 Summer Olympics?",
+    "Parigi",
+    "Paris",
+    "1900 · Parigi",
+    "1900 · Paris"
+   ],
+   [
+    "olympics-1904",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1904?",
+    "Which city hosted the 1904 Summer Olympics?",
+    "St. Louis",
+    "St. Louis",
+    "1904 · St. Louis",
+    "1904 · St. Louis"
+   ],
+   [
+    "olympics-1908",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1908?",
+    "Which city hosted the 1908 Summer Olympics?",
+    "Londra",
+    "London",
+    "1908 · Londra",
+    "1908 · London"
+   ],
+   [
+    "olympics-1912",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1912?",
+    "Which city hosted the 1912 Summer Olympics?",
+    "Stoccolma",
+    "Stockholm",
+    "1912 · Stoccolma",
+    "1912 · Stockholm"
+   ],
+   [
+    "olympics-1920",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1920?",
+    "Which city hosted the 1920 Summer Olympics?",
+    "Anversa",
+    "Antwerp",
+    "1920 · Anversa",
+    "1920 · Antwerp"
+   ],
+   [
+    "olympics-1924",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1924?",
+    "Which city hosted the 1924 Summer Olympics?",
+    "Parigi",
+    "Paris",
+    "1924 · Parigi",
+    "1924 · Paris"
+   ],
+   [
+    "olympics-1928",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1928?",
+    "Which city hosted the 1928 Summer Olympics?",
+    "Amsterdam",
+    "Amsterdam",
+    "1928 · Amsterdam",
+    "1928 · Amsterdam"
+   ],
+   [
+    "olympics-1932",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1932?",
+    "Which city hosted the 1932 Summer Olympics?",
+    "Los Angeles",
+    "Los Angeles",
+    "1932 · Los Angeles",
+    "1932 · Los Angeles"
+   ],
+   [
+    "olympics-1936",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1936?",
+    "Which city hosted the 1936 Summer Olympics?",
+    "Berlino",
+    "Berlin",
+    "1936 · Berlino",
+    "1936 · Berlin"
+   ],
+   [
+    "olympics-1948",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1948?",
+    "Which city hosted the 1948 Summer Olympics?",
+    "Londra",
+    "London",
+    "1948 · Londra",
+    "1948 · London"
+   ],
+   [
+    "olympics-1952",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1952?",
+    "Which city hosted the 1952 Summer Olympics?",
+    "Helsinki",
+    "Helsinki",
+    "1952 · Helsinki",
+    "1952 · Helsinki"
+   ],
+   [
+    "olympics-1960",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1960?",
+    "Which city hosted the 1960 Summer Olympics?",
+    "Roma",
+    "Rome",
+    "1960 · Roma",
+    "1960 · Rome"
+   ],
+   [
+    "olympics-1964",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1964?",
+    "Which city hosted the 1964 Summer Olympics?",
+    "Tokyo",
+    "Tokyo",
+    "1964 · Tokyo",
+    "1964 · Tokyo"
+   ],
+   [
+    "olympics-1968",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1968?",
+    "Which city hosted the 1968 Summer Olympics?",
+    "Città del Messico",
+    "Mexico City",
+    "1968 · Città del Messico",
+    "1968 · Mexico City"
+   ],
+   [
+    "olympics-1972",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1972?",
+    "Which city hosted the 1972 Summer Olympics?",
+    "Monaco di Baviera",
+    "Munich",
+    "1972 · Monaco di Baviera",
+    "1972 · Munich"
+   ],
+   [
+    "olympics-1976",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1976?",
+    "Which city hosted the 1976 Summer Olympics?",
+    "Montréal",
+    "Montréal",
+    "1976 · Montréal",
+    "1976 · Montréal"
+   ],
+   [
+    "olympics-1980",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1980?",
+    "Which city hosted the 1980 Summer Olympics?",
+    "Mosca",
+    "Moscow",
+    "1980 · Mosca",
+    "1980 · Moscow"
+   ],
+   [
+    "olympics-1984",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1984?",
+    "Which city hosted the 1984 Summer Olympics?",
+    "Los Angeles",
+    "Los Angeles",
+    "1984 · Los Angeles",
+    "1984 · Los Angeles"
+   ],
+   [
+    "olympics-1988",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1988?",
+    "Which city hosted the 1988 Summer Olympics?",
+    "Seul",
+    "Seoul",
+    "1988 · Seul",
+    "1988 · Seoul"
+   ],
+   [
+    "olympics-1992",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1992?",
+    "Which city hosted the 1992 Summer Olympics?",
+    "Barcellona",
+    "Barcelona",
+    "1992 · Barcellona",
+    "1992 · Barcelona"
+   ],
+   [
+    "olympics-1996",
+    "Quale città ha ospitato i Giochi olimpici estivi del 1996?",
+    "Which city hosted the 1996 Summer Olympics?",
+    "Atlanta",
+    "Atlanta",
+    "1996 · Atlanta",
+    "1996 · Atlanta"
+   ],
+   [
+    "olympics-2000",
+    "Quale città ha ospitato i Giochi olimpici estivi del 2000?",
+    "Which city hosted the 2000 Summer Olympics?",
+    "Sydney",
+    "Sydney",
+    "2000 · Sydney",
+    "2000 · Sydney"
+   ],
+   [
+    "olympics-2004",
+    "Quale città ha ospitato i Giochi olimpici estivi del 2004?",
+    "Which city hosted the 2004 Summer Olympics?",
+    "Atene",
+    "Athens",
+    "2004 · Atene",
+    "2004 · Athens"
+   ],
+   [
+    "olympics-2008",
+    "Quale città ha ospitato i Giochi olimpici estivi del 2008?",
+    "Which city hosted the 2008 Summer Olympics?",
+    "Pechino",
+    "Beijing",
+    "2008 · Pechino",
+    "2008 · Beijing"
+   ],
+   [
+    "olympics-2012",
+    "Quale città ha ospitato i Giochi olimpici estivi del 2012?",
+    "Which city hosted the 2012 Summer Olympics?",
+    "Londra",
+    "London",
+    "2012 · Londra",
+    "2012 · London"
+   ],
+   [
+    "olympics-2016",
+    "Quale città ha ospitato i Giochi olimpici estivi del 2016?",
+    "Which city hosted the 2016 Summer Olympics?",
+    "Rio de Janeiro",
+    "Rio de Janeiro",
+    "2016 · Rio de Janeiro",
+    "2016 · Rio de Janeiro"
+   ],
+   [
+    "olympics-2020",
+    "Quale città ha ospitato i Giochi olimpici estivi del 2020?",
+    "Which city hosted the 2020 Summer Olympics?",
+    "Tokyo",
+    "Tokyo",
+    "Edizione disputata nel 2021.",
+    "The event took place in 2021."
+   ],
+   [
+    "olympics-2024",
+    "Quale città ha ospitato i Giochi olimpici estivi del 2024?",
+    "Which city hosted the 2024 Summer Olympics?",
+    "Parigi",
+    "Paris",
+    "2024 · Parigi",
+    "2024 · Paris"
+   ]
+  ]
+ },
+ "football": {
+  "source": "https://www.fifa.com/en/tournaments/mens/worldcup",
+  "kind": "name",
+  "rows": [
+   [
+    "football-1930",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1930?",
+    "Which country won the 1930 men’s FIFA World Cup?",
+    "Uruguay",
+    "Uruguay",
+    "1930 · Uruguay",
+    "1930 · Uruguay"
+   ],
+   [
+    "football-1934",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1934?",
+    "Which country won the 1934 men’s FIFA World Cup?",
+    "Italia",
+    "Italy",
+    "1934 · Italia",
+    "1934 · Italy"
+   ],
+   [
+    "football-1938",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1938?",
+    "Which country won the 1938 men’s FIFA World Cup?",
+    "Italia",
+    "Italy",
+    "1938 · Italia",
+    "1938 · Italy"
+   ],
+   [
+    "football-1950",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1950?",
+    "Which country won the 1950 men’s FIFA World Cup?",
+    "Uruguay",
+    "Uruguay",
+    "1950 · Uruguay",
+    "1950 · Uruguay"
+   ],
+   [
+    "football-1954",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1954?",
+    "Which country won the 1954 men’s FIFA World Cup?",
+    "Germania Ovest",
+    "West Germany",
+    "1954 · Germania Ovest",
+    "1954 · West Germany"
+   ],
+   [
+    "football-1958",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1958?",
+    "Which country won the 1958 men’s FIFA World Cup?",
+    "Brasile",
+    "Brazil",
+    "1958 · Brasile",
+    "1958 · Brazil"
+   ],
+   [
+    "football-1962",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1962?",
+    "Which country won the 1962 men’s FIFA World Cup?",
+    "Brasile",
+    "Brazil",
+    "1962 · Brasile",
+    "1962 · Brazil"
+   ],
+   [
+    "football-1966",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1966?",
+    "Which country won the 1966 men’s FIFA World Cup?",
+    "Inghilterra",
+    "England",
+    "1966 · Inghilterra",
+    "1966 · England"
+   ],
+   [
+    "football-1970",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1970?",
+    "Which country won the 1970 men’s FIFA World Cup?",
+    "Brasile",
+    "Brazil",
+    "1970 · Brasile",
+    "1970 · Brazil"
+   ],
+   [
+    "football-1974",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1974?",
+    "Which country won the 1974 men’s FIFA World Cup?",
+    "Germania Ovest",
+    "West Germany",
+    "1974 · Germania Ovest",
+    "1974 · West Germany"
+   ],
+   [
+    "football-1978",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1978?",
+    "Which country won the 1978 men’s FIFA World Cup?",
+    "Argentina",
+    "Argentina",
+    "1978 · Argentina",
+    "1978 · Argentina"
+   ],
+   [
+    "football-1982",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1982?",
+    "Which country won the 1982 men’s FIFA World Cup?",
+    "Italia",
+    "Italy",
+    "1982 · Italia",
+    "1982 · Italy"
+   ],
+   [
+    "football-1986",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1986?",
+    "Which country won the 1986 men’s FIFA World Cup?",
+    "Argentina",
+    "Argentina",
+    "1986 · Argentina",
+    "1986 · Argentina"
+   ],
+   [
+    "football-1990",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1990?",
+    "Which country won the 1990 men’s FIFA World Cup?",
+    "Germania Ovest",
+    "West Germany",
+    "1990 · Germania Ovest",
+    "1990 · West Germany"
+   ],
+   [
+    "football-1994",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1994?",
+    "Which country won the 1994 men’s FIFA World Cup?",
+    "Brasile",
+    "Brazil",
+    "1994 · Brasile",
+    "1994 · Brazil"
+   ],
+   [
+    "football-1998",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 1998?",
+    "Which country won the 1998 men’s FIFA World Cup?",
+    "Francia",
+    "France",
+    "1998 · Francia",
+    "1998 · France"
+   ],
+   [
+    "football-2002",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 2002?",
+    "Which country won the 2002 men’s FIFA World Cup?",
+    "Brasile",
+    "Brazil",
+    "2002 · Brasile",
+    "2002 · Brazil"
+   ],
+   [
+    "football-2006",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 2006?",
+    "Which country won the 2006 men’s FIFA World Cup?",
+    "Italia",
+    "Italy",
+    "2006 · Italia",
+    "2006 · Italy"
+   ],
+   [
+    "football-2010",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 2010?",
+    "Which country won the 2010 men’s FIFA World Cup?",
+    "Spagna",
+    "Spain",
+    "2010 · Spagna",
+    "2010 · Spain"
+   ],
+   [
+    "football-2014",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 2014?",
+    "Which country won the 2014 men’s FIFA World Cup?",
+    "Germania",
+    "Germany",
+    "2014 · Germania",
+    "2014 · Germany"
+   ],
+   [
+    "football-2018",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 2018?",
+    "Which country won the 2018 men’s FIFA World Cup?",
+    "Francia",
+    "France",
+    "2018 · Francia",
+    "2018 · France"
+   ],
+   [
+    "football-2022",
+    "Quale nazionale ha vinto i Mondiali maschili di calcio del 2022?",
+    "Which country won the 2022 men’s FIFA World Cup?",
+    "Argentina",
+    "Argentina",
+    "2022 · Argentina",
+    "2022 · Argentina"
+   ]
+  ]
+ },
+ "music": {
+  "source": "https://musicbrainz.org/",
+  "kind": "name",
+  "rows": [
+   [
+    "music-Abbey Road",
+    "Quale gruppo ha pubblicato l’album «Abbey Road»?",
+    "Which band released the album “Abbey Road”?",
+    "The Beatles",
+    "The Beatles",
+    "Abbey Road · The Beatles",
+    "Abbey Road · The Beatles"
+   ],
+   [
+    "music-The Dark Side of the Moon",
+    "Quale gruppo ha pubblicato l’album «The Dark Side of the Moon»?",
+    "Which band released the album “The Dark Side of the Moon”?",
+    "Pink Floyd",
+    "Pink Floyd",
+    "The Dark Side of the Moon · Pink Floyd",
+    "The Dark Side of the Moon · Pink Floyd"
+   ],
+   [
+    "music-Nevermind",
+    "Quale gruppo ha pubblicato l’album «Nevermind»?",
+    "Which band released the album “Nevermind”?",
+    "Nirvana",
+    "Nirvana",
+    "Nevermind · Nirvana",
+    "Nevermind · Nirvana"
+   ],
+   [
+    "music-Back in Black",
+    "Quale gruppo ha pubblicato l’album «Back in Black»?",
+    "Which band released the album “Back in Black”?",
+    "AC/DC",
+    "AC/DC",
+    "Back in Black · AC/DC",
+    "Back in Black · AC/DC"
+   ],
+   [
+    "music-Hotel California",
+    "Quale gruppo ha pubblicato l’album «Hotel California»?",
+    "Which band released the album “Hotel California”?",
+    "Eagles",
+    "Eagles",
+    "Hotel California · Eagles",
+    "Hotel California · Eagles"
+   ],
+   [
+    "music-Rumours",
+    "Quale gruppo ha pubblicato l’album «Rumours»?",
+    "Which band released the album “Rumours”?",
+    "Fleetwood Mac",
+    "Fleetwood Mac",
+    "Rumours · Fleetwood Mac",
+    "Rumours · Fleetwood Mac"
+   ],
+   [
+    "music-A Night at the Opera",
+    "Quale gruppo ha pubblicato l’album «A Night at the Opera»?",
+    "Which band released the album “A Night at the Opera”?",
+    "Queen",
+    "Queen",
+    "A Night at the Opera · Queen",
+    "A Night at the Opera · Queen"
+   ],
+   [
+    "music-The Joshua Tree",
+    "Quale gruppo ha pubblicato l’album «The Joshua Tree»?",
+    "Which band released the album “The Joshua Tree”?",
+    "U2",
+    "U2",
+    "The Joshua Tree · U2",
+    "The Joshua Tree · U2"
+   ],
+   [
+    "music-OK Computer",
+    "Quale gruppo ha pubblicato l’album «OK Computer»?",
+    "Which band released the album “OK Computer”?",
+    "Radiohead",
+    "Radiohead",
+    "OK Computer · Radiohead",
+    "OK Computer · Radiohead"
+   ],
+   [
+    "music-Parachutes",
+    "Quale gruppo ha pubblicato l’album «Parachutes»?",
+    "Which band released the album “Parachutes”?",
+    "Coldplay",
+    "Coldplay",
+    "Parachutes · Coldplay",
+    "Parachutes · Coldplay"
+   ],
+   [
+    "music-American Idiot",
+    "Quale gruppo ha pubblicato l’album «American Idiot»?",
+    "Which band released the album “American Idiot”?",
+    "Green Day",
+    "Green Day",
+    "American Idiot · Green Day",
+    "American Idiot · Green Day"
+   ],
+   [
+    "music-Hybrid Theory",
+    "Quale gruppo ha pubblicato l’album «Hybrid Theory»?",
+    "Which band released the album “Hybrid Theory”?",
+    "Linkin Park",
+    "Linkin Park",
+    "Hybrid Theory · Linkin Park",
+    "Hybrid Theory · Linkin Park"
+   ],
+   [
+    "music-Meteora",
+    "Quale gruppo ha pubblicato l’album «Meteora»?",
+    "Which band released the album “Meteora”?",
+    "Linkin Park",
+    "Linkin Park",
+    "Meteora · Linkin Park",
+    "Meteora · Linkin Park"
+   ],
+   [
+    "music-Californication",
+    "Quale gruppo ha pubblicato l’album «Californication»?",
+    "Which band released the album “Californication”?",
+    "Red Hot Chili Peppers",
+    "Red Hot Chili Peppers",
+    "Californication · Red Hot Chili Peppers",
+    "Californication · Red Hot Chili Peppers"
+   ],
+   [
+    "music-Appetite for Destruction",
+    "Quale gruppo ha pubblicato l’album «Appetite for Destruction»?",
+    "Which band released the album “Appetite for Destruction”?",
+    "Guns N’ Roses",
+    "Guns N’ Roses",
+    "Appetite for Destruction · Guns N’ Roses",
+    "Appetite for Destruction · Guns N’ Roses"
+   ],
+   [
+    "music-Master of Puppets",
+    "Quale gruppo ha pubblicato l’album «Master of Puppets»?",
+    "Which band released the album “Master of Puppets”?",
+    "Metallica",
+    "Metallica",
+    "Master of Puppets · Metallica",
+    "Master of Puppets · Metallica"
+   ],
+   [
+    "music-AM",
+    "Quale gruppo ha pubblicato l’album «AM»?",
+    "Which band released the album “AM”?",
+    "Arctic Monkeys",
+    "Arctic Monkeys",
+    "AM · Arctic Monkeys",
+    "AM · Arctic Monkeys"
+   ],
+   [
+    "music-Definitely Maybe",
+    "Quale gruppo ha pubblicato l’album «Definitely Maybe»?",
+    "Which band released the album “Definitely Maybe”?",
+    "Oasis",
+    "Oasis",
+    "Definitely Maybe · Oasis",
+    "Definitely Maybe · Oasis"
+   ],
+   [
+    "music-Demon Days",
+    "Quale gruppo ha pubblicato l’album «Demon Days»?",
+    "Which band released the album “Demon Days”?",
+    "Gorillaz",
+    "Gorillaz",
+    "Demon Days · Gorillaz",
+    "Demon Days · Gorillaz"
+   ],
+   [
+    "music-The Resistance",
+    "Quale gruppo ha pubblicato l’album «The Resistance»?",
+    "Which band released the album “The Resistance”?",
+    "Muse",
+    "Muse",
+    "The Resistance · Muse",
+    "The Resistance · Muse"
+   ],
+   [
+    "music-Breakfast in America",
+    "Quale gruppo ha pubblicato l’album «Breakfast in America»?",
+    "Which band released the album “Breakfast in America”?",
+    "Supertramp",
+    "Supertramp",
+    "Breakfast in America · Supertramp",
+    "Breakfast in America · Supertramp"
+   ],
+   [
+    "music-Trench",
+    "Quale gruppo ha pubblicato l’album «Trench»?",
+    "Which band released the album “Trench”?",
+    "Twenty One Pilots",
+    "Twenty One Pilots",
+    "Trench · Twenty One Pilots",
+    "Trench · Twenty One Pilots"
+   ],
+   [
+    "music-Dookie",
+    "Quale gruppo ha pubblicato l’album «Dookie»?",
+    "Which band released the album “Dookie”?",
+    "Green Day",
+    "Green Day",
+    "Dookie · Green Day",
+    "Dookie · Green Day"
+   ],
+   [
+    "music-Highway to Hell",
+    "Quale gruppo ha pubblicato l’album «Highway to Hell»?",
+    "Which band released the album “Highway to Hell”?",
+    "AC/DC",
+    "AC/DC",
+    "Highway to Hell · AC/DC",
+    "Highway to Hell · AC/DC"
+   ],
+   [
+    "music-In Utero",
+    "Quale gruppo ha pubblicato l’album «In Utero»?",
+    "Which band released the album “In Utero”?",
+    "Nirvana",
+    "Nirvana",
+    "In Utero · Nirvana",
+    "In Utero · Nirvana"
+   ],
+   [
+    "music-Arrival (1976)",
+    "Quale gruppo ha pubblicato l’album «Arrival (1976)»?",
+    "Which band released the album “Arrival (1976)”?",
+    "ABBA",
+    "ABBA",
+    "Arrival (1976) · ABBA",
+    "Arrival (1976) · ABBA"
+   ],
+   [
+    "music-Songs About Jane",
+    "Quale gruppo ha pubblicato l’album «Songs About Jane»?",
+    "Which band released the album “Songs About Jane”?",
+    "Maroon 5",
+    "Maroon 5",
+    "Songs About Jane · Maroon 5",
+    "Songs About Jane · Maroon 5"
+   ],
+   [
+    "music-Night Visions",
+    "Quale gruppo ha pubblicato l’album «Night Visions»?",
+    "Which band released the album “Night Visions”?",
+    "Imagine Dragons",
+    "Imagine Dragons",
+    "Night Visions · Imagine Dragons",
+    "Night Visions · Imagine Dragons"
+   ],
+   [
+    "music-The Number of the Beast",
+    "Quale gruppo ha pubblicato l’album «The Number of the Beast»?",
+    "Which band released the album “The Number of the Beast”?",
+    "Iron Maiden",
+    "Iron Maiden",
+    "The Number of the Beast · Iron Maiden",
+    "The Number of the Beast · Iron Maiden"
+   ],
+   [
+    "music-The Queen Is Dead",
+    "Quale gruppo ha pubblicato l’album «The Queen Is Dead»?",
+    "Which band released the album “The Queen Is Dead”?",
+    "The Smiths",
+    "The Smiths",
+    "The Queen Is Dead · The Smiths",
+    "The Queen Is Dead · The Smiths"
+   ],
+   [
+    "music-Elephant (2003)",
+    "Quale gruppo ha pubblicato l’album «Elephant (2003)»?",
+    "Which band released the album “Elephant (2003)”?",
+    "The White Stripes",
+    "The White Stripes",
+    "Elephant (2003) · The White Stripes",
+    "Elephant (2003) · The White Stripes"
+   ],
+   [
+    "music-Brothers in Arms",
+    "Quale gruppo ha pubblicato l’album «Brothers in Arms»?",
+    "Which band released the album “Brothers in Arms”?",
+    "Dire Straits",
+    "Dire Straits",
+    "Brothers in Arms · Dire Straits",
+    "Brothers in Arms · Dire Straits"
+   ],
+   [
+    "music-Sticky Fingers",
+    "Quale gruppo ha pubblicato l’album «Sticky Fingers»?",
+    "Which band released the album “Sticky Fingers”?",
+    "The Rolling Stones",
+    "The Rolling Stones",
+    "Sticky Fingers · The Rolling Stones",
+    "Sticky Fingers · The Rolling Stones"
+   ],
+   [
+    "music-The Wall",
+    "Quale gruppo ha pubblicato l’album «The Wall»?",
+    "Which band released the album “The Wall”?",
+    "Pink Floyd",
+    "Pink Floyd",
+    "The Wall · Pink Floyd",
+    "The Wall · Pink Floyd"
+   ],
+   [
+    "music-Sgt. Pepper’s Lonely Hearts Club Band",
+    "Quale gruppo ha pubblicato l’album «Sgt. Pepper’s Lonely Hearts Club Band»?",
+    "Which band released the album “Sgt. Pepper’s Lonely Hearts Club Band”?",
+    "The Beatles",
+    "The Beatles",
+    "Sgt. Pepper’s Lonely Hearts Club Band · The Beatles",
+    "Sgt. Pepper’s Lonely Hearts Club Band · The Beatles"
+   ],
+   [
+    "music-In Rainbows",
+    "Quale gruppo ha pubblicato l’album «In Rainbows»?",
+    "Which band released the album “In Rainbows”?",
+    "Radiohead",
+    "Radiohead",
+    "In Rainbows · Radiohead",
+    "In Rainbows · Radiohead"
+   ],
+   [
+    "music-Viva la Vida or Death and All His Friends",
+    "Quale gruppo ha pubblicato l’album «Viva la Vida or Death and All His Friends»?",
+    "Which band released the album “Viva la Vida or Death and All His Friends”?",
+    "Coldplay",
+    "Coldplay",
+    "Viva la Vida or Death and All His Friends · Coldplay",
+    "Viva la Vida or Death and All His Friends · Coldplay"
+   ],
+   [
+    "music-Hysteria (1987)",
+    "Quale gruppo ha pubblicato l’album «Hysteria (1987)»?",
+    "Which band released the album “Hysteria (1987)”?",
+    "Def Leppard",
+    "Def Leppard",
+    "Hysteria (1987) · Def Leppard",
+    "Hysteria (1987) · Def Leppard"
+   ],
+   [
+    "music-Ten (1991)",
+    "Quale gruppo ha pubblicato l’album «Ten (1991)»?",
+    "Which band released the album “Ten (1991)”?",
+    "Pearl Jam",
+    "Pearl Jam",
+    "Ten (1991) · Pearl Jam",
+    "Ten (1991) · Pearl Jam"
+   ],
+   [
+    "music-Hot Fuss",
+    "Quale gruppo ha pubblicato l’album «Hot Fuss»?",
+    "Which band released the album “Hot Fuss”?",
+    "The Killers",
+    "The Killers",
+    "Hot Fuss · The Killers",
+    "Hot Fuss · The Killers"
+   ]
+  ]
+ },
+ "cinema": {
+  "source": "https://www.oscars.org/oscars/ceremonies",
+  "kind": "year",
+  "rows": [
+   [
+    "cinema-Casablanca",
+    "In che anno si è tenuta la cerimonia in cui «Casablanca» ha vinto l’Oscar al miglior film?",
+    "In which year did “Casablanca” win Best Picture at the Oscars ceremony?",
+    "1944",
+    "1944",
+    "Casablanca · 1944",
+    "Casablanca · 1944"
+   ],
+   [
+    "cinema-Ben-Hur",
+    "In che anno si è tenuta la cerimonia in cui «Ben-Hur» ha vinto l’Oscar al miglior film?",
+    "In which year did “Ben-Hur” win Best Picture at the Oscars ceremony?",
+    "1960",
+    "1960",
+    "Ben-Hur · 1960",
+    "Ben-Hur · 1960"
+   ],
+   [
+    "cinema-West Side Story",
+    "In che anno si è tenuta la cerimonia in cui «West Side Story» ha vinto l’Oscar al miglior film?",
+    "In which year did “West Side Story” win Best Picture at the Oscars ceremony?",
+    "1962",
+    "1962",
+    "West Side Story · 1962",
+    "West Side Story · 1962"
+   ],
+   [
+    "cinema-Lawrence d’Arabia/Lawrence of Arabia",
+    "In che anno si è tenuta la cerimonia in cui «Lawrence d’Arabia» ha vinto l’Oscar al miglior film?",
+    "In which year did “Lawrence of Arabia” win Best Picture at the Oscars ceremony?",
+    "1963",
+    "1963",
+    "Lawrence d’Arabia · 1963",
+    "Lawrence of Arabia · 1963"
+   ],
+   [
+    "cinema-My Fair Lady",
+    "In che anno si è tenuta la cerimonia in cui «My Fair Lady» ha vinto l’Oscar al miglior film?",
+    "In which year did “My Fair Lady” win Best Picture at the Oscars ceremony?",
+    "1965",
+    "1965",
+    "My Fair Lady · 1965",
+    "My Fair Lady · 1965"
+   ],
+   [
+    "cinema-Tutti insieme appassionatamente/The Sound of Music",
+    "In che anno si è tenuta la cerimonia in cui «Tutti insieme appassionatamente» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Sound of Music” win Best Picture at the Oscars ceremony?",
+    "1966",
+    "1966",
+    "Tutti insieme appassionatamente · 1966",
+    "The Sound of Music · 1966"
+   ],
+   [
+    "cinema-Il padrino/The Godfather",
+    "In che anno si è tenuta la cerimonia in cui «Il padrino» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Godfather” win Best Picture at the Oscars ceremony?",
+    "1973",
+    "1973",
+    "Il padrino · 1973",
+    "The Godfather · 1973"
+   ],
+   [
+    "cinema-La stangata/The Sting",
+    "In che anno si è tenuta la cerimonia in cui «La stangata» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Sting” win Best Picture at the Oscars ceremony?",
+    "1974",
+    "1974",
+    "La stangata · 1974",
+    "The Sting · 1974"
+   ],
+   [
+    "cinema-Rocky",
+    "In che anno si è tenuta la cerimonia in cui «Rocky» ha vinto l’Oscar al miglior film?",
+    "In which year did “Rocky” win Best Picture at the Oscars ceremony?",
+    "1977",
+    "1977",
+    "Rocky · 1977",
+    "Rocky · 1977"
+   ],
+   [
+    "cinema-Il cacciatore/The Deer Hunter",
+    "In che anno si è tenuta la cerimonia in cui «Il cacciatore» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Deer Hunter” win Best Picture at the Oscars ceremony?",
+    "1979",
+    "1979",
+    "Il cacciatore · 1979",
+    "The Deer Hunter · 1979"
+   ],
+   [
+    "cinema-Kramer contro Kramer/Kramer vs. Kramer",
+    "In che anno si è tenuta la cerimonia in cui «Kramer contro Kramer» ha vinto l’Oscar al miglior film?",
+    "In which year did “Kramer vs. Kramer” win Best Picture at the Oscars ceremony?",
+    "1980",
+    "1980",
+    "Kramer contro Kramer · 1980",
+    "Kramer vs. Kramer · 1980"
+   ],
+   [
+    "cinema-Gandhi",
+    "In che anno si è tenuta la cerimonia in cui «Gandhi» ha vinto l’Oscar al miglior film?",
+    "In which year did “Gandhi” win Best Picture at the Oscars ceremony?",
+    "1983",
+    "1983",
+    "Gandhi · 1983",
+    "Gandhi · 1983"
+   ],
+   [
+    "cinema-Amadeus",
+    "In che anno si è tenuta la cerimonia in cui «Amadeus» ha vinto l’Oscar al miglior film?",
+    "In which year did “Amadeus” win Best Picture at the Oscars ceremony?",
+    "1985",
+    "1985",
+    "Amadeus · 1985",
+    "Amadeus · 1985"
+   ],
+   [
+    "cinema-Platoon",
+    "In che anno si è tenuta la cerimonia in cui «Platoon» ha vinto l’Oscar al miglior film?",
+    "In which year did “Platoon” win Best Picture at the Oscars ceremony?",
+    "1987",
+    "1987",
+    "Platoon · 1987",
+    "Platoon · 1987"
+   ],
+   [
+    "cinema-Rain Man",
+    "In che anno si è tenuta la cerimonia in cui «Rain Man» ha vinto l’Oscar al miglior film?",
+    "In which year did “Rain Man” win Best Picture at the Oscars ceremony?",
+    "1989",
+    "1989",
+    "Rain Man · 1989",
+    "Rain Man · 1989"
+   ],
+   [
+    "cinema-Balla coi lupi/Dances with Wolves",
+    "In che anno si è tenuta la cerimonia in cui «Balla coi lupi» ha vinto l’Oscar al miglior film?",
+    "In which year did “Dances with Wolves” win Best Picture at the Oscars ceremony?",
+    "1991",
+    "1991",
+    "Balla coi lupi · 1991",
+    "Dances with Wolves · 1991"
+   ],
+   [
+    "cinema-Il silenzio degli innocenti/The Silence of the Lambs",
+    "In che anno si è tenuta la cerimonia in cui «Il silenzio degli innocenti» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Silence of the Lambs” win Best Picture at the Oscars ceremony?",
+    "1992",
+    "1992",
+    "Il silenzio degli innocenti · 1992",
+    "The Silence of the Lambs · 1992"
+   ],
+   [
+    "cinema-Schindler’s List",
+    "In che anno si è tenuta la cerimonia in cui «Schindler’s List» ha vinto l’Oscar al miglior film?",
+    "In which year did “Schindler’s List” win Best Picture at the Oscars ceremony?",
+    "1994",
+    "1994",
+    "Schindler’s List · 1994",
+    "Schindler’s List · 1994"
+   ],
+   [
+    "cinema-Forrest Gump",
+    "In che anno si è tenuta la cerimonia in cui «Forrest Gump» ha vinto l’Oscar al miglior film?",
+    "In which year did “Forrest Gump” win Best Picture at the Oscars ceremony?",
+    "1995",
+    "1995",
+    "Forrest Gump · 1995",
+    "Forrest Gump · 1995"
+   ],
+   [
+    "cinema-Braveheart",
+    "In che anno si è tenuta la cerimonia in cui «Braveheart» ha vinto l’Oscar al miglior film?",
+    "In which year did “Braveheart” win Best Picture at the Oscars ceremony?",
+    "1996",
+    "1996",
+    "Braveheart · 1996",
+    "Braveheart · 1996"
+   ],
+   [
+    "cinema-Titanic",
+    "In che anno si è tenuta la cerimonia in cui «Titanic» ha vinto l’Oscar al miglior film?",
+    "In which year did “Titanic” win Best Picture at the Oscars ceremony?",
+    "1998",
+    "1998",
+    "Titanic · 1998",
+    "Titanic · 1998"
+   ],
+   [
+    "cinema-American Beauty",
+    "In che anno si è tenuta la cerimonia in cui «American Beauty» ha vinto l’Oscar al miglior film?",
+    "In which year did “American Beauty” win Best Picture at the Oscars ceremony?",
+    "2000",
+    "2000",
+    "American Beauty · 2000",
+    "American Beauty · 2000"
+   ],
+   [
+    "cinema-Il gladiatore/Gladiator",
+    "In che anno si è tenuta la cerimonia in cui «Il gladiatore» ha vinto l’Oscar al miglior film?",
+    "In which year did “Gladiator” win Best Picture at the Oscars ceremony?",
+    "2001",
+    "2001",
+    "Il gladiatore · 2001",
+    "Gladiator · 2001"
+   ],
+   [
+    "cinema-A Beautiful Mind",
+    "In che anno si è tenuta la cerimonia in cui «A Beautiful Mind» ha vinto l’Oscar al miglior film?",
+    "In which year did “A Beautiful Mind” win Best Picture at the Oscars ceremony?",
+    "2002",
+    "2002",
+    "A Beautiful Mind · 2002",
+    "A Beautiful Mind · 2002"
+   ],
+   [
+    "cinema-Chicago",
+    "In che anno si è tenuta la cerimonia in cui «Chicago» ha vinto l’Oscar al miglior film?",
+    "In which year did “Chicago” win Best Picture at the Oscars ceremony?",
+    "2003",
+    "2003",
+    "Chicago · 2003",
+    "Chicago · 2003"
+   ],
+   [
+    "cinema-Il ritorno del re/The Return of the King",
+    "In che anno si è tenuta la cerimonia in cui «Il ritorno del re» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Return of the King” win Best Picture at the Oscars ceremony?",
+    "2004",
+    "2004",
+    "Il ritorno del re · 2004",
+    "The Return of the King · 2004"
+   ],
+   [
+    "cinema-Million Dollar Baby",
+    "In che anno si è tenuta la cerimonia in cui «Million Dollar Baby» ha vinto l’Oscar al miglior film?",
+    "In which year did “Million Dollar Baby” win Best Picture at the Oscars ceremony?",
+    "2005",
+    "2005",
+    "Million Dollar Baby · 2005",
+    "Million Dollar Baby · 2005"
+   ],
+   [
+    "cinema-The Departed",
+    "In che anno si è tenuta la cerimonia in cui «The Departed» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Departed” win Best Picture at the Oscars ceremony?",
+    "2007",
+    "2007",
+    "The Departed · 2007",
+    "The Departed · 2007"
+   ],
+   [
+    "cinema-Non è un paese per vecchi/No Country for Old Men",
+    "In che anno si è tenuta la cerimonia in cui «Non è un paese per vecchi» ha vinto l’Oscar al miglior film?",
+    "In which year did “No Country for Old Men” win Best Picture at the Oscars ceremony?",
+    "2008",
+    "2008",
+    "Non è un paese per vecchi · 2008",
+    "No Country for Old Men · 2008"
+   ],
+   [
+    "cinema-The Hurt Locker",
+    "In che anno si è tenuta la cerimonia in cui «The Hurt Locker» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Hurt Locker” win Best Picture at the Oscars ceremony?",
+    "2010",
+    "2010",
+    "The Hurt Locker · 2010",
+    "The Hurt Locker · 2010"
+   ],
+   [
+    "cinema-Il discorso del re/The King’s Speech",
+    "In che anno si è tenuta la cerimonia in cui «Il discorso del re» ha vinto l’Oscar al miglior film?",
+    "In which year did “The King’s Speech” win Best Picture at the Oscars ceremony?",
+    "2011",
+    "2011",
+    "Il discorso del re · 2011",
+    "The King’s Speech · 2011"
+   ],
+   [
+    "cinema-The Artist",
+    "In che anno si è tenuta la cerimonia in cui «The Artist» ha vinto l’Oscar al miglior film?",
+    "In which year did “The Artist” win Best Picture at the Oscars ceremony?",
+    "2012",
+    "2012",
+    "The Artist · 2012",
+    "The Artist · 2012"
+   ],
+   [
+    "cinema-Argo",
+    "In che anno si è tenuta la cerimonia in cui «Argo» ha vinto l’Oscar al miglior film?",
+    "In which year did “Argo” win Best Picture at the Oscars ceremony?",
+    "2013",
+    "2013",
+    "Argo · 2013",
+    "Argo · 2013"
+   ],
+   [
+    "cinema-12 anni schiavo/12 Years a Slave",
+    "In che anno si è tenuta la cerimonia in cui «12 anni schiavo» ha vinto l’Oscar al miglior film?",
+    "In which year did “12 Years a Slave” win Best Picture at the Oscars ceremony?",
+    "2014",
+    "2014",
+    "12 anni schiavo · 2014",
+    "12 Years a Slave · 2014"
+   ],
+   [
+    "cinema-Birdman",
+    "In che anno si è tenuta la cerimonia in cui «Birdman» ha vinto l’Oscar al miglior film?",
+    "In which year did “Birdman” win Best Picture at the Oscars ceremony?",
+    "2015",
+    "2015",
+    "Birdman · 2015",
+    "Birdman · 2015"
+   ],
+   [
+    "cinema-Moonlight",
+    "In che anno si è tenuta la cerimonia in cui «Moonlight» ha vinto l’Oscar al miglior film?",
+    "In which year did “Moonlight” win Best Picture at the Oscars ceremony?",
+    "2017",
+    "2017",
+    "Moonlight · 2017",
+    "Moonlight · 2017"
+   ],
+   [
+    "cinema-Green Book",
+    "In che anno si è tenuta la cerimonia in cui «Green Book» ha vinto l’Oscar al miglior film?",
+    "In which year did “Green Book” win Best Picture at the Oscars ceremony?",
+    "2019",
+    "2019",
+    "Green Book · 2019",
+    "Green Book · 2019"
+   ],
+   [
+    "cinema-Parasite",
+    "In che anno si è tenuta la cerimonia in cui «Parasite» ha vinto l’Oscar al miglior film?",
+    "In which year did “Parasite” win Best Picture at the Oscars ceremony?",
+    "2020",
+    "2020",
+    "Parasite · 2020",
+    "Parasite · 2020"
+   ],
+   [
+    "cinema-Nomadland",
+    "In che anno si è tenuta la cerimonia in cui «Nomadland» ha vinto l’Oscar al miglior film?",
+    "In which year did “Nomadland” win Best Picture at the Oscars ceremony?",
+    "2021",
+    "2021",
+    "Nomadland · 2021",
+    "Nomadland · 2021"
+   ],
+   [
+    "cinema-Oppenheimer",
+    "In che anno si è tenuta la cerimonia in cui «Oppenheimer» ha vinto l’Oscar al miglior film?",
+    "In which year did “Oppenheimer” win Best Picture at the Oscars ceremony?",
+    "2024",
+    "2024",
+    "Oppenheimer · 2024",
+    "Oppenheimer · 2024"
+   ],
+   [
+    "cinema-Anora",
+    "In che anno si è tenuta la cerimonia in cui «Anora» ha vinto l’Oscar al miglior film?",
+    "In which year did “Anora” win Best Picture at the Oscars ceremony?",
+    "2025",
+    "2025",
+    "Anora · 2025",
+    "Anora · 2025"
+   ]
+  ]
+ },
+ "literature": {
+  "source": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-literature/",
+  "kind": "year",
+  "rows": [
+   [
+    "literature-Rudyard Kipling",
+    "In quale anno Rudyard Kipling ha ricevuto il Nobel per la letteratura?",
+    "In what year was Rudyard Kipling awarded the Nobel Prize in Literature?",
+    "1907",
+    "1907",
+    "Rudyard Kipling · 1907",
+    "Rudyard Kipling · 1907"
+   ],
+   [
+    "literature-W. B. Yeats",
+    "In quale anno W. B. Yeats ha ricevuto il Nobel per la letteratura?",
+    "In what year was W. B. Yeats awarded the Nobel Prize in Literature?",
+    "1923",
+    "1923",
+    "W. B. Yeats · 1923",
+    "W. B. Yeats · 1923"
+   ],
+   [
+    "literature-George Bernard Shaw",
+    "In quale anno George Bernard Shaw ha ricevuto il Nobel per la letteratura?",
+    "In what year was George Bernard Shaw awarded the Nobel Prize in Literature?",
+    "1925",
+    "1925",
+    "George Bernard Shaw · 1925",
+    "George Bernard Shaw · 1925"
+   ],
+   [
+    "literature-Grazia Deledda",
+    "In quale anno Grazia Deledda ha ricevuto il Nobel per la letteratura?",
+    "In what year was Grazia Deledda awarded the Nobel Prize in Literature?",
+    "1926",
+    "1926",
+    "Grazia Deledda · 1926",
+    "Grazia Deledda · 1926"
+   ],
+   [
+    "literature-Thomas Mann",
+    "In quale anno Thomas Mann ha ricevuto il Nobel per la letteratura?",
+    "In what year was Thomas Mann awarded the Nobel Prize in Literature?",
+    "1929",
+    "1929",
+    "Thomas Mann · 1929",
+    "Thomas Mann · 1929"
+   ],
+   [
+    "literature-Luigi Pirandello",
+    "In quale anno Luigi Pirandello ha ricevuto il Nobel per la letteratura?",
+    "In what year was Luigi Pirandello awarded the Nobel Prize in Literature?",
+    "1934",
+    "1934",
+    "Luigi Pirandello · 1934",
+    "Luigi Pirandello · 1934"
+   ],
+   [
+    "literature-Hermann Hesse",
+    "In quale anno Hermann Hesse ha ricevuto il Nobel per la letteratura?",
+    "In what year was Hermann Hesse awarded the Nobel Prize in Literature?",
+    "1946",
+    "1946",
+    "Hermann Hesse · 1946",
+    "Hermann Hesse · 1946"
+   ],
+   [
+    "literature-T. S. Eliot",
+    "In quale anno T. S. Eliot ha ricevuto il Nobel per la letteratura?",
+    "In what year was T. S. Eliot awarded the Nobel Prize in Literature?",
+    "1948",
+    "1948",
+    "T. S. Eliot · 1948",
+    "T. S. Eliot · 1948"
+   ],
+   [
+    "literature-William Faulkner",
+    "In quale anno William Faulkner ha ricevuto il Nobel per la letteratura?",
+    "In what year was William Faulkner awarded the Nobel Prize in Literature?",
+    "1949",
+    "1949",
+    "William Faulkner · 1949",
+    "William Faulkner · 1949"
+   ],
+   [
+    "literature-Bertrand Russell",
+    "In quale anno Bertrand Russell ha ricevuto il Nobel per la letteratura?",
+    "In what year was Bertrand Russell awarded the Nobel Prize in Literature?",
+    "1950",
+    "1950",
+    "Bertrand Russell · 1950",
+    "Bertrand Russell · 1950"
+   ],
+   [
+    "literature-Winston Churchill",
+    "In quale anno Winston Churchill ha ricevuto il Nobel per la letteratura?",
+    "In what year was Winston Churchill awarded the Nobel Prize in Literature?",
+    "1953",
+    "1953",
+    "Winston Churchill · 1953",
+    "Winston Churchill · 1953"
+   ],
+   [
+    "literature-Ernest Hemingway",
+    "In quale anno Ernest Hemingway ha ricevuto il Nobel per la letteratura?",
+    "In what year was Ernest Hemingway awarded the Nobel Prize in Literature?",
+    "1954",
+    "1954",
+    "Ernest Hemingway · 1954",
+    "Ernest Hemingway · 1954"
+   ],
+   [
+    "literature-Albert Camus",
+    "In quale anno Albert Camus ha ricevuto il Nobel per la letteratura?",
+    "In what year was Albert Camus awarded the Nobel Prize in Literature?",
+    "1957",
+    "1957",
+    "Albert Camus · 1957",
+    "Albert Camus · 1957"
+   ],
+   [
+    "literature-John Steinbeck",
+    "In quale anno John Steinbeck ha ricevuto il Nobel per la letteratura?",
+    "In what year was John Steinbeck awarded the Nobel Prize in Literature?",
+    "1962",
+    "1962",
+    "John Steinbeck · 1962",
+    "John Steinbeck · 1962"
+   ],
+   [
+    "literature-Samuel Beckett",
+    "In quale anno Samuel Beckett ha ricevuto il Nobel per la letteratura?",
+    "In what year was Samuel Beckett awarded the Nobel Prize in Literature?",
+    "1969",
+    "1969",
+    "Samuel Beckett · 1969",
+    "Samuel Beckett · 1969"
+   ],
+   [
+    "literature-Pablo Neruda",
+    "In quale anno Pablo Neruda ha ricevuto il Nobel per la letteratura?",
+    "In what year was Pablo Neruda awarded the Nobel Prize in Literature?",
+    "1971",
+    "1971",
+    "Pablo Neruda · 1971",
+    "Pablo Neruda · 1971"
+   ],
+   [
+    "literature-Eugenio Montale",
+    "In quale anno Eugenio Montale ha ricevuto il Nobel per la letteratura?",
+    "In what year was Eugenio Montale awarded the Nobel Prize in Literature?",
+    "1975",
+    "1975",
+    "Eugenio Montale · 1975",
+    "Eugenio Montale · 1975"
+   ],
+   [
+    "literature-Gabriel García Márquez",
+    "In quale anno Gabriel García Márquez ha ricevuto il Nobel per la letteratura?",
+    "In what year was Gabriel García Márquez awarded the Nobel Prize in Literature?",
+    "1982",
+    "1982",
+    "Gabriel García Márquez · 1982",
+    "Gabriel García Márquez · 1982"
+   ],
+   [
+    "literature-William Golding",
+    "In quale anno William Golding ha ricevuto il Nobel per la letteratura?",
+    "In what year was William Golding awarded the Nobel Prize in Literature?",
+    "1983",
+    "1983",
+    "William Golding · 1983",
+    "William Golding · 1983"
+   ],
+   [
+    "literature-Toni Morrison",
+    "In quale anno Toni Morrison ha ricevuto il Nobel per la letteratura?",
+    "In what year was Toni Morrison awarded the Nobel Prize in Literature?",
+    "1993",
+    "1993",
+    "Toni Morrison · 1993",
+    "Toni Morrison · 1993"
+   ],
+   [
+    "literature-Dario Fo",
+    "In quale anno Dario Fo ha ricevuto il Nobel per la letteratura?",
+    "In what year was Dario Fo awarded the Nobel Prize in Literature?",
+    "1997",
+    "1997",
+    "Dario Fo · 1997",
+    "Dario Fo · 1997"
+   ],
+   [
+    "literature-José Saramago",
+    "In quale anno José Saramago ha ricevuto il Nobel per la letteratura?",
+    "In what year was José Saramago awarded the Nobel Prize in Literature?",
+    "1998",
+    "1998",
+    "José Saramago · 1998",
+    "José Saramago · 1998"
+   ],
+   [
+    "literature-Harold Pinter",
+    "In quale anno Harold Pinter ha ricevuto il Nobel per la letteratura?",
+    "In what year was Harold Pinter awarded the Nobel Prize in Literature?",
+    "2005",
+    "2005",
+    "Harold Pinter · 2005",
+    "Harold Pinter · 2005"
+   ],
+   [
+    "literature-Doris Lessing",
+    "In quale anno Doris Lessing ha ricevuto il Nobel per la letteratura?",
+    "In what year was Doris Lessing awarded the Nobel Prize in Literature?",
+    "2007",
+    "2007",
+    "Doris Lessing · 2007",
+    "Doris Lessing · 2007"
+   ],
+   [
+    "literature-Mario Vargas Llosa",
+    "In quale anno Mario Vargas Llosa ha ricevuto il Nobel per la letteratura?",
+    "In what year was Mario Vargas Llosa awarded the Nobel Prize in Literature?",
+    "2010",
+    "2010",
+    "Mario Vargas Llosa · 2010",
+    "Mario Vargas Llosa · 2010"
+   ],
+   [
+    "literature-Alice Munro",
+    "In quale anno Alice Munro ha ricevuto il Nobel per la letteratura?",
+    "In what year was Alice Munro awarded the Nobel Prize in Literature?",
+    "2013",
+    "2013",
+    "Alice Munro · 2013",
+    "Alice Munro · 2013"
+   ],
+   [
+    "literature-Bob Dylan",
+    "In quale anno Bob Dylan ha ricevuto il Nobel per la letteratura?",
+    "In what year was Bob Dylan awarded the Nobel Prize in Literature?",
+    "2016",
+    "2016",
+    "Bob Dylan · 2016",
+    "Bob Dylan · 2016"
+   ],
+   [
+    "literature-Kazuo Ishiguro",
+    "In quale anno Kazuo Ishiguro ha ricevuto il Nobel per la letteratura?",
+    "In what year was Kazuo Ishiguro awarded the Nobel Prize in Literature?",
+    "2017",
+    "2017",
+    "Kazuo Ishiguro · 2017",
+    "Kazuo Ishiguro · 2017"
+   ],
+   [
+    "literature-Annie Ernaux",
+    "In quale anno Annie Ernaux ha ricevuto il Nobel per la letteratura?",
+    "In what year was Annie Ernaux awarded the Nobel Prize in Literature?",
+    "2022",
+    "2022",
+    "Annie Ernaux · 2022",
+    "Annie Ernaux · 2022"
+   ],
+   [
+    "literature-Han Kang",
+    "In quale anno Han Kang ha ricevuto il Nobel per la letteratura?",
+    "In what year was Han Kang awarded the Nobel Prize in Literature?",
+    "2024",
+    "2024",
+    "Han Kang · 2024",
+    "Han Kang · 2024"
+   ]
+  ]
+ },
+ "brands": {
+  "source": "https://www.britannica.com/money/",
+  "kind": "name",
+  "rows": [
+   [
+    "brands-Spotify",
+    "In quale Paese è nata l’azienda Spotify?",
+    "In which country was Spotify founded?",
+    "Svezia",
+    "Sweden",
+    "Spotify · Svezia",
+    "Spotify · Sweden"
+   ],
+   [
+    "brands-LEGO",
+    "In quale Paese è nata l’azienda LEGO?",
+    "In which country was LEGO founded?",
+    "Danimarca",
+    "Denmark",
+    "LEGO · Danimarca",
+    "LEGO · Denmark"
+   ],
+   [
+    "brands-IKEA",
+    "In quale Paese è nata l’azienda IKEA?",
+    "In which country was IKEA founded?",
+    "Svezia",
+    "Sweden",
+    "IKEA · Svezia",
+    "IKEA · Sweden"
+   ],
+   [
+    "brands-Nintendo",
+    "In quale Paese è nata l’azienda Nintendo?",
+    "In which country was Nintendo founded?",
+    "Giappone",
+    "Japan",
+    "Nintendo · Giappone",
+    "Nintendo · Japan"
+   ],
+   [
+    "brands-Samsung",
+    "In quale Paese è nata l’azienda Samsung?",
+    "In which country was Samsung founded?",
+    "Corea del Sud",
+    "South Korea",
+    "Samsung · Corea del Sud",
+    "Samsung · South Korea"
+   ],
+   [
+    "brands-Nokia",
+    "In quale Paese è nata l’azienda Nokia?",
+    "In which country was Nokia founded?",
+    "Finlandia",
+    "Finland",
+    "Nokia · Finlandia",
+    "Nokia · Finland"
+   ],
+   [
+    "brands-Adidas",
+    "In quale Paese è nata l’azienda Adidas?",
+    "In which country was Adidas founded?",
+    "Germania",
+    "Germany",
+    "Adidas · Germania",
+    "Adidas · Germany"
+   ],
+   [
+    "brands-Puma",
+    "In quale Paese è nata l’azienda Puma?",
+    "In which country was Puma founded?",
+    "Germania",
+    "Germany",
+    "Puma · Germania",
+    "Puma · Germany"
+   ],
+   [
+    "brands-Zara",
+    "In quale Paese è nata l’azienda Zara?",
+    "In which country was Zara founded?",
+    "Spagna",
+    "Spain",
+    "Zara · Spagna",
+    "Zara · Spain"
+   ],
+   [
+    "brands-Patagonia (abbigliamento)/Patagonia (clothing)",
+    "In quale Paese è nata l’azienda Patagonia (abbigliamento)?",
+    "In which country was Patagonia (clothing) founded?",
+    "Stati Uniti",
+    "United States",
+    "Patagonia (abbigliamento) · Stati Uniti",
+    "Patagonia (clothing) · United States"
+   ],
+   [
+    "brands-Rolex",
+    "In quale Paese è nata l’azienda Rolex?",
+    "In which country was Rolex founded?",
+    "Regno Unito",
+    "United Kingdom",
+    "La prima sede era a Londra, prima del trasferimento a Ginevra.",
+    "The company began in London before moving to Geneva."
+   ],
+   [
+    "brands-Philips",
+    "In quale Paese è nata l’azienda Philips?",
+    "In which country was Philips founded?",
+    "Paesi Bassi",
+    "Netherlands",
+    "Philips · Paesi Bassi",
+    "Philips · Netherlands"
+   ],
+   [
+    "brands-Red Bull GmbH",
+    "In quale Paese è nata l’azienda Red Bull GmbH?",
+    "In which country was Red Bull GmbH founded?",
+    "Austria",
+    "Austria",
+    "Red Bull GmbH · Austria",
+    "Red Bull GmbH · Austria"
+   ],
+   [
+    "brands-Michelin",
+    "In quale Paese è nata l’azienda Michelin?",
+    "In which country was Michelin founded?",
+    "Francia",
+    "France",
+    "Michelin · Francia",
+    "Michelin · France"
+   ],
+   [
+    "brands-ASICS",
+    "In quale Paese è nata l’azienda ASICS?",
+    "In which country was ASICS founded?",
+    "Giappone",
+    "Japan",
+    "ASICS · Giappone",
+    "ASICS · Japan"
+   ],
+   [
+    "brands-Decathlon",
+    "In quale Paese è nata l’azienda Decathlon?",
+    "In which country was Decathlon founded?",
+    "Francia",
+    "France",
+    "Decathlon · Francia",
+    "Decathlon · France"
+   ],
+   [
+    "brands-Uniqlo",
+    "In quale Paese è nata l’azienda Uniqlo?",
+    "In which country was Uniqlo founded?",
+    "Giappone",
+    "Japan",
+    "Uniqlo · Giappone",
+    "Uniqlo · Japan"
+   ],
+   [
+    "brands-H&M",
+    "In quale Paese è nata l’azienda H&M?",
+    "In which country was H&M founded?",
+    "Svezia",
+    "Sweden",
+    "H&M · Svezia",
+    "H&M · Sweden"
+   ],
+   [
+    "brands-Dyson",
+    "In quale Paese è nata l’azienda Dyson?",
+    "In which country was Dyson founded?",
+    "Regno Unito",
+    "United Kingdom",
+    "Dyson · Regno Unito",
+    "Dyson · United Kingdom"
+   ],
+   [
+    "brands-Logitech",
+    "In quale Paese è nata l’azienda Logitech?",
+    "In which country was Logitech founded?",
+    "Svizzera",
+    "Switzerland",
+    "Logitech · Svizzera",
+    "Logitech · Switzerland"
+   ],
+   [
+    "brands-Garmin",
+    "In quale Paese è nata l’azienda Garmin?",
+    "In which country was Garmin founded?",
+    "Stati Uniti",
+    "United States",
+    "Garmin · Stati Uniti",
+    "Garmin · United States"
+   ],
+   [
+    "brands-Seiko",
+    "In quale Paese è nata l’azienda Seiko?",
+    "In which country was Seiko founded?",
+    "Giappone",
+    "Japan",
+    "Seiko · Giappone",
+    "Seiko · Japan"
+   ],
+   [
+    "brands-Swatch",
+    "In quale Paese è nata l’azienda Swatch?",
+    "In which country was Swatch founded?",
+    "Svizzera",
+    "Switzerland",
+    "Swatch · Svizzera",
+    "Swatch · Switzerland"
+   ],
+   [
+    "brands-Acer",
+    "In quale Paese è nata l’azienda Acer?",
+    "In which country was Acer founded?",
+    "Taiwan",
+    "Taiwan",
+    "Acer · Taiwan",
+    "Acer · Taiwan"
+   ],
+   [
+    "brands-ASUS",
+    "In quale Paese è nata l’azienda ASUS?",
+    "In which country was ASUS founded?",
+    "Taiwan",
+    "Taiwan",
+    "ASUS · Taiwan",
+    "ASUS · Taiwan"
+   ],
+   [
+    "brands-Bose",
+    "In quale Paese è nata l’azienda Bose?",
+    "In which country was Bose founded?",
+    "Stati Uniti",
+    "United States",
+    "Bose · Stati Uniti",
+    "Bose · United States"
+   ],
+   [
+    "brands-FILA",
+    "In quale Paese è nata l’azienda FILA?",
+    "In which country was FILA founded?",
+    "Italia",
+    "Italy",
+    "FILA · Italia",
+    "FILA · Italy"
+   ],
+   [
+    "brands-Lacoste",
+    "In quale Paese è nata l’azienda Lacoste?",
+    "In which country was Lacoste founded?",
+    "Francia",
+    "France",
+    "Lacoste · Francia",
+    "Lacoste · France"
+   ],
+   [
+    "brands-L’Oréal",
+    "In quale Paese è nata l’azienda L’Oréal?",
+    "In which country was L’Oréal founded?",
+    "Francia",
+    "France",
+    "L’Oréal · Francia",
+    "L’Oréal · France"
+   ],
+   [
+    "brands-Reebok",
+    "In quale Paese è nata l’azienda Reebok?",
+    "In which country was Reebok founded?",
+    "Regno Unito",
+    "United Kingdom",
+    "Reebok · Regno Unito",
+    "Reebok · United Kingdom"
+   ],
+   [
+    "brands-New Balance",
+    "In quale Paese è nata l’azienda New Balance?",
+    "In which country was New Balance founded?",
+    "Stati Uniti",
+    "United States",
+    "New Balance · Stati Uniti",
+    "New Balance · United States"
+   ],
+   [
+    "brands-Bic",
+    "In quale Paese è nata l’azienda Bic?",
+    "In which country was Bic founded?",
+    "Francia",
+    "France",
+    "Bic · Francia",
+    "Bic · France"
+   ],
+   [
+    "brands-Nespresso",
+    "In quale Paese è nata l’azienda Nespresso?",
+    "In which country was Nespresso founded?",
+    "Svizzera",
+    "Switzerland",
+    "Nespresso · Svizzera",
+    "Nespresso · Switzerland"
+   ],
+   [
+    "brands-GoPro",
+    "In quale Paese è nata l’azienda GoPro?",
+    "In which country was GoPro founded?",
+    "Stati Uniti",
+    "United States",
+    "GoPro · Stati Uniti",
+    "GoPro · United States"
+   ],
+   [
+    "brands-Atari",
+    "In quale Paese è nata l’azienda Atari?",
+    "In which country was Atari founded?",
+    "Stati Uniti",
+    "United States",
+    "Atari · Stati Uniti",
+    "Atari · United States"
+   ],
+   [
+    "brands-Swarovski",
+    "In quale Paese è nata l’azienda Swarovski?",
+    "In which country was Swarovski founded?",
+    "Austria",
+    "Austria",
+    "Swarovski · Austria",
+    "Swarovski · Austria"
+   ],
+   [
+    "brands-Barilla",
+    "In quale Paese è nata l’azienda Barilla?",
+    "In which country was Barilla founded?",
+    "Italia",
+    "Italy",
+    "Barilla · Italia",
+    "Barilla · Italy"
+   ],
+   [
+    "brands-Dell",
+    "In quale Paese è nata l’azienda Dell?",
+    "In which country was Dell founded?",
+    "Stati Uniti",
+    "United States",
+    "Dell · Stati Uniti",
+    "Dell · United States"
+   ],
+   [
+    "brands-Volvo",
+    "In quale Paese è nata l’azienda Volvo?",
+    "In which country was Volvo founded?",
+    "Svezia",
+    "Sweden",
+    "Volvo · Svezia",
+    "Volvo · Sweden"
+   ],
+   [
+    "brands-Lindt",
+    "In quale Paese è nata l’azienda Lindt?",
+    "In which country was Lindt founded?",
+    "Svizzera",
+    "Switzerland",
+    "Lindt · Svizzera",
+    "Lindt · Switzerland"
+   ]
+  ]
+ },
+ "places": {
+  "source": "https://www.britannica.com/place/",
+  "kind": "name",
+  "rows": [
+   [
+    "places-il Museo del Prado/the Prado Museum",
+    "In quale città si trova il Museo del Prado?",
+    "Which city is home to the Prado Museum?",
+    "Madrid",
+    "Madrid",
+    "il Museo del Prado · Madrid",
+    "the Prado Museum · Madrid"
+   ],
+   [
+    "places-la Galleria degli Uffizi/the Uffizi Gallery",
+    "In quale città si trova la Galleria degli Uffizi?",
+    "Which city is home to the Uffizi Gallery?",
+    "Firenze",
+    "Florence",
+    "la Galleria degli Uffizi · Firenze",
+    "the Uffizi Gallery · Florence"
+   ],
+   [
+    "places-il museo dell’Acropoli/the Acropolis Museum",
+    "In quale città si trova il museo dell’Acropoli?",
+    "Which city is home to the Acropolis Museum?",
+    "Atene",
+    "Athens",
+    "il museo dell’Acropoli · Atene",
+    "the Acropolis Museum · Athens"
+   ],
+   [
+    "places-la Tate Modern/Tate Modern",
+    "In quale città si trova la Tate Modern?",
+    "Which city is home to Tate Modern?",
+    "Londra",
+    "London",
+    "la Tate Modern · Londra",
+    "Tate Modern · London"
+   ],
+   [
+    "places-il Rijksmuseum/the Rijksmuseum",
+    "In quale città si trova il Rijksmuseum?",
+    "Which city is home to the Rijksmuseum?",
+    "Amsterdam",
+    "Amsterdam",
+    "il Rijksmuseum · Amsterdam",
+    "the Rijksmuseum · Amsterdam"
+   ],
+   [
+    "places-il Museo Egizio di via Accademia delle Scienze/the Egyptian Museum near Piazza Carignano",
+    "In quale città si trova il Museo Egizio di via Accademia delle Scienze?",
+    "Which city is home to the Egyptian Museum near Piazza Carignano?",
+    "Torino",
+    "Turin",
+    "il Museo Egizio di via Accademia delle Scienze · Torino",
+    "the Egyptian Museum near Piazza Carignano · Turin"
+   ],
+   [
+    "places-il Musée d’Orsay/the Musée d’Orsay",
+    "In quale città si trova il Musée d’Orsay?",
+    "Which city is home to the Musée d’Orsay?",
+    "Parigi",
+    "Paris",
+    "il Musée d’Orsay · Parigi",
+    "the Musée d’Orsay · Paris"
+   ],
+   [
+    "places-il museo di Vasa/the Vasa Museum",
+    "In quale città si trova il museo di Vasa?",
+    "Which city is home to the Vasa Museum?",
+    "Stoccolma",
+    "Stockholm",
+    "il museo di Vasa · Stoccolma",
+    "the Vasa Museum · Stockholm"
+   ],
+   [
+    "places-il museo MUNCH inaugurato nel 2021/the MUNCH museum opened in 2021",
+    "In quale città si trova il museo MUNCH inaugurato nel 2021?",
+    "Which city is home to the MUNCH museum opened in 2021?",
+    "Oslo",
+    "Oslo",
+    "il museo MUNCH inaugurato nel 2021 · Oslo",
+    "the MUNCH museum opened in 2021 · Oslo"
+   ],
+   [
+    "places-la Casa Batlló/Casa Batlló",
+    "In quale città si trova la Casa Batlló?",
+    "Which city is home to Casa Batlló?",
+    "Barcellona",
+    "Barcelona",
+    "la Casa Batlló · Barcellona",
+    "Casa Batlló · Barcelona"
+   ],
+   [
+    "places-il Ponte Carlo/Charles Bridge",
+    "In quale città si trova il Ponte Carlo?",
+    "Which city is home to Charles Bridge?",
+    "Praga",
+    "Prague",
+    "il Ponte Carlo · Praga",
+    "Charles Bridge · Prague"
+   ],
+   [
+    "places-il castello di Schönbrunn/Schönbrunn Palace",
+    "In quale città si trova il castello di Schönbrunn?",
+    "Which city is home to Schönbrunn Palace?",
+    "Vienna",
+    "Vienna",
+    "il castello di Schönbrunn · Vienna",
+    "Schönbrunn Palace · Vienna"
+   ],
+   [
+    "places-il museo del Titanic nel quartiere Titanic Quarter/the Titanic museum in the Titanic Quarter",
+    "In quale città si trova il museo del Titanic nel quartiere Titanic Quarter?",
+    "Which city is home to the Titanic museum in the Titanic Quarter?",
+    "Belfast",
+    "Belfast",
+    "il museo del Titanic nel quartiere Titanic Quarter · Belfast",
+    "the Titanic museum in the Titanic Quarter · Belfast"
+   ],
+   [
+    "places-il museo dell’Ermitage/the State Hermitage Museum",
+    "In quale città si trova il museo dell’Ermitage?",
+    "Which city is home to the State Hermitage Museum?",
+    "San Pietroburgo",
+    "Saint Petersburg",
+    "il museo dell’Ermitage · San Pietroburgo",
+    "the State Hermitage Museum · Saint Petersburg"
+   ],
+   [
+    "places-il quartiere di Shibuya/the district of Shibuya",
+    "In quale città si trova il quartiere di Shibuya?",
+    "Which city is home to the district of Shibuya?",
+    "Tokyo",
+    "Tokyo",
+    "il quartiere di Shibuya · Tokyo",
+    "the district of Shibuya · Tokyo"
+   ],
+   [
+    "places-la torre di Belém/Belém Tower",
+    "In quale città si trova la torre di Belém?",
+    "Which city is home to Belém Tower?",
+    "Lisbona",
+    "Lisbon",
+    "la torre di Belém · Lisbona",
+    "Belém Tower · Lisbon"
+   ],
+   [
+    "places-il ponte sul Bosforo del 1973/the Bosphorus Bridge opened in 1973",
+    "In quale città si trova il ponte sul Bosforo del 1973?",
+    "Which city is home to the Bosphorus Bridge opened in 1973?",
+    "Istanbul",
+    "Istanbul",
+    "il ponte sul Bosforo del 1973 · Istanbul",
+    "the Bosphorus Bridge opened in 1973 · Istanbul"
+   ],
+   [
+    "places-la CN Tower/the CN Tower",
+    "In quale città si trova la CN Tower?",
+    "Which city is home to the CN Tower?",
+    "Toronto",
+    "Toronto",
+    "la CN Tower · Toronto",
+    "the CN Tower · Toronto"
+   ],
+   [
+    "places-il celebre teatro La Fenice/the La Fenice opera house",
+    "In quale città si trova il celebre teatro La Fenice?",
+    "Which city is home to the La Fenice opera house?",
+    "Venezia",
+    "Venice",
+    "il celebre teatro La Fenice · Venezia",
+    "the La Fenice opera house · Venice"
+   ],
+   [
+    "places-lo stadio Maracanã/Maracanã Stadium",
+    "In quale città si trova lo stadio Maracanã?",
+    "Which city is home to Maracanã Stadium?",
+    "Rio de Janeiro",
+    "Rio de Janeiro",
+    "lo stadio Maracanã · Rio de Janeiro",
+    "Maracanã Stadium · Rio de Janeiro"
+   ],
+   [
+    "places-lo stadio La Bombonera/La Bombonera stadium",
+    "In quale città si trova lo stadio La Bombonera?",
+    "Which city is home to La Bombonera stadium?",
+    "Buenos Aires",
+    "Buenos Aires",
+    "lo stadio La Bombonera · Buenos Aires",
+    "La Bombonera stadium · Buenos Aires"
+   ],
+   [
+    "places-il teatro alla Scala/La Scala opera house",
+    "In quale città si trova il teatro alla Scala?",
+    "Which city is home to La Scala opera house?",
+    "Milano",
+    "Milan",
+    "il teatro alla Scala · Milano",
+    "La Scala opera house · Milan"
+   ],
+   [
+    "places-il parco Tivoli aperto nel 1843/Tivoli Gardens opened in 1843",
+    "In quale città si trova il parco Tivoli aperto nel 1843?",
+    "Which city is home to Tivoli Gardens opened in 1843?",
+    "Copenaghen",
+    "Copenhagen",
+    "il parco Tivoli aperto nel 1843 · Copenaghen",
+    "Tivoli Gardens opened in 1843 · Copenhagen"
+   ],
+   [
+    "places-il monumento Atomium/the Atomium",
+    "In quale città si trova il monumento Atomium?",
+    "Which city is home to the Atomium?",
+    "Bruxelles",
+    "Brussels",
+    "il monumento Atomium · Bruxelles",
+    "the Atomium · Brussels"
+   ],
+   [
+    "places-la Porta di Brandeburgo su Pariser Platz/the historic Brandenburg Gate on Pariser Platz",
+    "In quale città si trova la Porta di Brandeburgo su Pariser Platz?",
+    "Which city is home to the historic Brandenburg Gate on Pariser Platz?",
+    "Berlino",
+    "Berlin",
+    "la Porta di Brandeburgo su Pariser Platz · Berlino",
+    "the historic Brandenburg Gate on Pariser Platz · Berlin"
+   ],
+   [
+    "places-la statua del David di Michelangelo originale/Michelangelo’s original David",
+    "In quale città si trova la statua del David di Michelangelo originale?",
+    "Which city is home to Michelangelo’s original David?",
+    "Firenze",
+    "Florence",
+    "la statua del David di Michelangelo originale · Firenze",
+    "Michelangelo’s original David · Florence"
+   ],
+   [
+    "places-la sede centrale dell’ONU/UN headquarters",
+    "In quale città si trova la sede centrale dell’ONU?",
+    "Which city is home to UN headquarters?",
+    "New York",
+    "New York",
+    "la sede centrale dell’ONU · New York",
+    "UN headquarters · New York"
+   ],
+   [
+    "places-la sede centrale dell’OMS/World Health Organization headquarters",
+    "In quale città si trova la sede centrale dell’OMS?",
+    "Which city is home to World Health Organization headquarters?",
+    "Ginevra",
+    "Geneva",
+    "la sede centrale dell’OMS · Ginevra",
+    "World Health Organization headquarters · Geneva"
+   ],
+   [
+    "places-la sede della NASA/NASA headquarters",
+    "In quale città si trova la sede della NASA?",
+    "Which city is home to NASA headquarters?",
+    "Washington DC",
+    "Washington DC",
+    "la sede della NASA · Washington DC",
+    "NASA headquarters · Washington DC"
+   ],
+   [
+    "places-la torre Space Needle/the Space Needle",
+    "In quale città si trova la torre Space Needle?",
+    "Which city is home to the Space Needle?",
+    "Seattle",
+    "Seattle",
+    "la torre Space Needle · Seattle",
+    "the Space Needle · Seattle"
+   ]
+  ]
+ },
+ "counts": {
+  "source": "https://www.britannica.com/",
+  "kind": "count",
+  "rows": [
+   [
+    "counts-Quanti tasti ha un pianoforte moderno standard?/How many keys does a standard modern piano have?",
+    "Quanti tasti ha un pianoforte moderno standard?",
+    "How many keys does a standard modern piano have?",
+    "88",
+    "88",
+    "52 bianchi e 36 neri.",
+    "52 white and 36 black."
+   ],
+   [
+    "counts-Quante palle ci sono a inizio partita nello snooker standard, bianca inclusa?/How many balls start a standard snooker game, including the cue ball?",
+    "Quante palle ci sono a inizio partita nello snooker standard, bianca inclusa?",
+    "How many balls start a standard snooker game, including the cue ball?",
+    "22",
+    "22",
+    "15 rosse, 6 colorate e la bianca.",
+    "15 reds, six colours and the cue ball."
+   ],
+   [
+    "counts-Quante caselle ha una scacchiera standard?/How many squares make up a standard chessboard?",
+    "Quante caselle ha una scacchiera standard?",
+    "How many squares make up a standard chessboard?",
+    "64",
+    "64",
+    "Otto righe da otto caselle.",
+    "Eight rows of eight."
+   ],
+   [
+    "counts-Quanti pezzi ci sono in totale a inizio partita a scacchi?/How many pieces start on a chessboard in total?",
+    "Quanti pezzi ci sono in totale a inizio partita a scacchi?",
+    "How many pieces start on a chessboard in total?",
+    "32",
+    "32",
+    "Sedici per giocatore.",
+    "Sixteen per player."
+   ],
+   [
+    "counts-Quante caselle ha il percorso del Monopoly classico?/How many spaces are on a classic Monopoly board?",
+    "Quante caselle ha il percorso del Monopoly classico?",
+    "How many spaces are on a classic Monopoly board?",
+    "40",
+    "40",
+    "Include anche le quattro caselle d’angolo.",
+    "That includes the four corner squares."
+   ],
+   [
+    "counts-Quanti punti ci sono in totale sulle sei facce di un dado classico?/How many dots are on all six sides of a standard die combined?",
+    "Quanti punti ci sono in totale sulle sei facce di un dado classico?",
+    "How many dots are on all six sides of a standard die combined?",
+    "21",
+    "21",
+    "Le tre coppie di facce opposte sommano sette ciascuna.",
+    "Each of the three opposite pairs totals seven."
+   ],
+   [
+    "counts-Quanti adesivi ha un cubo di Rubik 3×3 classico?/How many stickers are on a classic 3×3 Rubik’s Cube?",
+    "Quanti adesivi ha un cubo di Rubik 3×3 classico?",
+    "How many stickers are on a classic 3×3 Rubik’s Cube?",
+    "54",
+    "54",
+    "Sei facce con nove adesivi ciascuna.",
+    "Six faces with nine stickers each."
+   ],
+   [
+    "counts-Quante tessere ha un domino doppio sei?/How many tiles are in a double-six domino set?",
+    "Quante tessere ha un domino doppio sei?",
+    "How many tiles are in a double-six domino set?",
+    "28",
+    "28",
+    "Le coppie non ordinate da zero a sei includono i doppi.",
+    "The unordered pairs from zero through six include doubles."
+   ],
+   [
+    "counts-Quanti denti ha una dentatura umana adulta completa, inclusi quelli del giudizio?/How many teeth are in a full adult set including wisdom teeth?",
+    "Quanti denti ha una dentatura umana adulta completa, inclusi quelli del giudizio?",
+    "How many teeth are in a full adult set including wisdom teeth?",
+    "32",
+    "32",
+    "Sedici per arcata, inclusi due denti del giudizio.",
+    "Sixteen per jaw, including two wisdom teeth."
+   ],
+   [
+    "counts-Quante ossa ha di norma lo scheletro umano adulto?/How many bones are typically in an adult human skeleton?",
+    "Quante ossa ha di norma lo scheletro umano adulto?",
+    "How many bones are typically in an adult human skeleton?",
+    "206",
+    "206",
+    "Alcune ossa si fondono durante la crescita.",
+    "Some bones fuse during growth."
+   ],
+   [
+    "counts-Quanti cuori ha un polpo?/How many hearts does an octopus have?",
+    "Quanti cuori ha un polpo?",
+    "How many hearts does an octopus have?",
+    "3",
+    "3",
+    "Due pompano sangue alle branchie e uno al resto del corpo.",
+    "Two pump blood to the gills and one to the rest of the body."
+   ],
+   [
+    "counts-Quante vertebre cervicali ha una giraffa?/How many neck vertebrae does a giraffe have?",
+    "Quante vertebre cervicali ha una giraffa?",
+    "How many neck vertebrae does a giraffe have?",
+    "7",
+    "7",
+    "Lo stesso numero dell’essere umano.",
+    "The same number as in a human neck."
+   ],
+   [
+    "counts-Quanti minuti dura un tempo regolamentare nella pallamano senior?/How many minutes are in a standard half of adult team handball?",
+    "Quanti minuti dura un tempo regolamentare nella pallamano senior?",
+    "How many minutes are in a standard half of adult team handball?",
+    "30",
+    "30",
+    "Due tempi fanno un’ora di gioco.",
+    "Two halves add up to one hour."
+   ],
+   [
+    "counts-Quanti minuti dura un quarto NBA senza supplementari?/How many minutes are in a regulation NBA quarter?",
+    "Quanti minuti dura un quarto NBA senza supplementari?",
+    "How many minutes are in a regulation NBA quarter?",
+    "12",
+    "12",
+    "La durata regolamentare è di 48 minuti in quattro quarti.",
+    "Regulation time is 48 minutes across four quarters."
+   ],
+   [
+    "counts-Quante buche si giocano in un giro completo al Masters di golf?/How many holes make up one round at the Masters golf tournament?",
+    "Quante buche si giocano in un giro completo al Masters di golf?",
+    "How many holes make up one round at the Masters golf tournament?",
+    "18",
+    "18",
+    "Quattro giri completi fanno 72 buche.",
+    "Four full rounds add up to 72 holes."
+   ],
+   [
+    "counts-Quante corde ha un violoncello standard?/How many strings does a standard cello have?",
+    "Quante corde ha un violoncello standard?",
+    "How many strings does a standard cello have?",
+    "4",
+    "4",
+    "Le corde sono accordate in do, sol, re e la.",
+    "The strings are tuned to C, G, D and A."
+   ],
+   [
+    "counts-Quante corde ha un’arpa da concerto moderna a pedali standard?/How many strings does a standard modern concert pedal harp have?",
+    "Quante corde ha un’arpa da concerto moderna a pedali standard?",
+    "How many strings does a standard modern concert pedal harp have?",
+    "47",
+    "47",
+    "I sette pedali cambiano l’altezza delle corde.",
+    "Seven pedals change the pitches of the strings."
+   ],
+   [
+    "counts-Quanti punti vale una meta nel rugby union?/How many points is a try worth in rugby union?",
+    "Quanti punti vale una meta nel rugby union?",
+    "How many points is a try worth in rugby union?",
+    "5",
+    "5",
+    "Con la trasformazione si arriva a sette punti.",
+    "A successful conversion brings the total to seven."
+   ],
+   [
+    "counts-Quanti titolari schiera una squadra nel rugby union classico?/How many players start for one team in rugby union’s full format?",
+    "Quanti titolari schiera una squadra nel rugby union classico?",
+    "How many players start for one team in rugby union’s full format?",
+    "15",
+    "15",
+    "Otto avanti e sette trequarti e mediani.",
+    "Eight forwards and seven backs."
+   ],
+   [
+    "counts-Quanti punti vale il centro interno del bersaglio nelle freccette classiche?/How many points is the inner bull worth in standard darts?",
+    "Quanti punti vale il centro interno del bersaglio nelle freccette classiche?",
+    "How many points is the inner bull worth in standard darts?",
+    "50",
+    "50",
+    "L’anello esterno del centro ne vale invece 25.",
+    "The outer bull is worth 25."
+   ],
+   [
+    "counts-Quanti minuti regolamentari si giocano in una partita di rugby union senior?/How many regulation minutes are played in a senior rugby union match?",
+    "Quanti minuti regolamentari si giocano in una partita di rugby union senior?",
+    "How many regulation minutes are played in a senior rugby union match?",
+    "80",
+    "80",
+    "Due tempi di quaranta minuti.",
+    "Two halves of forty minutes."
+   ],
+   [
+    "counts-Quante carte ha un mazzo di tarocchi standard completo?/How many cards are in a complete standard tarot deck?",
+    "Quante carte ha un mazzo di tarocchi standard completo?",
+    "How many cards are in a complete standard tarot deck?",
+    "78",
+    "78",
+    "22 arcani maggiori e 56 minori.",
+    "22 major and 56 minor arcana."
+   ],
+   [
+    "counts-Quante caselle ci sono sulla ruota della roulette europea a zero singolo?/How many pockets are on a single-zero European roulette wheel?",
+    "Quante caselle ci sono sulla ruota della roulette europea a zero singolo?",
+    "How many pockets are on a single-zero European roulette wheel?",
+    "37",
+    "37",
+    "Ci sono 36 numeri più lo zero.",
+    "There are 36 numbers plus zero."
+   ],
+   [
+    "counts-Quanti colori ha la bandiera nazionale del Sudafrica?/How many colours are on the South African national flag?",
+    "Quanti colori ha la bandiera nazionale del Sudafrica?",
+    "How many colours are on the South African national flag?",
+    "6",
+    "6",
+    "Rosso, blu, verde, nero, bianco e oro.",
+    "Red, blue, green, black, white and gold."
+   ],
+   [
+    "counts-Quanti tasti neri ha un pianoforte standard da 88 tasti?/How many black keys does a standard 88-key piano have?",
+    "Quanti tasti neri ha un pianoforte standard da 88 tasti?",
+    "How many black keys does a standard 88-key piano have?",
+    "36",
+    "36",
+    "Ci sono anche 52 tasti bianchi.",
+    "There are also 52 white keys."
+   ],
+   [
+    "counts-Quanti stati compongono il Messico, esclusa Città del Messico?/How many states are in Mexico, excluding Mexico City?",
+    "Quanti stati compongono il Messico, esclusa Città del Messico?",
+    "How many states are in Mexico, excluding Mexico City?",
+    "31",
+    "31",
+    "Con Città del Messico si arriva a 32 entità federali.",
+    "Including Mexico City brings the total to 32 federal entities."
+   ],
+   [
+    "counts-Quanti cantoni ha la Svizzera?/How many cantons does Switzerland have?",
+    "Quanti cantoni ha la Svizzera?",
+    "How many cantons does Switzerland have?",
+    "26",
+    "26",
+    "Ogni cantone ha una propria costituzione.",
+    "Each canton has its own constitution."
+   ],
+   [
+    "counts-Quanti stati federati ha la Germania?/How many federal states does Germany have?",
+    "Quanti stati federati ha la Germania?",
+    "How many federal states does Germany have?",
+    "16",
+    "16",
+    "Tra questi ci sono le città-stato di Berlino, Amburgo e Brema.",
+    "They include the city-states of Berlin, Hamburg and Bremen."
+   ],
+   [
+    "counts-Quante prefetture ha il Giappone?/How many prefectures does Japan have?",
+    "Quante prefetture ha il Giappone?",
+    "How many prefectures does Japan have?",
+    "47",
+    "47",
+    "Anche Tokyo rientra nel conteggio.",
+    "Tokyo is included in the count."
+   ],
+   [
+    "counts-Quante province ha il Canada?/How many provinces does Canada have?",
+    "Quante province ha il Canada?",
+    "How many provinces does Canada have?",
+    "10",
+    "10",
+    "Si aggiungono tre territori.",
+    "There are also three territories."
+   ],
+   [
+    "counts-Quanti caratteri ha il codice ISBN moderno, senza trattini?/How many digits does a modern ISBN have?",
+    "Quanti caratteri ha il codice ISBN moderno, senza trattini?",
+    "How many digits does a modern ISBN have?",
+    "13",
+    "13",
+    "Il vecchio formato ne usava dieci.",
+    "The older format used ten."
+   ],
+   [
+    "counts-Quanti lati ha una moneta britannica da 50 pence?/How many sides does a British 50p coin have?",
+    "Quanti lati ha una moneta britannica da 50 pence?",
+    "How many sides does a British 50p coin have?",
+    "7",
+    "7",
+    "La forma ha bordi curvi e larghezza costante.",
+    "The curved edges give it a constant width."
+   ]
+  ]
+ },
+ "tech": {
+  "source": "https://www.computerhistory.org/timeline/",
+  "kind": "year",
+  "rows": [
+   [
+    "tech-fu inviato il primo SMS/was the first SMS sent",
+    "In che anno fu inviato il primo SMS?",
+    "In what year was the first SMS sent?",
+    "1992",
+    "1992",
+    "fu inviato il primo SMS · 1992",
+    "was the first SMS sent · 1992"
+   ],
+   [
+    "tech-fu presentato il primo iPhone/was the first iPhone unveiled",
+    "In che anno fu presentato il primo iPhone?",
+    "In what year was the first iPhone unveiled?",
+    "2007",
+    "2007",
+    "fu presentato il primo iPhone · 2007",
+    "was the first iPhone unveiled · 2007"
+   ],
+   [
+    "tech-fu fondata Microsoft/was Microsoft founded",
+    "In che anno fu fondata Microsoft?",
+    "In what year was Microsoft founded?",
+    "1975",
+    "1975",
+    "fu fondata Microsoft · 1975",
+    "was Microsoft founded · 1975"
+   ],
+   [
+    "tech-fu fondata Apple/was Apple founded",
+    "In che anno fu fondata Apple?",
+    "In what year was Apple founded?",
+    "1976",
+    "1976",
+    "fu fondata Apple · 1976",
+    "was Apple founded · 1976"
+   ],
+   [
+    "tech-fu fondata Google/was Google founded",
+    "In che anno fu fondata Google?",
+    "In what year was Google founded?",
+    "1998",
+    "1998",
+    "fu fondata Google · 1998",
+    "was Google founded · 1998"
+   ],
+   [
+    "tech-fu caricato il primo video su YouTube/was the first video uploaded to YouTube",
+    "In che anno fu caricato il primo video su YouTube?",
+    "In what year was the first video uploaded to YouTube?",
+    "2005",
+    "2005",
+    "fu caricato il primo video su YouTube · 2005",
+    "was the first video uploaded to YouTube · 2005"
+   ],
+   [
+    "tech-fu lanciata Wikipedia/did Wikipedia launch",
+    "In che anno fu lanciata Wikipedia?",
+    "In what year did Wikipedia launch?",
+    "2001",
+    "2001",
+    "fu lanciata Wikipedia · 2001",
+    "did Wikipedia launch · 2001"
+   ],
+   [
+    "tech-debuttò la prima PlayStation in Giappone/did the original PlayStation launch in Japan",
+    "In che anno debuttò la prima PlayStation in Giappone?",
+    "In what year did the original PlayStation launch in Japan?",
+    "1994",
+    "1994",
+    "debuttò la prima PlayStation in Giappone · 1994",
+    "did the original PlayStation launch in Japan · 1994"
+   ],
+   [
+    "tech-uscì il primo Game Boy in Giappone/was the first Game Boy released in Japan",
+    "In che anno uscì il primo Game Boy in Giappone?",
+    "In what year was the first Game Boy released in Japan?",
+    "1989",
+    "1989",
+    "uscì il primo Game Boy in Giappone · 1989",
+    "was the first Game Boy released in Japan · 1989"
+   ],
+   [
+    "tech-fu pubblicato il primo messaggio su Twitter/was the first tweet posted",
+    "In che anno fu pubblicato il primo messaggio su Twitter?",
+    "In what year was the first tweet posted?",
+    "2006",
+    "2006",
+    "fu pubblicato il primo messaggio su Twitter · 2006",
+    "was the first tweet posted · 2006"
+   ],
+   [
+    "tech-fu lanciato Instagram/did Instagram launch",
+    "In che anno fu lanciato Instagram?",
+    "In what year did Instagram launch?",
+    "2010",
+    "2010",
+    "fu lanciato Instagram · 2010",
+    "did Instagram launch · 2010"
+   ],
+   [
+    "tech-fu lanciato il primo iPod/did the first iPod launch",
+    "In che anno fu lanciato il primo iPod?",
+    "In what year did the first iPod launch?",
+    "2001",
+    "2001",
+    "fu lanciato il primo iPod · 2001",
+    "did the first iPod launch · 2001"
+   ],
+   [
+    "tech-uscì il primo Macintosh/was the original Macintosh released",
+    "In che anno uscì il primo Macintosh?",
+    "In what year was the original Macintosh released?",
+    "1984",
+    "1984",
+    "uscì il primo Macintosh · 1984",
+    "was the original Macintosh released · 1984"
+   ],
+   [
+    "tech-fu pubblicato Windows 1.0/was Windows 1.0 released",
+    "In che anno fu pubblicato Windows 1.0?",
+    "In what year was Windows 1.0 released?",
+    "1985",
+    "1985",
+    "fu pubblicato Windows 1.0 · 1985",
+    "was Windows 1.0 released · 1985"
+   ],
+   [
+    "tech-fu pubblicata la prima versione di Android per il mercato consumer/was the first commercial Android version released",
+    "In che anno fu pubblicata la prima versione di Android per il mercato consumer?",
+    "In what year was the first commercial Android version released?",
+    "2008",
+    "2008",
+    "fu pubblicata la prima versione di Android per il mercato consumer · 2008",
+    "was the first commercial Android version released · 2008"
+   ],
+   [
+    "tech-uscì Pong di Atari nelle sale giochi/did Atari release the arcade game Pong",
+    "In che anno uscì Pong di Atari nelle sale giochi?",
+    "In what year did Atari release the arcade game Pong?",
+    "1972",
+    "1972",
+    "uscì Pong di Atari nelle sale giochi · 1972",
+    "did Atari release the arcade game Pong · 1972"
+   ],
+   [
+    "tech-uscì Pac-Man nelle sale giochi giapponesi/did Pac-Man reach Japanese arcades",
+    "In che anno uscì Pac-Man nelle sale giochi giapponesi?",
+    "In what year did Pac-Man reach Japanese arcades?",
+    "1980",
+    "1980",
+    "uscì Pac-Man nelle sale giochi giapponesi · 1980",
+    "did Pac-Man reach Japanese arcades · 1980"
+   ],
+   [
+    "tech-fu presentata la prima Xbox al pubblico da Bill Gates a GDC/did Bill Gates unveil the original Xbox at GDC",
+    "In che anno fu presentata la prima Xbox al pubblico da Bill Gates a GDC?",
+    "In what year did Bill Gates unveil the original Xbox at GDC?",
+    "2000",
+    "2000",
+    "fu presentata la prima Xbox al pubblico da Bill Gates a GDC · 2000",
+    "did Bill Gates unveil the original Xbox at GDC · 2000"
+   ],
+   [
+    "tech-venne fondata Amazon/was Amazon founded",
+    "In che anno venne fondata Amazon?",
+    "In what year was Amazon founded?",
+    "1994",
+    "1994",
+    "venne fondata Amazon · 1994",
+    "was Amazon founded · 1994"
+   ],
+   [
+    "tech-fu lanciato Gmail in beta/did Gmail launch in beta",
+    "In che anno fu lanciato Gmail in beta?",
+    "In what year did Gmail launch in beta?",
+    "2004",
+    "2004",
+    "fu lanciato Gmail in beta · 2004",
+    "did Gmail launch in beta · 2004"
+   ]
+  ]
+ }
+}
