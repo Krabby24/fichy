@@ -13,7 +13,8 @@ const {
   awards,
   publicPlayers,
 } = require("./game");
-const { deal, replace, token: factToken } = require("./questions");
+const { deal, replace, display, token: factToken } = require("./questions");
+const { language, label, clean } = require("./answers");
 function createGame({
   log = (x) => console.log(JSON.stringify(x)),
   seconds = rules,
@@ -48,14 +49,17 @@ function createGame({
     !r.swapped &&
     Date.now() - r.started < 10000 &&
     !Object.keys(r.answers).length;
-  function emit(r) {
+  function emit(r, only) {
     const players = publicPlayers(r);
-    for (const p of connected(r)) {
+    for (const p of only ? [only] : connected(r)) {
+      const localized = r.q && display(r.q, p.lang);
+      const text = (c) =>
+        c.isCorrect ? localized.answer : label(r.q, c.text, p.lang);
       const view = {
         me: p.id,
         code: r.code,
         hostId: r.host,
-        language: r.lang,
+        language: p.lang,
         players,
         phase: r.phase,
         round: r.round,
@@ -69,10 +73,11 @@ function createGame({
               need: Math.floor(connected(r).length / 2) + 1,
             }
           : null,
-        fact: r.phase === "results" ? factToken(r.q.id) : r.discarded,
+        fact: r.q ? factToken(r.q.id) : undefined,
+        numeric: r.q?.numeric,
         remaining: Math.max(0, r.deadline - Date.now()),
         duration: r.duration,
-        question: r.q?.question,
+        question: localized?.question,
         answered: Object.keys(r.answers).length,
         submitted: Object.hasOwn(r.answers, p.id),
         placed: Object.hasOwn(r.bets, p.id),
@@ -81,11 +86,19 @@ function createGame({
       if (r.phase === "betting")
         view.cards = r.pool.map((c) => ({
           id: c.id,
-          text: c.text,
+          text: text(c),
           mine: c.authors.includes(p.id),
         }));
       if (r.phase === "results")
-        Object.assign(view, { results: r.results, before: r.before });
+        Object.assign(view, {
+          results: {
+            ...r.results,
+            correctAnswer: localized.answer,
+            hint: localized.hint,
+            pool: r.results.pool.map((c) => ({ ...c, text: text(c) })),
+          },
+          before: r.before,
+        });
       if (r.phase === "gameover")
         Object.assign(view, {
           ranking: [...players].sort((a, b) => b.fiches - a.fiches),
@@ -108,10 +121,16 @@ function createGame({
     r.deadline = Date.now() + sec * 1000;
     r.timer = setTimeout(() => advance(r), sec * 1000);
   }
+  function remember(p, q) {
+    const t = factToken(q.id);
+    p.history.delete(t);
+    p.history.add(t);
+    if (p.history.size > 350) p.history.delete(p.history.values().next().value);
+  }
   function round(r) {
     r.round++;
     r.votes = new Set();
-    r.discarded = undefined;
+
     r.revision = 0;
     r.answers = {};
     r.bets = {};
@@ -119,6 +138,8 @@ function createGame({
     r.results = null;
     r.pool = [];
     r.q = r.deck.shift();
+    r.played.add(r.q.id);
+    for (const p of connected(r)) remember(p, r.q);
     r.phase = "answering";
     r.started = Date.now();
     r.before = publicPlayers(r);
@@ -137,13 +158,13 @@ function createGame({
       r.phase = "results";
       r.deadline = 0;
       r.results = settle(r);
-      for (const player of connected(r)) player.history.add(factToken(r.q.id));
+
       const human = r.results.pool.filter(
         (c) => !c.isCorrect && c.authors.length,
       );
       log({
         event: "round",
-        lang: r.lang,
+        languages: [...new Set(connected(r).map((x) => x.lang))],
         fact: r.q.id,
         players: r.before.length,
         answered: Object.keys(r.answers).length,
@@ -251,11 +272,6 @@ function createGame({
             } while (rooms.has(key));
             r = {
               code: key,
-              lang: ["it", "en", "es", "fr", "de", "pt-BR"].includes(
-                msg.language,
-              )
-                ? msg.language
-                : "it",
               players: {},
               phase: "lobby",
               round: 0,
@@ -287,6 +303,8 @@ function createGame({
           reset(p);
           r.players[p.id] = p;
         }
+        p.lang = language(msg.language ?? p.lang);
+        if (r.q) remember(p, r.q);
         p.connected = true;
         p.socket = s;
         r.host ??= p.id;
@@ -294,6 +312,11 @@ function createGame({
         s.data = { room: r, player: p };
         ack(null, { token: p.token, code: r.code });
         return emit(r);
+      }
+      if (type === "language" && r && p.socket === s) {
+        p.lang = language(msg.language);
+        ack(null);
+        return emit(r, p);
       }
       if (
         !r ||
@@ -313,12 +336,13 @@ function createGame({
         r.votes.add(p.id);
         const ps = connected(r);
         if (ps.filter((x) => r.votes.has(x.id)).length > ps.length / 2) {
-          log({ event: "swap", fact: r.q.id, lang: r.lang });
-          r.discarded = factToken(r.q.id);
-          for (const x of ps) x.history.add(r.discarded);
+          log({ event: "swap", fact: r.q.id });
+
           r.swapped = true;
           r.revision++;
           r.q = replace(r, recent, ps);
+          r.played.add(r.q.id);
+          for (const x of ps) remember(x, r.q);
           r.started = Date.now();
           clock(r, seconds.answer);
         }
@@ -327,9 +351,10 @@ function createGame({
         r.phase === "answering" &&
         !Object.hasOwn(r.answers, p.id)
       ) {
-        const a = typeof msg.answer === "string" ? msg.answer.trim() : "";
+        const a = typeof msg.answer === "string" ? clean(msg.answer) : "";
         if (!norm(a) || a.length > 40) return ack("invalid");
-        r.answers[p.id] = a;
+        if (r.q.numeric && !/^\d{1,8}$/.test(a)) return ack("invalid");
+        r.answers[p.id] = r.q.numeric ? String(Number(a)) : label(r.q, a, "en");
       } else if (
         type === "bet" &&
         r.phase === "betting" &&
@@ -343,7 +368,7 @@ function createGame({
         !r.flags.has(p.id)
       ) {
         r.flags.add(p.id);
-        log({ event: "flag", fact: r.q.id, lang: r.lang });
+        log({ event: "flag", fact: r.q.id, lang: p.lang });
       } else if (
         p.id === r.host &&
         type === "start" &&
@@ -355,7 +380,8 @@ function createGame({
           else delete r.players[x.id];
         }
         r.swapped = false;
-        r.deck = deal(r.lang, r.seen, recent, connected(r));
+        r.played = new Set();
+        r.deck = deal("en", r.seen, recent, connected(r));
         r.game++;
         r.round = 0;
         r.gameStart = Date.now();
@@ -363,7 +389,7 @@ function createGame({
         log({
           event: r.game > 1 ? "rematch" : "start",
           players: connected(r).length,
-          lang: r.lang,
+          languages: [...new Set(connected(r).map((x) => x.lang))],
         });
         ack(null);
         return round(r);

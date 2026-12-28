@@ -97,3 +97,46 @@ test("a guest's history excludes facts across languages when fresh facts remain"
     deck.forEach((q) => history.add(token(q.id)));
   }
 });
+test("all localized answers and fillers refer to the same entity, preserving music names", () => {
+  const { label, languages } = require("../answers");
+  for (const q of bank.filter((q) => q.kind === "name")) {
+    for (const lang of languages) {
+      assert.equal(label(q, q[lang].answer, "en"), q.en.answer, q.id);
+      assert.equal(label(q, q.en.answer, lang), q[lang].answer, q.id);
+      for (const f of q.en.fakes)
+        assert.equal(label(q, label(q, f, lang), "en"), f, q.id);
+    }
+  }
+  assert.equal(label({ cat: "music" }, "Queen", "it"), "Queen");
+  assert.equal(label({ cat: "music" }, "London", "it"), "London");
+  assert.equal(label({ cat: "music" }, "The Doors", "fr"), "The Doors");
+  assert.equal(
+    label({ cat: "geography" }, "München", "it"),
+    "Monaco di Baviera",
+  );
+  assert.equal(label({ cat: "places" }, "Naples", "it"), "Napoli");
+  assert.equal(label({ cat: "brands" }, "Brasil", "en"), "Brazil");
+  assert.equal(label({ cat: "brands" }, "USA", "fr"), "États-Unis");
+});
+test("55 six-round games with a fresh browser history, switching rooms and languages", () => {
+  const { token } = require("../questions");
+  const history = new Set();
+  for (let game = 0; game < 55; game++) {
+    const deck = deal(game % 2 ? "de" : "es", [], [], [{ history }]);
+    assert.ok(deck.filter((q) => q.numeric).length >= 2);
+    for (const q of deck) {
+      assert.ok(!history.has(token(q.id)), q.id);
+      history.add(token(q.id));
+    }
+  }
+  assert.equal(history.size, 330);
+});
+test("do not recycle a count when other unseen numbers exist", () => {
+  const { token } = require("../questions");
+  const history = new Set(
+    bank.filter((q) => q.kind === "count").map((q) => token(q.id)),
+  );
+  const deck = deal("en", [], [], [{ history }]);
+  assert.ok(deck.every((q) => q.kind !== "count"));
+  assert.ok(deck.filter((q) => q.kind === "year").length >= 2);
+});

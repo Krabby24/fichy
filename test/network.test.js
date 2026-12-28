@@ -47,7 +47,11 @@ async function setup(t, n) {
   const a = client();
   await a.send("create", { language: "en", name: "A" });
   for (let i = 1; i < n; i++)
-    await client().send("join", { name: "guest" + i, code: a.session.code });
+    await client().send("join", {
+      name: "guest" + i,
+      code: a.session.code,
+      language: "en",
+    });
   await until(() => a.v?.players.length === n);
   await a.send("start");
   await until(() => clients.every((c) => c.v?.phase === "answering"));
@@ -61,7 +65,12 @@ for (const n of [2, 8])
         clients.every((c) => c.v.phase === "answering" && c.v.round === i),
       );
       for (const [j, c] of clients.entries())
-        assert.equal(await c.send("answer", { answer: "answer " + j }), null);
+        assert.equal(
+          await c.send("answer", {
+            answer: c.v.numeric ? String(j + 1) : "answer " + j,
+          }),
+          null,
+        );
       await until(() => clients.every((c) => c.v.phase === "betting"));
       for (const c of clients) {
         assert.ok(c.v.cards.length >= 4);
@@ -155,6 +164,79 @@ test("no swap after an answer", async (t) => {
   const {
     clients: [a, b],
   } = await setup(t, 2);
-  await a.send("answer", { answer: "Paris" });
+  await a.send("answer", { answer: "42" });
   assert.equal(await b.send("seen"), "stale");
+});
+test("one card and shared payout for London/Londra, with personal prompts, reveal and live language switch", async (t) => {
+  const {
+    clients: [a, b, c],
+    game,
+  } = await setup(t, 3);
+  const r = game.rooms.get(a.v.code);
+  const { bank, local } = require("../questions");
+  const item = bank.find(
+    (q) => q.cat === "geography" && q.en.answer === "Vienna",
+  );
+  r.q = local(item, "en");
+  const before = r.deadline;
+  for (const [client, language] of [
+    [a, "it"],
+    [b, "en"],
+    [c, "fr"],
+  ])
+    await client.send("language", { language });
+  await until(
+    () =>
+      a.v.question === item.it.question &&
+      b.v.question === item.en.question &&
+      c.v.question === item.fr.question,
+  );
+  assert.equal(r.deadline, before);
+  for (const [client, answer] of [
+    [a, "Londra"],
+    [b, "london"],
+    [c, "Vienne"],
+  ])
+    assert.equal(await client.send("answer", { answer }), null);
+  await until(() => [a, b, c].every((x) => x.v.phase === "betting"));
+  const card = a.v.cards.find((x) => x.text === "Londra");
+  assert.ok(card.mine);
+  for (const [client, text, correct] of [
+    [a, "Londra", "Vienna"],
+    [b, "London", "Vienna"],
+    [c, "Londres", "Vienne"],
+  ]) {
+    assert.deepEqual(
+      client.v.cards.map((x) => x.id),
+      a.v.cards.map((x) => x.id),
+    );
+    assert.equal(client.v.cards.filter((x) => x.text === text).length, 1);
+    assert.equal(client.v.cards.find((x) => x.id === card.id).text, text);
+    assert.ok(client.v.cards.some((x) => x.text === correct));
+    assert.ok(
+      client.v.cards.every(
+        (x) => Object.keys(x).sort().join() === "id,mine,text",
+      ),
+    );
+  }
+  await c.send("bet", { bets: { [card.id]: 10 } });
+  await c.send("language", { language: "de" });
+  await until(() => c.v.placed && c.v.language === "de");
+  assert.equal(c.v.cards.find((x) => x.mine).text, "Wien");
+  await a.send("bet", { bets: {} });
+  await b.send("bet", { bets: {} });
+  await until(() => [a, b, c].every((x) => x.v.phase === "results"));
+  assert.deepEqual(a.v.results.deltas, {
+    [a.v.me]: 5,
+    [b.v.me]: 5,
+    [c.v.me]: -10,
+  });
+  assert.equal(c.v.results.correctAnswer, "Wien");
+  assert.equal(a.v.results.correctAnswer, "Vienna");
+  assert.equal(a.v.results.pool.find((x) => x.id === card.id).text, "Londra");
+  assert.equal(c.v.results.pool.find((x) => x.id === card.id).text, "London");
+  await c.send("language", { language: "pt-BR" });
+  await until(() => c.v.results.correctAnswer === "Viena");
+  assert.deepEqual(a.v.results.deltas, c.v.results.deltas);
+  assert.equal(c.v.results.hint, item["pt-BR"].hint);
 });

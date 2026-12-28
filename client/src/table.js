@@ -27,8 +27,8 @@ export function translate(dict) {
     }
   }
 }
-export function Language({ value, onChange, label }) {
-  return (
+export function Language({ value, onChange, label, compact = false }) {
+  const selector = (
     <select
       value={value}
       aria-label={label}
@@ -40,6 +40,14 @@ export function Language({ value, onChange, label }) {
         </option>
       ))}
     </select>
+  );
+  return compact ? (
+    <label className="personal-language">
+      <span aria-hidden="true">{value.slice(0, 2).toUpperCase()}⌄</span>
+      {selector}
+    </label>
+  ) : (
+    selector
   );
 }
 export function Mascot({ mood = "" }) {

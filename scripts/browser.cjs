@@ -32,6 +32,16 @@ const { chromium } = require("playwright");
     await h.evaluate(() =>
       Promise.all(Array.from(document.images).map((i) => i.decode())),
     );
+    await h.waitForSelector(".hero-render.running");
+    await h.locator(".still-life").click();
+    const paused = await h.locator(".hero-render").evaluate((el) =>
+      el
+        .getAnimations({ subtree: true })
+        .filter((x) => x.effect.target.matches("[data-drop]"))
+        .every((a) => a.playState === "paused"),
+    );
+    if (!paused) throw Error("Stack animation did not pause");
+    await h.locator(".still-life").click();
     await h.waitForTimeout(500);
     await h.screenshot({ path: "home.png" });
     await g.goto(url);
@@ -47,13 +57,15 @@ const { chromium } = require("playwright");
       await g.locator(".brand").click();
     }
     await h.locator(".home-actions button").first().click();
-    await h.selectOption("form select", "es");
+    if (await h.locator("form select").count())
+      throw Error("Shared language picker");
     await h.fill("input", "Marco");
     await h.locator("form button").click();
     let code = await h.innerText(".room-code");
     await Promise.all(
       pages.slice(1).map(async (p, i) => {
         await p.goto(url + "/?room=" + code);
+        await p.selectOption("select", ["en", "es", "fr"][i]);
         await p.fill("#guest-name", "Guest " + i);
         await p.locator("form button").click();
         await p.locator(".lobby-grid").waitFor();
@@ -66,6 +78,13 @@ const { chromium } = require("playwright");
     await h.waitForSelector(".vote", { state: "detached" });
     await h.waitForSelector("#bluff-answer");
     await h.screenshot({ path: "answer.png" });
+    for (const [i, p] of pages.entries()) {
+      const lang = ["it", "en", "es", "fr"][i];
+      const q = game.rooms.get(code).q;
+      const expected = require("../questions").display(q, lang).question;
+      if ((await p.innerText(".question")) !== expected)
+        throw Error("Wrong question language " + lang);
+    }
     h.once("dialog", (d) => d.dismiss());
     await h.locator(".brand").click();
     for (let round = 1; round <= 6; round++) {
@@ -80,11 +99,20 @@ const { chromium } = require("playwright");
         await g.reload();
         await g.waitForSelector(".bet-tray");
         await h.screenshot({ path: "bet.png" });
+        await k.screenshot({ path: "tinyBet.png" });
+        if ((await g.locator("select").inputValue()) !== "en")
+          throw Error("Guest locale lost on resume");
       }
       await Promise.all(
         pages.map(async (p) => {
           await p.locator(".answer-option").first().click();
           await p.locator(".chip-row button").first().click();
+          if (round === 1 && p === g) {
+            await g.selectOption("select", "de");
+            await g.waitForSelector("html[lang=de]");
+            if (!(await g.locator(".has-bet").count()))
+              throw Error("Language switch cleared slip");
+          }
           if (round === 1) {
             await p.locator(".answer-option").nth(1).click();
             await p.locator(".all-in").click();
@@ -106,9 +134,8 @@ const { chromium } = require("playwright");
     await h.locator(".prizes button").click();
     console.log((await download).suggestedFilename());
     for (const p of pages)
-      console.log(
-        await p.evaluate(() => [innerWidth, document.body.scrollWidth]),
-      );
+      if (await p.evaluate(() => document.body.scrollWidth > innerWidth))
+        throw Error("Horizontal overflow");
     await h.locator(".results-actions .button-primary").click();
     await h.waitForSelector("#bluff-answer");
     h.once("dialog", (d) => d.accept());

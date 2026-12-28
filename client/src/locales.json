@@ -1,6 +1,5 @@
 {
   "it": {
-    "gameLanguage": "Lingua delle domande",
     "seen": "Già vista? Cambia",
     "leaveAsk": "Lasciare la partita e tornare alla home?",
     "music": "Musica",
@@ -27,10 +26,10 @@
     "started": "Partita in corso",
     "invalid": "Azione non valida",
     "stale": "Il turno è cambiato",
-    "network": "Connessione interrotta. Riprova."
+    "network": "Connessione interrotta. Riprova.",
+    "digits": "Solo cifre"
   },
   "en": {
-    "gameLanguage": "Question language",
     "seen": "Seen it? Swap",
     "leaveAsk": "Leave the game and go home?",
     "music": "Music",
@@ -57,10 +56,10 @@
     "started": "Game in progress",
     "invalid": "Invalid action",
     "stale": "Turn changed",
-    "network": "Connection lost. Try again."
+    "network": "Connection lost. Try again.",
+    "digits": "Digits only"
   },
   "es": {
-    "gameLanguage": "Idioma de las preguntas",
     "seen": "¿Ya la viste? Cambiar",
     "leaveAsk": "¿Salir de la partida y volver al inicio?",
     "music": "Música",
@@ -178,10 +177,10 @@
     "tutorialGuessText": "Apuesta por la verdad.",
     "tutorialBluff": "FAROL",
     "tutorialBluffText": "Haz que apuesten por tu mentira.",
-    "tutorialEnd": "Empiezas con 20. Si llegas a cero, recibes 3 para la siguiente ronda. Gana quien más tenga tras 6 rondas."
+    "tutorialEnd": "Empiezas con 20. Si llegas a cero, recibes 3 para la siguiente ronda. Gana quien más tenga tras 6 rondas.",
+    "digits": "Solo cifras"
   },
   "fr": {
-    "gameLanguage": "Langue des questions",
     "seen": "Déjà vue ? Changer",
     "leaveAsk": "Quitter la partie et revenir à l’accueil ?",
     "music": "Musique",
@@ -299,10 +298,10 @@
     "tutorialGuessText": "Mise sur la vérité.",
     "tutorialBluff": "BLUFFE",
     "tutorialBluffText": "Fais miser les autres sur ton mensonge.",
-    "tutorialEnd": "Tu commences avec 20. À zéro, tu reçois 3 jetons pour la manche suivante. Après 6 manches, le plus riche gagne."
+    "tutorialEnd": "Tu commences avec 20. À zéro, tu reçois 3 jetons pour la manche suivante. Après 6 manches, le plus riche gagne.",
+    "digits": "Chiffres uniquement"
   },
   "de": {
-    "gameLanguage": "Fragensprache",
     "seen": "Schon gesehen? Wechseln",
     "leaveAsk": "Spiel verlassen und zur Startseite zurückkehren?",
     "music": "Musik",
@@ -420,10 +419,10 @@
     "tutorialGuessText": "Setze auf die Wahrheit.",
     "tutorialBluff": "BLUFF",
     "tutorialBluffText": "Lass andere auf deine Lüge setzen.",
-    "tutorialEnd": "Du startest mit 20. Bei null bekommst du 3 für die nächste Runde. Nach 6 Runden gewinnen die meisten Chips."
+    "tutorialEnd": "Du startest mit 20. Bei null bekommst du 3 für die nächste Runde. Nach 6 Runden gewinnen die meisten Chips.",
+    "digits": "Nur Ziffern"
   },
   "pt-BR": {
-    "gameLanguage": "Idioma das perguntas",
     "seen": "Já viu? Trocar",
     "leaveAsk": "Sair da partida e voltar ao início?",
     "music": "Música",
@@ -541,6 +540,7 @@
     "tutorialGuessText": "Aposte na verdade.",
     "tutorialBluff": "BLEFE",
     "tutorialBluffText": "Faça os outros apostarem na sua mentira.",
-    "tutorialEnd": "Comece com 20. Se zerar, receba 3 para a próxima rodada. Após 6 rodadas, vence quem tiver mais fichas."
+    "tutorialEnd": "Comece com 20. Se zerar, receba 3 para a próxima rodada. Após 6 rodadas, vence quem tiver mais fichas.",
+    "digits": "Apenas dígitos"
   }
 }

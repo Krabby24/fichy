@@ -132,7 +132,7 @@ h2 { line-height: 1.2; }
 .answer-option:focus-visible { outline: 2px solid var(--action-focus); outline-offset: 3px; }
 .answer-tile.has-bet .answer-option { padding-right: 49px; }
 .answer-letter { font-weight: 750; font-size: .72rem; color: var(--muted-on-card); }
-.answer-text { min-width: 0; overflow-wrap: anywhere; text-transform: lowercase; }
+.answer-text { min-width: 0; overflow-wrap: anywhere; }
 .answer-side { display: flex; gap: 4px; flex-wrap: wrap; align-items: baseline; }
 .own-tag, .answer-bet { font-size: .74rem; font-weight: 650; }
 .own-tag { text-transform: lowercase; color: var(--muted-on-card); }

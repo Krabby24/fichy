@@ -43,6 +43,10 @@ function validate(items) {
         !Array.isArray(x.aliases) ||
         !Array.isArray(x.fakes) ||
         x.fakes.length < 4 ||
+        (q.kind === "name" && x.fakes.length !== q.en.fakes.length) ||
+        (q.cat === "music" &&
+          (x.answer !== q.en.answer ||
+            x.fakes.some((v, i) => v !== q.en.fakes[i]))) ||
         x.fakes.some((f) => !f.trim() || f.length > 40) ||
         /^\d+$/.test(x.answer) !== (q.kind !== "name") ||
         cards(local(q, lang), {}).length !== 4
@@ -137,7 +141,7 @@ ESEMPI DA EVITARE:
 → la domanda anticipa il nome dell'oggetto; sposta il retroscena nell'hint.
 
 
-Genera solo un array JSON di cinque fatti. Ogni fatto: id stringa univoca, cat e kind abbinati come in ${JSON.stringify(Object.fromEntries(bank.map((q) => [q.cat, q.kind])))}, source URL di riferimento da verificare, it, en, es, fr, de e pt-BR ciascuno con question, answer (stringa), hint esplicativo, aliases (array di varianti corrette), fakes (almeno 4 bluff credibili falsi). Tutte le versioni devono avere lo stesso significato. Includi un anno, una quantità e tre nomi. Non ripetere questi fatti: ${JSON.stringify(avoid)}. Nessun markdown.`,
+Genera solo un array JSON di cinque fatti. Ogni fatto: id stringa univoca, cat e kind abbinati come in ${JSON.stringify(Object.fromEntries(bank.map((q) => [q.cat, q.kind])))}, source URL di riferimento da verificare, it, en, es, fr, de e pt-BR ciascuno con question, answer (stringa), hint esplicativo, aliases (array di varianti corrette), fakes (almeno 4 bluff credibili falsi). Tutte le versioni devono avere lo stesso significato. Per geography, olympics e places la risposta è una città, per football e brands un paese o una nazionale, per music il nome originale di un gruppo. I fakes devono rappresentare le stesse entità nello stesso ordine in tutte le lingue. Includi un anno, una quantità e tre nomi. Non ripetere questi fatti: ${JSON.stringify(avoid)}. Nessun markdown.`,
   });
   const items = JSON.parse(result.output_text);
   if (!Array.isArray(items) || items.length !== 5)

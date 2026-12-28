@@ -1,5 +1,8 @@
 const bank = [...require("./bank"), ...require("./approved.json")];
 const { shuffle } = require("./game");
+const { catalog } = require("./answers");
+catalog(bank, require("./approved.json"));
+const byId = new Map(bank.map((q) => [q.id, q]));
 const aliases = [
   [
     "USA",
@@ -43,6 +46,7 @@ function local(item, lang) {
   return {
     ...data,
     id: item.id,
+    cat: item.cat,
     kind: item.kind,
     source: item.source,
     numeric: item.kind !== "name",
@@ -63,28 +67,85 @@ const tokens = new Map(
   ]),
 );
 const token = (id) => tokens.get(id);
-function choose(options, lang, seen, recent, players) {
-  // Prefer a new fact for everyone, then the least exposed. Break ties at random.
-  const history = new Set(seen);
+// Select in order of exposure, not by a fixed quota from a small category.
+// A year can replace an exhausted count bucket. Keep two numeric slots.
+function plan(seen, recent, players, reserved = new Set()) {
+  const ages = new Map(seen.map((id, i) => [id, i + 1]));
   const histories = players.map(
     (p) => new Map([...p.history].map((id, i) => [id, i + 1])),
   );
-  const scores = shuffle(options).map((q) => ({
-    q,
-    score:
-      (history.has(q.id) ? 100000 + seen.lastIndexOf(q.id) : 0) +
-      histories.reduce(
-        (n, h) =>
-          n +
-          (h.has(token(q.id))
-            ? 1000 + Math.min(350, h.get(token(q.id))) / 4
-            : 0),
-        0,
-      ) +
-      recent.lastIndexOf(q.id) +
-      1,
-  }));
-  const q = scores.sort((a, b) => a.score - b.score)[0].q;
+  const previous = new Set([
+    ...seen.slice(-6),
+    ...players.flatMap((p) =>
+      [...p.history].slice(-6).map((t) => fromToken.get(t)),
+    ),
+  ]);
+  const lastCategories = new Set([...previous].map((id) => byId.get(id)?.cat));
+  const lastAnswers = new Set(
+    [...previous].map((id) => byId.get(id)?.en.answer),
+  );
+  const used = new Set([...reserved].map((id) => byId.get(id)?.cat)),
+    answers = new Set([...reserved].map((id) => byId.get(id)?.en.answer));
+  const ready = shuffle(bank).map((q) => {
+    const exposures = histories
+      .map((h) => h.get(token(q.id)) || 0)
+      .filter(Boolean);
+    return {
+      q,
+      shown: exposures.length,
+      age: Math.max(0, ...exposures),
+      room: ages.get(q.id) || 0,
+      global: recent.lastIndexOf(q.id) + 1,
+    };
+  });
+  const fresh = ready.filter(
+    (x) => !x.room && !x.shown && !reserved.has(x.q.id),
+  );
+  const remaining = new Map();
+  for (const { q } of fresh)
+    remaining.set(q.cat, (remaining.get(q.cat) || 0) + 1);
+  const games = Math.max(1, Math.floor(fresh.length / 6));
+  // Distribute extra numeric rounds through the cycle instead of ending with six dates.
+  const numeric = fresh.filter((x) => x.q.kind !== "name").length;
+  const third =
+    numeric > 2 * games && (numeric >= 3 * games || games % 4 === 1);
+  const pick = (kind, requiredNumeric = false, preferKind = false) => {
+    const eligible = ready.filter(
+      ({ q }) => !reserved.has(q.id) && (!requiredNumeric || q.kind !== "name"),
+    );
+    const rank = ({ q, shown, age, room, global }) => [
+      Number(!!room || !!shown),
+      Number(!!room),
+      shown,
+      Math.max(room, age),
+      Number(preferKind && q.kind !== kind),
+      Number(used.has(q.cat)),
+      Number((q.kind === "name") !== (kind === "name")),
+      -Math.floor((remaining.get(q.cat) || 0) / games),
+      Number(q.kind !== kind),
+      Number(answers.has(q.en.answer)),
+      Number(lastAnswers.has(q.en.answer)),
+      Number(lastCategories.has(q.cat)),
+      global,
+    ];
+    let best, score;
+    for (const candidate of eligible) {
+      const next = rank(candidate);
+      const diff = score ? next.findIndex((x, i) => x !== score[i]) : -1;
+      if (!score || (diff !== -1 && next[diff] < score[diff])) {
+        best = candidate.q;
+        score = next;
+      }
+    }
+    used.add(best.cat);
+    answers.add(best.en.answer);
+    reserved.add(best.id);
+    return best;
+  };
+  return { pick, third };
+}
+const fromToken = new Map([...tokens].map(([id, t]) => [t, id]));
+function record(q, seen, recent, lang = "en") {
   seen.push(q.id);
   recent.push(q.id);
   if (seen.length > 350) seen.shift();
@@ -92,22 +153,22 @@ function choose(options, lang, seen, recent, players) {
   return local(q, lang);
 }
 function deal(lang, seen, recent, players = []) {
-  const pool = bank.filter((q) => q[lang]);
-  const deck = [];
-  const used = new Set();
-  for (const kind of ["count", "year", "name", "name", "name", "name"]) {
-    const options = pool.filter((q) => q.kind === kind && !used.has(q.cat));
-    const q = choose(options, lang, seen, recent, players);
-    used.add(options.find((x) => x.id === q.id).cat);
-    deck.push(q);
-  }
-  return shuffle(deck);
+  const { pick, third } = plan(seen, recent, players);
+  const deck = shuffle([
+    pick("count", true),
+    pick("year", true),
+    pick(third ? "year" : "name"),
+    ...Array.from({ length: 3 }, () => pick("name")),
+  ]);
+  return deck.map((q) => record(q, seen, recent, lang));
 }
 function replace(r, recent, players) {
-  const cat = bank.find((q) => q.id === r.q.id).cat;
-  const options = bank.filter(
-    (q) => q[r.lang] && q.cat === cat && q.id !== r.q.id,
-  );
-  return choose(options, r.lang, r.seen, recent, players);
+  const excluded = new Set([r.q.id, ...r.deck.map((q) => q.id), ...r.played]);
+  const { pick } = plan(r.seen, recent, players, excluded);
+  const q = pick(r.q.kind, r.q.numeric, true);
+  return record(q, r.seen, recent);
 }
-module.exports = { deal, local, bank, replace, token };
+function display(q, lang) {
+  return byId.get(q.id)[lang];
+}
+module.exports = { deal, local, bank, replace, token, display };

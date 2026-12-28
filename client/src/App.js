@@ -1,3 +1,4 @@
+import HomeScene, { LobbyWalker } from "./HomeScene";
 import {
   HomeAction,
   Mascot,
@@ -592,6 +593,7 @@ function TutorialModal({ onClose, t }) {
 }
 
 function HomeTableArt({ paused, t, onToggle }) {
+  const reduced = useReducedMotion();
   return (
     <div className="home-art" data-paused={paused}>
       <button
@@ -601,8 +603,7 @@ function HomeTableArt({ paused, t, onToggle }) {
         title={paused ? t.resumeMotion : t.pauseMotion}
         aria-label={paused ? t.resumeMotion : t.pauseMotion}
       >
-        <Mascot mood="peek" />
-        <img src="/hero.webp" alt="" className="hero-render" />
+        <HomeScene paused={paused} reduced={reduced} />
       </button>
     </div>
   );
@@ -665,15 +666,14 @@ function HomeScreen({ onHost, onJoin, language, onLanguageChange, t }) {
   );
 }
 
-function CreateRoomScreen({ onBack, onCreated, t, lang }) {
-  const [match, pick] = useState(lang);
+function CreateRoomScreen({ onBack, onCreated, t }) {
   const [name, setName] = useState("");
 
   const handleCreate = (event) => {
     event.preventDefault();
     if (!name.trim()) return;
 
-    onCreated(name.trim(), match);
+    onCreated(name.trim());
   };
   return (
     <Table t={t} className="table-entry">
@@ -686,8 +686,6 @@ function CreateRoomScreen({ onBack, onCreated, t, lang }) {
       </button>
       <h1>{t.createRoomTitle}</h1>
       <form className="form" onSubmit={handleCreate}>
-        <label>{t.gameLanguage}</label>
-        <Language label={t.gameLanguage} value={match} onChange={pick} />
         <label htmlFor="host-name">{t.nameAtTable}</label>
         <input
           id="host-name"
@@ -779,12 +777,9 @@ function LobbyScreen({ room, myId, onStart, t }) {
     <Table t={t} label={t.playersAtTable}>
       <div className="lobby-grid">
         <section>
-          <Mascot mood="waiting" />
+          <LobbyWalker />
           <span className="eyebrow">{t.roomCode}</span>
           <h1 className="room-code">{room.code}</h1>
-          <p>
-            {t.gameLanguage}: <strong>{languages[room.language]}</strong>
-          </p>
           <p className="muted">{t.shareCode}</p>
           <Invite code={room.code} t={t} />
           <div className="rule-note">
@@ -835,6 +830,7 @@ function PhaseHeading({ label, timeLeft, timeTotal, t }) {
 }
 
 function AnswerScreen({
+  numeric,
   vote,
   onVote,
   question,
@@ -879,8 +875,17 @@ function AnswerScreen({
           <input
             id="bluff-answer"
             value={answer}
-            onChange={(e) => setAnswer(e.target.value)}
-            maxLength={40}
+            onChange={(e) =>
+              setAnswer(
+                numeric
+                  ? e.target.value.normalize("NFKC").replace(/[^0-9]/g, "")
+                  : e.target.value,
+              )
+            }
+            inputMode={numeric ? "numeric" : "text"}
+            pattern={numeric ? "[0-9]{1,8}" : undefined}
+            placeholder={numeric ? t.digits : undefined}
+            maxLength={numeric ? 8 : 40}
             autoFocus
           />
           <button className="button button-primary" disabled={!answer.trim()}>
@@ -1245,10 +1250,8 @@ function ResultsScreen({
     ],
     [pool],
   );
-  const routes = React.useMemo(
-    () => getPayoutRoutes(pool, bets, players),
-    [pool, bets, players],
-  );
+  // Card IDs and payout routes are fixed for the round, even if labels change.
+  const [routes] = useState(() => getPayoutRoutes(pool, bets, players));
   const bypass = reduced || skipped;
   const allShown = bypass || sequence.shown >= pool.length;
   const settled = bypass || sequence.phase === "settled";
@@ -1636,8 +1639,15 @@ export default function App() {
     [dealing, deal] = useState(false);
   const ref = useRef(null),
     last = useRef(null);
-  const language = lang,
-    t = TRANSLATIONS[lang];
+  const language = view?.language || lang,
+    t = TRANSLATIONS[language];
+  const pref = useRef(lang);
+  function setLanguage(next) {
+    localStorage.setItem(LANGUAGE_STORAGE_KEY, next);
+    pref.current = next;
+    change(next);
+    if (view) ref.current?.sendGame("language", { language: next });
+  }
   const [musicChoice, setMusic] = useState(() =>
     localStorage.fichyMusic === "off" ? false : null,
   );
@@ -1701,7 +1711,8 @@ export default function App() {
       connect(true);
       setError("");
       const saved = sessionStorage.getItem(sessionKey());
-      if (saved) action("resume", JSON.parse(saved));
+      if (saved)
+        action("resume", { ...JSON.parse(saved), language: pref.current });
     });
     s.on("disconnect", () => connect(false));
     s.on("connect_error", () => connect(false));
@@ -1717,8 +1728,8 @@ export default function App() {
         prev.round !== v.round ||
         prev.game !== v.game ||
         prev.revision !== v.revision;
-      if (changed && v.fact) remember(v.fact);
-      if (!changed && v.phase === "results") {
+      if (v.fact && prev?.fact !== v.fact) remember(v.fact);
+      if (!changed && v.phase === "results" && v.language === prev.language) {
         v.results = prev.results;
         v.before = prev.before;
       }
@@ -1787,8 +1798,7 @@ export default function App() {
           <CreateRoomScreen
             t={t}
             onBack={back}
-            lang={lang}
-            onCreated={(name, language) =>
+            onCreated={(name) =>
               send("create", { name, language, history: historyIds() })
             }
           />
@@ -1797,14 +1807,11 @@ export default function App() {
         return (
           <JoinRoomScreen
             lang={lang}
-            change={(x) => {
-              localStorage.setItem(LANGUAGE_STORAGE_KEY, x);
-              change(x);
-            }}
+            change={setLanguage}
             t={t}
             onBack={back}
             onJoined={(name, code) =>
-              send("join", { name, code, history: historyIds() })
+              send("join", { name, code, language, history: historyIds() })
             }
           />
         );
@@ -1812,10 +1819,7 @@ export default function App() {
         <HomeScreen
           t={t}
           language={lang}
-          onLanguageChange={(x) => {
-            localStorage.setItem(LANGUAGE_STORAGE_KEY, x);
-            change(x);
-          }}
+          onLanguageChange={setLanguage}
           onHost={() => setScreen("create")}
           onJoin={() => setScreen("join")}
         />
@@ -1839,6 +1843,7 @@ export default function App() {
     if (v.phase === "answering")
       return (
         <AnswerScreen
+          numeric={v.numeric}
           key={v.revision}
           vote={v.vote}
           onVote={() => send("seen")}
@@ -1887,6 +1892,14 @@ export default function App() {
       <Tools.Provider
         value={
           <div className="utility">
+            {(v || screen === "create") && (
+              <Language
+                compact
+                label={t.languageLabel}
+                value={language}
+                onChange={setLanguage}
+              />
+            )}
             <button
               className="button button-quiet"
               aria-label={t.music}
