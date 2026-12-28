@@ -13,7 +13,7 @@ const {
   awards,
   publicPlayers,
 } = require("./game");
-const { deal } = require("./questions");
+const { deal, replace, token: factToken } = require("./questions");
 function createGame({
   log = (x) => console.log(JSON.stringify(x)),
   seconds = rules,
@@ -43,6 +43,11 @@ function createGame({
   );
   app.use(express.static(path.join(__dirname, "dist"), { maxAge: 0 }));
   const connected = (r) => Object.values(r.players).filter((p) => p.connected);
+  const voting = (r) =>
+    r.phase === "answering" &&
+    !r.swapped &&
+    Date.now() - r.started < 10000 &&
+    !Object.keys(r.answers).length;
   function emit(r) {
     const players = publicPlayers(r);
     for (const p of connected(r)) {
@@ -56,7 +61,15 @@ function createGame({
         round: r.round,
         game: r.game,
         total: rules.rounds,
-        cap: rules.cap,
+        revision: r.revision || 0,
+        vote: voting(r)
+          ? {
+              voted: r.votes.has(p.id),
+              count: connected(r).filter((x) => r.votes.has(x.id)).length,
+              need: Math.floor(connected(r).length / 2) + 1,
+            }
+          : null,
+        fact: r.phase === "results" ? factToken(r.q.id) : r.discarded,
         remaining: Math.max(0, r.deadline - Date.now()),
         duration: r.duration,
         question: r.q?.question,
@@ -97,6 +110,9 @@ function createGame({
   }
   function round(r) {
     r.round++;
+    r.votes = new Set();
+    r.discarded = undefined;
+    r.revision = 0;
     r.answers = {};
     r.bets = {};
     r.flags = new Set();
@@ -121,6 +137,7 @@ function createGame({
       r.phase = "results";
       r.deadline = 0;
       r.results = settle(r);
+      for (const player of connected(r)) player.history.add(factToken(r.q.id));
       const human = r.results.pool.filter(
         (c) => !c.isCorrect && c.authors.length,
       );
@@ -234,7 +251,11 @@ function createGame({
             } while (rooms.has(key));
             r = {
               code: key,
-              lang: msg.language === "en" ? "en" : "it",
+              lang: ["it", "en", "es", "fr", "de", "pt-BR"].includes(
+                msg.language,
+              )
+                ? msg.language
+                : "it",
               players: {},
               phase: "lobby",
               round: 0,
@@ -254,6 +275,15 @@ function createGame({
           if (Object.values(r.players).some((x) => norm(x.name) === norm(name)))
             return ack("name");
           p = { name, id: randomUUID(), token: randomUUID() };
+          p.history = new Set(
+            Array.isArray(msg.history)
+              ? msg.history
+                  .slice(-350)
+                  .filter(
+                    (x) => typeof x === "string" && /^[a-f0-9]{12}$/.test(x),
+                  )
+              : [],
+          );
           reset(p);
           r.players[p.id] = p;
         }
@@ -270,6 +300,7 @@ function createGame({
         p.socket !== s ||
         msg.round !== r.round ||
         msg.game !== r.game ||
+        (msg.revision ?? 0) !== (r.revision || 0) ||
         msg.phase !== r.phase
       )
         return ack("stale");
@@ -277,7 +308,21 @@ function createGame({
         advance(r);
         return ack("stale");
       }
-      if (
+      if (type === "seen") {
+        if (!voting(r) || r.votes.has(p.id)) return ack("stale");
+        r.votes.add(p.id);
+        const ps = connected(r);
+        if (ps.filter((x) => r.votes.has(x.id)).length > ps.length / 2) {
+          log({ event: "swap", fact: r.q.id, lang: r.lang });
+          r.discarded = factToken(r.q.id);
+          for (const x of ps) x.history.add(r.discarded);
+          r.swapped = true;
+          r.revision++;
+          r.q = replace(r, recent, ps);
+          r.started = Date.now();
+          clock(r, seconds.answer);
+        }
+      } else if (
         type === "answer" &&
         r.phase === "answering" &&
         !Object.hasOwn(r.answers, p.id)
@@ -309,7 +354,8 @@ function createGame({
           if (x.connected) reset(x);
           else delete r.players[x.id];
         }
-        r.deck = deal(r.lang, r.seen, recent);
+        r.swapped = false;
+        r.deck = deal(r.lang, r.seen, recent, connected(r));
         r.game++;
         r.round = 0;
         r.gameStart = Date.now();

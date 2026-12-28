@@ -2,7 +2,6 @@ const { randomInt, randomUUID } = require("node:crypto");
 const rules = {
   rounds: 6,
   start: 20,
-  cap: 10,
   reentry: 3,
   answer: 40,
   bet: 30,
@@ -86,7 +85,7 @@ function validBets(slip, pool, balance) {
       return false;
     total += n;
   }
-  return total <= Math.min(rules.cap, balance);
+  return total <= balance;
 }
 function reset(p) {
   Object.assign(p, {
@@ -111,6 +110,12 @@ function publicPlayers(r) {
 }
 function settle(r) {
   const { players: P, pool, bets, q } = r;
+  const allIns = Object.entries(bets)
+    .filter(
+      ([id, slip]) =>
+        Object.values(slip).reduce((a, b) => a + b, 0) === P[id].fiches,
+    )
+    .map(([id]) => P[id].name);
   const deltas = {},
     highlights = [],
     refills = [];
@@ -184,6 +189,7 @@ function settle(r) {
       delta: deltas[best.id],
     });
   return {
+    allIns,
     correctAnswer: q.answer,
     hint: q.hint,
     source: q.source,

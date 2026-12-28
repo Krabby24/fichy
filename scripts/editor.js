@@ -2,33 +2,47 @@
 const fs = require("node:fs");
 const { bank, local } = require("../questions");
 const { cards, norm } = require("../game");
+const langs = ["it", "en", "es", "fr", "de", "pt-BR"];
 const file = "candidates.json";
 function validate(items) {
   const ids = new Set(bank.map((q) => q.id));
   const texts = new Set(
-    bank.flatMap((q) => [norm(q.it.question), norm(q.en.question)]),
+    bank.flatMap((q) => langs.map((lang) => norm(q[lang].question))),
   );
   for (const q of items) {
     if (
-      !q.id ||
+      typeof q.id !== "string" ||
+      !q.id.trim() ||
+      q.id.length > 200 ||
       ids.has(q.id) ||
       !bank.some((x) => x.cat === q.cat && x.kind === q.kind) ||
       !/^https:\/\//.test(q.source)
     )
       throw Error("Check id, category, type and source");
     ids.add(q.id);
-    for (const lang of ["it", "en"]) {
+    for (const lang of langs) {
       const x = q[lang];
       if (
-        !x.question ||
+        !x?.question ||
         !x.answer ||
         !x.hint ||
         typeof x.answer !== "string" ||
         x.answer.length > 40 ||
         x.question.length > 160 ||
         texts.has(norm(x.question)) ||
+        (q.kind === "name" &&
+          [x.answer, ...(x.aliases || [])].some(
+            (a) =>
+              norm(a).length > 2 &&
+              (
+                " " +
+                norm(x.question).replace(/[?!,:;«»“”]/g, " ") +
+                " "
+              ).includes(" " + norm(a) + " "),
+          )) ||
         !Array.isArray(x.aliases) ||
         !Array.isArray(x.fakes) ||
+        x.fakes.length < 4 ||
         x.fakes.some((f) => !f.trim() || f.length > 40) ||
         /^\d+$/.test(x.answer) !== (q.kind !== "name") ||
         cards(local(q, lang), {}).length !== 4
@@ -36,7 +50,10 @@ function validate(items) {
         throw Error("Review " + q.id + " " + lang);
       texts.add(norm(x.question));
     }
-    if (q.kind !== "name" && q.it.answer !== q.en.answer)
+    if (
+      q.kind !== "name" &&
+      langs.some((lang) => q[lang].answer !== q.it.answer)
+    )
       throw Error("Numbers differ");
   }
 }
@@ -56,7 +73,9 @@ async function run() {
     throw Error("Set OPENAI_MODEL and OPENAI_API_KEY offline");
   if (fs.existsSync(file)) throw Error("Archive previous candidates first");
   const OpenAI = require("openai");
-  const result = await new OpenAI().responses.create({
+  const avoid = bank.slice(-40).map((x) => x.en.question);
+  const result = await new OpenAI({ maxRetries: 0 }).responses.create({
+    max_output_tokens: 10000,
     model: process.env.OPENAI_MODEL,
     input: `Genera 5 domande inedite per Fichy, gioco di bluff.
 OBIETTIVO PRINCIPALE:
@@ -118,9 +137,11 @@ ESEMPI DA EVITARE:
 → la domanda anticipa il nome dell'oggetto; sposta il retroscena nell'hint.
 
 
-Genera solo un array JSON di cinque fatti. Ogni fatto: id stringa univoca, cat e kind abbinati come in ${JSON.stringify(Object.fromEntries(bank.map((q) => [q.cat, q.kind])))}, source URL di riferimento da verificare, it ed en ciascuno con question, answer (stringa), hint esplicativo, aliases (array di varianti corrette), fakes (almeno 4 bluff credibili falsi). La versione inglese e italiana devono avere lo stesso significato. Nessun markdown.`,
+Genera solo un array JSON di cinque fatti. Ogni fatto: id stringa univoca, cat e kind abbinati come in ${JSON.stringify(Object.fromEntries(bank.map((q) => [q.cat, q.kind])))}, source URL di riferimento da verificare, it, en, es, fr, de e pt-BR ciascuno con question, answer (stringa), hint esplicativo, aliases (array di varianti corrette), fakes (almeno 4 bluff credibili falsi). Tutte le versioni devono avere lo stesso significato. Includi un anno, una quantità e tre nomi. Non ripetere questi fatti: ${JSON.stringify(avoid)}. Nessun markdown.`,
   });
   const items = JSON.parse(result.output_text);
+  if (!Array.isArray(items) || items.length !== 5)
+    throw Error("Expected 5 facts");
   for (const q of items) q.reviewed = false;
   fs.writeFileSync(file, JSON.stringify(items, null, 2), { flag: "wx" });
   validate(items);

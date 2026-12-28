@@ -1,3 +1,13 @@
+import {
+  HomeAction,
+  Mascot,
+  Language,
+  languages,
+  translate,
+  historyIds,
+  remember,
+  useMusic,
+} from "./table";
 import { Invite, Prizes, unlock, fx } from "./extras";
 const invite =
   new URLSearchParams(location.search)
@@ -71,7 +81,7 @@ const TRANSLATIONS = {
     available: "Disponibili",
     bets: "Puntate",
     betInstruction:
-      "Distribuisci fino a 10 fiches, anche sulla tua carta. Sulla verità guadagni quanto punti.",
+      "Seleziona una carta e distribuisci le fiches, anche sulla tua carta. Sulla verità guadagni quanto punti.",
     yourAnswer: "TUA RISPOSTA",
     addChips: "AGGIUNGI FICHES:",
     confirmBet: (count) => `CONFERMA PUNTATA (${count} fiches)`,
@@ -131,7 +141,7 @@ const TRANSLATIONS = {
     tutorialBetSubtitle: "La risposta vera è nascosta in mezzo ai bluff.",
     tutorialBetAnswers: ["svezia", "canada", "norvegia"],
     tutorialBetText:
-      "Punta fino a 10 fiches, anche su più carte. I bluff uguali si dividono le vincite. Il tavolo completa le opzioni fino a quattro.",
+      "Puoi puntare tutto, anche su più carte. I bluff uguali si dividono le vincite. Il tavolo completa le opzioni fino a quattro.",
 
     tutorialBluffTitle: "3 · INGANNALI",
     tutorialBluffSubtitle: "Ci sono due modi per fare fiches.",
@@ -201,7 +211,7 @@ const TRANSLATIONS = {
     available: "Available",
     bets: "Bets",
     betInstruction:
-      "Split up to 10 chips, including on your own card. Bet on truth to win your stake in profit.",
+      "Split your chips, including on your own card. Bet on truth to win your stake in profit.",
     yourAnswer: "YOUR ANSWER",
     addChips: "ADD CHIPS:",
     confirmBet: (count) => `CONFIRM BET (${count} chips)`,
@@ -260,7 +270,7 @@ const TRANSLATIONS = {
     tutorialBetSubtitle: "The real answer is hidden among the bluffs.",
     tutorialBetAnswers: ["sweden", "canada", "norway"],
     tutorialBetText:
-      "Split up to 10 chips across cards. Identical bluffs share winnings. The table fills empty spots up to four options.",
+      "Split your chips across cards. Identical bluffs share winnings. The table fills empty spots up to four options.",
 
     tutorialBluffTitle: "3 · FOOL THEM",
     tutorialBluffSubtitle: "There are two ways to earn chips.",
@@ -273,6 +283,7 @@ const TRANSLATIONS = {
   },
 };
 
+translate(TRANSLATIONS);
 function getInitial(name) {
   return name ? name.charAt(0).toUpperCase() : "?";
 }
@@ -297,13 +308,18 @@ function formatNameList(names, locale) {
   }
 }
 
-const CHIP_VALUES = [1, 2, 5, 10];
+const CHIP_VALUES = [1, 2, 5, 10, 25, 50];
 
 function Brand() {
   return (
-    <span className="brand">
+    <button
+      type="button"
+      className="brand"
+      onClick={React.useContext(HomeAction)}
+      aria-label="Fichy · Home"
+    >
       <img width="28" height="28" src="/fiche.svg" alt="" /> Fichy<span>.</span>
-    </span>
+    </button>
   );
 }
 
@@ -338,6 +354,7 @@ function TimerBar({ timeLeft, total, t }) {
   );
 }
 
+const Tools = React.createContext(null);
 function Table({ children, label, roomCode, t, tools, className = "" }) {
   return (
     <main className={`table-shell ${className}`}>
@@ -350,6 +367,7 @@ function Table({ children, label, roomCode, t, tools, className = "" }) {
           </span>
         )}
         {tools}
+        {React.useContext(Tools)}
       </header>
       <div className="table-body">{children}</div>
     </main>
@@ -412,7 +430,7 @@ function PlayerList({
           <span className="player-name">
             {p.name}
             {p.id === myId && <small> ({t.youLower})</small>}
-            {p.id === hostId && <small className="host-tag">Host</small>}
+            {p.id === hostId && <small className="host-tag">{t.host}</small>}
             {p.connected === false && (
               <small className="offline-tag">{t.offline}</small>
             )}
@@ -463,11 +481,7 @@ function TutorialModal({ onClose, t }) {
       subtitle: t.tutorialIntroSubtitle,
       content: (
         <>
-          <div className="hero-chips">
-            <Chip value={1} />
-            <Chip value={5} />
-            <Chip value={10} />
-          </div>
+          <Mascot mood="teacher" />
           <p>
             {t.tutorialIntroLine1} {t.tutorialIntroLine2}
           </p>
@@ -578,41 +592,17 @@ function TutorialModal({ onClose, t }) {
 }
 
 function HomeTableArt({ paused, t, onToggle }) {
-  const cards = [
-    ["A", "♠"],
-    ["Q", "♥"],
-    ["K", "♣"],
-  ];
   return (
     <div className="home-art" data-paused={paused}>
-      <div className="home-art-scene" aria-hidden="true">
-        <div className="home-art-oval" />
-        <div className="home-art-shine" />
-        {cards.map(([rank, suit], i) => (
-          <span key={rank} className={`home-card home-card-${i + 1}`}>
-            <span className="home-card-turn">
-              <span className="home-card-face home-card-back">
-                {i === 1 ? "✦" : suit}
-              </span>
-              <span className="home-card-face home-card-front">
-                <small>{rank}</small>
-                {suit}
-              </span>
-            </span>
-          </span>
-        ))}
-        {[1, 5, 10].map((value, i) => (
-          <span key={value} className={`home-art-chip home-art-chip-${i + 1}`}>
-            <Chip value={value} />
-          </span>
-        ))}
-      </div>
       <button
+        className="still-life"
         type="button"
-        className="button button-link home-motion-toggle"
         onClick={onToggle}
+        title={paused ? t.resumeMotion : t.pauseMotion}
+        aria-label={paused ? t.resumeMotion : t.pauseMotion}
       >
-        {paused ? t.resumeMotion : t.pauseMotion}
+        <Mascot mood="peek" />
+        <img src="/hero.webp" alt="" className="hero-render" />
       </button>
     </div>
   );
@@ -622,24 +612,11 @@ function HomeScreen({ onHost, onJoin, language, onLanguageChange, t }) {
   const [tutorialOpen, setTutorialOpen] = useState(false);
   const [motionPaused, setMotionPaused] = useState(false);
   const languagePicker = (
-    <div className="language-picker" role="group" aria-label={t.languageLabel}>
-      <button
-        type="button"
-        aria-pressed={language === "it"}
-        aria-label="Italiano"
-        onClick={() => onLanguageChange("it")}
-      >
-        IT
-      </button>
-      <button
-        type="button"
-        aria-pressed={language === "en"}
-        aria-label="English"
-        onClick={() => onLanguageChange("en")}
-      >
-        EN
-      </button>
-    </div>
+    <Language
+      value={language}
+      onChange={onLanguageChange}
+      label={t.languageLabel}
+    />
   );
   return (
     <Table t={t} tools={languagePicker} className="table-home">
@@ -688,14 +665,15 @@ function HomeScreen({ onHost, onJoin, language, onLanguageChange, t }) {
   );
 }
 
-function CreateRoomScreen({ onBack, onCreated, t }) {
+function CreateRoomScreen({ onBack, onCreated, t, lang }) {
+  const [match, pick] = useState(lang);
   const [name, setName] = useState("");
 
   const handleCreate = (event) => {
     event.preventDefault();
     if (!name.trim()) return;
 
-    onCreated(name.trim());
+    onCreated(name.trim(), match);
   };
   return (
     <Table t={t} className="table-entry">
@@ -708,6 +686,8 @@ function CreateRoomScreen({ onBack, onCreated, t }) {
       </button>
       <h1>{t.createRoomTitle}</h1>
       <form className="form" onSubmit={handleCreate}>
+        <label>{t.gameLanguage}</label>
+        <Language label={t.gameLanguage} value={match} onChange={pick} />
         <label htmlFor="host-name">{t.nameAtTable}</label>
         <input
           id="host-name"
@@ -724,7 +704,7 @@ function CreateRoomScreen({ onBack, onCreated, t }) {
   );
 }
 
-function JoinRoomScreen({ onBack, onJoined, t }) {
+function JoinRoomScreen({ onBack, onJoined, t, lang, change }) {
   const [name, setName] = useState("");
   const [code, setCode] = useState(invite);
   const handleJoin = (event) => {
@@ -733,7 +713,13 @@ function JoinRoomScreen({ onBack, onJoined, t }) {
     onJoined(name.trim(), code.toUpperCase());
   };
   return (
-    <Table t={t} className="table-entry">
+    <Table
+      t={t}
+      className="table-entry"
+      tools={
+        <Language label={t.languageLabel} value={lang} onChange={change} />
+      }
+    >
       <button
         type="button"
         className="button button-quiet back-button"
@@ -793,10 +779,14 @@ function LobbyScreen({ room, myId, onStart, t }) {
     <Table t={t} label={t.playersAtTable}>
       <div className="lobby-grid">
         <section>
+          <Mascot mood="waiting" />
           <span className="eyebrow">{t.roomCode}</span>
           <h1 className="room-code">{room.code}</h1>
+          <p>
+            {t.gameLanguage}: <strong>{languages[room.language]}</strong>
+          </p>
           <p className="muted">{t.shareCode}</p>
-          <Invite code={room.code} it={t === TRANSLATIONS.it} />
+          <Invite code={room.code} t={t} />
           <div className="rule-note">
             <strong>{t.howToPlay}</strong>
             <p>{t.howToPlayText}</p>
@@ -845,6 +835,8 @@ function PhaseHeading({ label, timeLeft, timeTotal, t }) {
 }
 
 function AnswerScreen({
+  vote,
+  onVote,
   question,
   round,
   total,
@@ -895,6 +887,17 @@ function AnswerScreen({
             {t.lockAnswer}
           </button>
           <p className="muted">{t.answerTip}</p>
+          {vote && timeLeft > timeTotal - 10 && (
+            <button
+              type="button"
+              className="button button-quiet vote"
+              disabled={vote.voted}
+              onClick={onVote}
+            >
+              {vote.voted ? "✓ " : ""}
+              {t.seen} · {vote.count}/{vote.need}
+            </button>
+          )}
         </form>
       )}
     </Table>
@@ -909,7 +912,6 @@ function BettingScreen({
   timeTotal,
   onSubmitBets,
   submitted,
-  cap,
   roomCode,
   question,
   round,
@@ -920,14 +922,13 @@ function BettingScreen({
   const [bets, setBets] = useState({});
 
   const totalBet = Object.values(bets).reduce((a, b) => a + b, 0);
-  const remaining = Math.min(cap, myFiches) - totalBet;
+  const remaining = myFiches - totalBet;
 
   const addBet = (answerId, amount) => {
     fx("chip");
     setBets((prev) => {
       if (
-        Math.min(cap, myFiches) -
-          Object.values(prev).reduce((sum, bet) => sum + bet, 0) <
+        myFiches - Object.values(prev).reduce((sum, bet) => sum + bet, 0) <
         amount
       )
         return prev;
@@ -995,7 +996,10 @@ function BettingScreen({
                         <span className="own-tag">{t.yourAnswer}</span>
                       )}
                       {bet > 0 && (
-                        <span className="answer-bet">{t.chipCount(bet)}</span>
+                        <span className="answer-bet">
+                          <i className="mini-stack" aria-hidden="true" />
+                          {t.chipCount(bet)}
+                        </span>
                       )}
                     </span>
                   </button>
@@ -1016,17 +1020,37 @@ function BettingScreen({
           <div className="bet-tray">
             <div className="bet-selection">
               {answers.find((a) => a.id === selectedAnswer)?.text || t.betTitle}{" "}
-              · {remaining}/{Math.min(myFiches, 10)} · {timeLeft}s
+              · {remaining}/{myFiches} · {timeLeft}s
             </div>
             <div className="chip-row" role="group" aria-label={t.addChips}>
-              {CHIP_VALUES.map((value) => (
-                <Chip
-                  key={value}
-                  value={value}
-                  onClick={() => addBet(selectedAnswer, value)}
-                  disabled={selectedAnswer === null || remaining < value}
-                />
-              ))}
+              {CHIP_VALUES.filter((n) => n <= 10 || n <= myFiches).map(
+                (value) => (
+                  <Chip
+                    key={value}
+                    value={value}
+                    onClick={() => addBet(selectedAnswer, value)}
+                    disabled={selectedAnswer === null || remaining < value}
+                  />
+                ),
+              )}
+            </div>
+            <div className="quick">
+              <button
+                className="button button-quiet"
+                disabled={!selectedAnswer || remaining < 2}
+                onClick={() =>
+                  addBet(selectedAnswer, Math.floor(remaining / 2))
+                }
+              >
+                {t.half}
+              </button>
+              <button
+                className="button button-quiet all-in"
+                disabled={!selectedAnswer || !remaining}
+                onClick={() => addBet(selectedAnswer, remaining)}
+              >
+                ALL-IN
+              </button>
             </div>
             <div className="actions">
               <button
@@ -1042,6 +1066,7 @@ function BettingScreen({
                 className="button button-primary"
                 onClick={handleSubmit}
               >
+                {remaining === 0 ? "ALL-IN · " : ""}
                 {totalBet ? t.confirmBet(totalBet) : t.pass}
               </button>
             </div>
@@ -1318,6 +1343,11 @@ function ResultsScreen({
         data-stage={settled ? "settled" : sequence.phase}
       >
         <div className="reveal">
+          {settled && results.allIns.length > 0 && (
+            <div className="all-in-show">
+              ALL-IN · {formatNameList(results.allIns, t.locale)}
+            </div>
+          )}
           <span className="eyebrow">
             {allShown ? t.answerWas : t.tableVerdict}
           </span>
@@ -1325,6 +1355,7 @@ function ResultsScreen({
           {allShown && hint && <p>{hint}</p>}
           {settled && myDelta !== 0 && (
             <p className="reveal-delta">
+              <Mascot mood={myDelta > 0 ? "cheer" : "oops"} />
               {t.you}{" "}
               <span
                 className={myDelta > 0 ? "delta delta-pos" : "delta delta-neg"}
@@ -1414,8 +1445,7 @@ function ResultsScreen({
           <>
             {results.refills.length > 0 && (
               <p>
-                {results.refills.join(", ")} · +3{" "}
-                {t === TRANSLATIONS.it ? "rientro" : "refill"}
+                {results.refills.join(", ")} · +3 {t.refill}
               </p>
             )}
             <button
@@ -1423,11 +1453,7 @@ function ResultsScreen({
               disabled={flagged}
               onClick={onFlag}
             >
-              {flagged
-                ? "✓"
-                : t === TRANSLATIONS.it
-                  ? "Segnala domanda"
-                  : "Report question"}
+              {flagged ? "✓" : t.report}
             </button>
           </>
         )}
@@ -1522,7 +1548,7 @@ function GameOverScreen({
           {finished && top && (
             <div className="winner-banner" role="status">
               <span className="winner-crown" aria-hidden="true">
-                ♛
+                <Mascot mood="winner" />
               </span>
               <span className="eyebrow">
                 {winners.length > 1 ? t.sharedVictory : t.winnerLabel}
@@ -1552,9 +1578,7 @@ function GameOverScreen({
           ranked
           visibleCount={visibleCount}
         />
-        {finished && (
-          <Prizes top={winnerNames} it={t === TRANSLATIONS.it} list={awards} />
-        )}
+        {finished && <Prizes top={winnerNames} t={t} list={awards} />}
         <div className="actions results-actions">
           {isHost ? (
             <button
@@ -1595,24 +1619,13 @@ function GameOverScreen({
   );
 }
 
-const errors = {
-  name: ["Nome già in uso", "Name already in use"],
-  expired: [
-    "Sessione scaduta. Rientra al tavolo.",
-    "Session expired. Rejoin the table.",
-  ],
-  full: ["Tavolo pieno", "Table full"],
-  missing: ["Stanza non trovata", "Room not found"],
-  need: ["Servono due giocatori connessi", "Two connected players required"],
-  started: ["Partita in corso", "Game in progress"],
-  invalid: ["Azione non valida", "Invalid action"],
-  stale: ["Il turno è cambiato", "Turn changed"],
-  network: ["Connessione interrotta. Riprova.", "Connection lost. Try again."],
-};
-const sessionKey = "fichy.v2" + (invite ? "." + invite : "");
+const sessionKey = () =>
+  "fichy.v2" + (invite && location.search ? "." + invite : "");
 export default function App() {
   const [lang, change] = useState(
-    localStorage.getItem(LANGUAGE_STORAGE_KEY) === "en" ? "en" : "it",
+    Object.hasOwn(languages, localStorage.getItem(LANGUAGE_STORAGE_KEY))
+      ? localStorage.getItem(LANGUAGE_STORAGE_KEY)
+      : "it",
   );
   const [screen, setScreen] = useState(invite ? "join" : "home");
   const [view, setView] = useState(null),
@@ -1623,9 +1636,14 @@ export default function App() {
     [dealing, deal] = useState(false);
   const ref = useRef(null),
     last = useRef(null);
-  const language = view?.language || lang,
-    t = TRANSLATIONS[language],
-    it = language === "it";
+  const language = lang,
+    t = TRANSLATIONS[lang];
+  const [musicChoice, setMusic] = useState(() =>
+    localStorage.fichyMusic === "off" ? false : null,
+  );
+  const music =
+    musicChoice ?? (view ? view.me === view.hostId : screen === "create");
+  useMusic(music, view?.phase);
   useEffect(() => {
     document.documentElement.lang = language;
   }, [language]);
@@ -1634,9 +1652,10 @@ export default function App() {
     const s = io(SERVER_URL, { autoConnect: false });
     ref.current = s;
     const clear = () => {
-      sessionStorage.removeItem(sessionKey);
+      sessionStorage.removeItem(sessionKey());
       last.current = null;
       setView(null);
+      if (invite) window.history.replaceState(null, "", location.pathname);
       setScreen("home");
       clearInterval(timer);
       clearTimeout(arrival);
@@ -1650,7 +1669,14 @@ export default function App() {
       }
       s.timeout(5000).emit(
         "action",
-        { type, round: v?.round, phase: v?.phase, game: v?.game, ...payload },
+        {
+          type,
+          revision: v?.revision,
+          round: v?.round,
+          phase: v?.phase,
+          game: v?.game,
+          ...payload,
+        },
         (err, reason, session) => {
           if (ref.current !== s) return;
           if (err) {
@@ -1664,7 +1690,7 @@ export default function App() {
             return;
           }
           if (session)
-            sessionStorage.setItem(sessionKey, JSON.stringify(session));
+            sessionStorage.setItem(sessionKey(), JSON.stringify(session));
           if (type === "leave") clear();
           setError("");
         },
@@ -1674,7 +1700,7 @@ export default function App() {
     s.on("connect", () => {
       connect(true);
       setError("");
-      const saved = sessionStorage.getItem(sessionKey);
+      const saved = sessionStorage.getItem(sessionKey());
       if (saved) action("resume", JSON.parse(saved));
     });
     s.on("disconnect", () => connect(false));
@@ -1689,7 +1715,9 @@ export default function App() {
         !prev ||
         prev.phase !== v.phase ||
         prev.round !== v.round ||
-        prev.game !== v.game;
+        prev.game !== v.game ||
+        prev.revision !== v.revision;
+      if (changed && v.fact) remember(v.fact);
       if (!changed && v.phase === "results") {
         v.results = prev.results;
         v.before = prev.before;
@@ -1747,7 +1775,10 @@ export default function App() {
     }
   }, [error]);
   const send = (...args) => ref.current?.sendGame(...args);
-  const back = () => setScreen("home");
+  const back = () => {
+    if (invite) window.history.replaceState(null, "", location.pathname);
+    setScreen("home");
+  };
   const v = view;
   function render() {
     if (!v) {
@@ -1756,15 +1787,25 @@ export default function App() {
           <CreateRoomScreen
             t={t}
             onBack={back}
-            onCreated={(name) => send("create", { name, language })}
+            lang={lang}
+            onCreated={(name, language) =>
+              send("create", { name, language, history: historyIds() })
+            }
           />
         );
       if (screen === "join")
         return (
           <JoinRoomScreen
+            lang={lang}
+            change={(x) => {
+              localStorage.setItem(LANGUAGE_STORAGE_KEY, x);
+              change(x);
+            }}
             t={t}
             onBack={back}
-            onJoined={(name, code) => send("join", { name, code })}
+            onJoined={(name, code) =>
+              send("join", { name, code, history: historyIds() })
+            }
           />
         );
       return (
@@ -1782,7 +1823,6 @@ export default function App() {
     }
     const props = {
       t,
-      cap: v.cap,
       roomCode: v.code,
       myId: v.me,
       isHost: v.hostId === v.me,
@@ -1799,6 +1839,9 @@ export default function App() {
     if (v.phase === "answering")
       return (
         <AnswerScreen
+          key={v.revision}
+          vote={v.vote}
+          onVote={() => send("seen")}
           {...props}
           submitted={v.submitted}
           answeredCount={v.answered}
@@ -1841,33 +1884,77 @@ export default function App() {
   }
   return (
     <>
-      {render()}
-      <div className="utility">
-        {v && v.phase === "lobby" && (
-          <button className="button button-quiet" onClick={() => send("leave")}>
-            {it ? "Esci" : "Leave"}
-          </button>
-        )}
-        <button
-          type="button"
-          className="button button-quiet"
-          aria-pressed={!quiet}
-          onClick={() => {
-            localStorage.fichyQuiet = quiet ? "no" : "yes";
-            mute(!quiet);
-            if (quiet) fx("chip");
+      <Tools.Provider
+        value={
+          <div className="utility">
+            <button
+              className="button button-quiet"
+              aria-label={t.music}
+              aria-pressed={music}
+              onClick={() => {
+                if (music) localStorage.fichyMusic = "off";
+                else localStorage.removeItem("fichyMusic");
+                setMusic(!music);
+              }}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 17V6L20 3V15M8 6L20 3" />
+                <ellipse cx="5" cy="18" rx="3" ry="2.5" />
+                <ellipse cx="17" cy="16" rx="3" ry="2.5" />
+                {!music && <path d="M2 2L22 22" />}
+              </svg>{" "}
+              {t.music}
+            </button>
+            {v && v.phase === "lobby" && (
+              <button
+                className="button button-quiet"
+                onClick={() => send("leave")}
+              >
+                {t.leave}
+              </button>
+            )}
+            <button
+              type="button"
+              className="button button-quiet"
+              aria-label={t.sound}
+              aria-pressed={!quiet}
+              onClick={() => {
+                localStorage.fichyQuiet = quiet ? "no" : "yes";
+                mute(!quiet);
+                if (quiet) fx("chip");
+              }}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 9H7L12 4V20L7 15H3Z" />
+                <path
+                  d={
+                    quiet
+                      ? "M16 9L22 15M22 9L16 15"
+                      : "M16 8Q20 12 16 16M19 4Q26 12 19 20"
+                  }
+                />
+              </svg>{" "}
+              {t.sound}
+            </button>
+          </div>
+        }
+      >
+        <HomeAction.Provider
+          value={() => {
+            if (!v) return back();
+            if (
+              ["lobby", "gameover"].includes(v.phase) ||
+              window.confirm(t.leaveAsk)
+            )
+              send("leave");
           }}
         >
-          {it ? "Suoni" : "Sound"} · {quiet ? "OFF" : "ON"}
-        </button>
-      </div>
+          {render()}
+        </HomeAction.Provider>
+      </Tools.Provider>
       {(!online || error) && (
         <div className="toast" role="status">
-          {!online
-            ? it
-              ? "Connessione in corso…"
-              : "Connecting…"
-            : (errors[error] || errors.invalid)[it ? 0 : 1]}
+          {!online ? t.connecting : t[error] || t.invalid}
         </div>
       )}
     </>

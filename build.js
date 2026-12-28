@@ -8,6 +8,7 @@ fs.cpSync("client/public", "dist", { recursive: true });
 esbuild.buildSync({
   entryPoints: ["client/src/index.js"],
   bundle: true,
+  external: ["/felt.webp"],
   minify: true,
   loader: { ".js": "jsx" },
   outfile: "dist/app.js",

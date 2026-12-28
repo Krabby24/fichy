@@ -1,0 +1,7284 @@
+{
+  "geography-Nuova Zelanda/New Zealand": {
+    "es": [
+      "País: Nueva Zelanda. ¿Cuál es la capital?",
+      "Wellington",
+      "Nueva Zelanda · Wellington"
+    ],
+    "fr": [
+      "Pays : Nouvelle-Zélande. Quelle est la capitale ?",
+      "Wellington",
+      "Nouvelle-Zélande · Wellington"
+    ],
+    "de": [
+      "Land: Neuseeland. Wie heißt die Hauptstadt?",
+      "Wellington",
+      "Neuseeland · Wellington"
+    ],
+    "pt-BR": [
+      "País: Nova Zelândia. Qual é a capital?",
+      "Wellington",
+      "Nova Zelândia · Wellington"
+    ]
+  },
+  "geography-Canada": {
+    "es": [
+      "País: Canadá. ¿Cuál es la capital?",
+      "Ottawa",
+      "Canadá · Ottawa"
+    ],
+    "fr": [
+      "Pays : Canada. Quelle est la capitale ?",
+      "Ottawa",
+      "Canada · Ottawa"
+    ],
+    "de": [
+      "Land: Kanada. Wie heißt die Hauptstadt?",
+      "Ottawa",
+      "Kanada · Ottawa"
+    ],
+    "pt-BR": [
+      "País: Canadá. Qual é a capital?",
+      "Ottawa",
+      "Canadá · Ottawa"
+    ]
+  },
+  "geography-Australia": {
+    "es": [
+      "País: Australia. ¿Cuál es la capital?",
+      "Canberra",
+      "Australia · Canberra"
+    ],
+    "fr": [
+      "Pays : Australie. Quelle est la capitale ?",
+      "Canberra",
+      "Australie · Canberra"
+    ],
+    "de": [
+      "Land: Australien. Wie heißt die Hauptstadt?",
+      "Canberra",
+      "Australien · Canberra"
+    ],
+    "pt-BR": [
+      "País: Austrália. Qual é a capital?",
+      "Canberra",
+      "Austrália · Canberra"
+    ]
+  },
+  "geography-Brasile/Brazil": {
+    "es": [
+      "País: Brasil. ¿Cuál es la capital?",
+      "Brasília",
+      "Brasil · Brasília"
+    ],
+    "fr": [
+      "Pays : Brésil. Quelle est la capitale ?",
+      "Brasília",
+      "Brésil · Brasília"
+    ],
+    "de": [
+      "Land: Brasilien. Wie heißt die Hauptstadt?",
+      "Brasília",
+      "Brasilien · Brasília"
+    ],
+    "pt-BR": [
+      "País: Brasil. Qual é a capital?",
+      "Brasília",
+      "Brasil · Brasília"
+    ]
+  },
+  "geography-Turchia/Turkey": {
+    "es": [
+      "País: Turquía. ¿Cuál es la capital?",
+      "Ankara",
+      "Turquía · Ankara"
+    ],
+    "fr": [
+      "Pays : Turquie. Quelle est la capitale ?",
+      "Ankara",
+      "Turquie · Ankara"
+    ],
+    "de": [
+      "Land: Türkei. Wie heißt die Hauptstadt?",
+      "Ankara",
+      "Türkei · Ankara"
+    ],
+    "pt-BR": [
+      "País: Turquia. Qual é a capital?",
+      "Ankara",
+      "Turquia · Ankara"
+    ]
+  },
+  "geography-Marocco/Morocco": {
+    "es": [
+      "País: Marruecos. ¿Cuál es la capital?",
+      "Rabat",
+      "Marruecos · Rabat"
+    ],
+    "fr": [
+      "Pays : Maroc. Quelle est la capitale ?",
+      "Rabat",
+      "Maroc · Rabat"
+    ],
+    "de": [
+      "Land: Marokko. Wie heißt die Hauptstadt?",
+      "Rabat",
+      "Marokko · Rabat"
+    ],
+    "pt-BR": [
+      "País: Marrocos. Qual é a capital?",
+      "Rabat",
+      "Marrocos · Rabat"
+    ]
+  },
+  "geography-Islanda/Iceland": {
+    "es": [
+      "País: Islandia. ¿Cuál es la capital?",
+      "Reykjavík",
+      "Islandia · Reykjavík"
+    ],
+    "fr": [
+      "Pays : Islande. Quelle est la capitale ?",
+      "Reykjavík",
+      "Islande · Reykjavík"
+    ],
+    "de": [
+      "Land: Island. Wie heißt die Hauptstadt?",
+      "Reykjavík",
+      "Island · Reykjavík"
+    ],
+    "pt-BR": [
+      "País: Islândia. Qual é a capital?",
+      "Reykjavík",
+      "Islândia · Reykjavík"
+    ]
+  },
+  "geography-Finlandia/Finland": {
+    "es": [
+      "País: Finlandia. ¿Cuál es la capital?",
+      "Helsinki",
+      "Finlandia · Helsinki"
+    ],
+    "fr": [
+      "Pays : Finlande. Quelle est la capitale ?",
+      "Helsinki",
+      "Finlande · Helsinki"
+    ],
+    "de": [
+      "Land: Finnland. Wie heißt die Hauptstadt?",
+      "Helsinki",
+      "Finnland · Helsinki"
+    ],
+    "pt-BR": [
+      "País: Finlândia. Qual é a capital?",
+      "Helsinki",
+      "Finlândia · Helsinki"
+    ]
+  },
+  "geography-Norvegia/Norway": {
+    "es": [
+      "País: Noruega. ¿Cuál es la capital?",
+      "Oslo",
+      "Noruega · Oslo"
+    ],
+    "fr": [
+      "Pays : Norvège. Quelle est la capitale ?",
+      "Oslo",
+      "Norvège · Oslo"
+    ],
+    "de": [
+      "Land: Norwegen. Wie heißt die Hauptstadt?",
+      "Oslo",
+      "Norwegen · Oslo"
+    ],
+    "pt-BR": [
+      "País: Noruega. Qual é a capital?",
+      "Oslo",
+      "Noruega · Oslo"
+    ]
+  },
+  "geography-Svezia/Sweden": {
+    "es": [
+      "País: Suecia. ¿Cuál es la capital?",
+      "Estocolmo",
+      "Suecia · Estocolmo"
+    ],
+    "fr": [
+      "Pays : Suède. Quelle est la capitale ?",
+      "Stockholm",
+      "Suède · Stockholm"
+    ],
+    "de": [
+      "Land: Schweden. Wie heißt die Hauptstadt?",
+      "Stockholm",
+      "Schweden · Stockholm"
+    ],
+    "pt-BR": [
+      "País: Suécia. Qual é a capital?",
+      "Estocolmo",
+      "Suécia · Estocolmo"
+    ]
+  },
+  "geography-Argentina": {
+    "es": [
+      "País: Argentina. ¿Cuál es la capital?",
+      "Buenos Aires",
+      "Argentina · Buenos Aires"
+    ],
+    "fr": [
+      "Pays : Argentine. Quelle est la capitale ?",
+      "Buenos Aires",
+      "Argentine · Buenos Aires"
+    ],
+    "de": [
+      "Land: Argentinien. Wie heißt die Hauptstadt?",
+      "Buenos Aires",
+      "Argentinien · Buenos Aires"
+    ],
+    "pt-BR": [
+      "País: Argentina. Qual é a capital?",
+      "Buenos Aires",
+      "Argentina · Buenos Aires"
+    ]
+  },
+  "geography-Perù/Peru": {
+    "es": [
+      "País: Perú. ¿Cuál es la capital?",
+      "Lima",
+      "Perú · Lima"
+    ],
+    "fr": [
+      "Pays : Pérou. Quelle est la capitale ?",
+      "Lima",
+      "Pérou · Lima"
+    ],
+    "de": [
+      "Land: Peru. Wie heißt die Hauptstadt?",
+      "Lima",
+      "Peru · Lima"
+    ],
+    "pt-BR": [
+      "País: Peru. Qual é a capital?",
+      "Lima",
+      "Peru · Lima"
+    ]
+  },
+  "geography-Cile/Chile": {
+    "es": [
+      "País: Chile. ¿Cuál es la capital?",
+      "Santiago",
+      "Chile · Santiago"
+    ],
+    "fr": [
+      "Pays : Chili. Quelle est la capitale ?",
+      "Santiago",
+      "Chili · Santiago"
+    ],
+    "de": [
+      "Land: Chile. Wie heißt die Hauptstadt?",
+      "Santiago",
+      "Chile · Santiago"
+    ],
+    "pt-BR": [
+      "País: Chile. Qual é a capital?",
+      "Santiago",
+      "Chile · Santiago"
+    ]
+  },
+  "geography-Colombia": {
+    "es": [
+      "País: Colombia. ¿Cuál es la capital?",
+      "Bogotá",
+      "Colombia · Bogotá"
+    ],
+    "fr": [
+      "Pays : Colombie. Quelle est la capitale ?",
+      "Bogotá",
+      "Colombie · Bogotá"
+    ],
+    "de": [
+      "Land: Kolumbien. Wie heißt die Hauptstadt?",
+      "Bogotá",
+      "Kolumbien · Bogotá"
+    ],
+    "pt-BR": [
+      "País: Colômbia. Qual é a capital?",
+      "Bogotá",
+      "Colômbia · Bogotá"
+    ]
+  },
+  "geography-Uruguay": {
+    "es": [
+      "País: Uruguay. ¿Cuál es la capital?",
+      "Montevideo",
+      "Uruguay · Montevideo"
+    ],
+    "fr": [
+      "Pays : Uruguay. Quelle est la capitale ?",
+      "Montevideo",
+      "Uruguay · Montevideo"
+    ],
+    "de": [
+      "Land: Uruguay. Wie heißt die Hauptstadt?",
+      "Montevideo",
+      "Uruguay · Montevideo"
+    ],
+    "pt-BR": [
+      "País: Uruguai. Qual é a capital?",
+      "Montevideo",
+      "Uruguai · Montevideo"
+    ]
+  },
+  "geography-Vietnam": {
+    "es": [
+      "País: Vietnam. ¿Cuál es la capital?",
+      "Hanoi",
+      "Vietnam · Hanoi"
+    ],
+    "fr": [
+      "Pays : Viêt Nam. Quelle est la capitale ?",
+      "Hanoi",
+      "Viêt Nam · Hanoi"
+    ],
+    "de": [
+      "Land: Vietnam. Wie heißt die Hauptstadt?",
+      "Hanoi",
+      "Vietnam · Hanoi"
+    ],
+    "pt-BR": [
+      "País: Vietnã. Qual é a capital?",
+      "Hanoi",
+      "Vietnã · Hanoi"
+    ]
+  },
+  "geography-Thailandia/Thailand": {
+    "es": [
+      "País: Tailandia. ¿Cuál es la capital?",
+      "Bangkok",
+      "Tailandia · Bangkok"
+    ],
+    "fr": [
+      "Pays : Thaïlande. Quelle est la capitale ?",
+      "Bangkok",
+      "Thaïlande · Bangkok"
+    ],
+    "de": [
+      "Land: Thailand. Wie heißt die Hauptstadt?",
+      "Bangkok",
+      "Thailand · Bangkok"
+    ],
+    "pt-BR": [
+      "País: Tailândia. Qual é a capital?",
+      "Bangkok",
+      "Tailândia · Bangkok"
+    ]
+  },
+  "geography-Corea del Sud/South Korea": {
+    "es": [
+      "País: Corea del Sur. ¿Cuál es la capital?",
+      "Seúl",
+      "Corea del Sur · Seúl"
+    ],
+    "fr": [
+      "Pays : Corée du Sud. Quelle est la capitale ?",
+      "Séoul",
+      "Corée du Sud · Séoul"
+    ],
+    "de": [
+      "Land: Südkorea. Wie heißt die Hauptstadt?",
+      "Seoul",
+      "Südkorea · Seoul"
+    ],
+    "pt-BR": [
+      "País: Coreia do Sul. Qual é a capital?",
+      "Seul",
+      "Coreia do Sul · Seul"
+    ]
+  },
+  "geography-India": {
+    "es": [
+      "País: India. ¿Cuál es la capital?",
+      "Nueva Delhi",
+      "India · Nueva Delhi"
+    ],
+    "fr": [
+      "Pays : Inde. Quelle est la capitale ?",
+      "New Delhi",
+      "Inde · New Delhi"
+    ],
+    "de": [
+      "Land: Indien. Wie heißt die Hauptstadt?",
+      "Neu-Delhi",
+      "Indien · Neu-Delhi"
+    ],
+    "pt-BR": [
+      "País: Índia. Qual é a capital?",
+      "Nova Délhi",
+      "Índia · Nova Délhi"
+    ]
+  },
+  "geography-Pakistan": {
+    "es": [
+      "País: Pakistán. ¿Cuál es la capital?",
+      "Islamabad",
+      "Pakistán · Islamabad"
+    ],
+    "fr": [
+      "Pays : Pakistan. Quelle est la capitale ?",
+      "Islamabad",
+      "Pakistan · Islamabad"
+    ],
+    "de": [
+      "Land: Pakistan. Wie heißt die Hauptstadt?",
+      "Islamabad",
+      "Pakistan · Islamabad"
+    ],
+    "pt-BR": [
+      "País: Paquistão. Qual é a capital?",
+      "Islamabad",
+      "Paquistão · Islamabad"
+    ]
+  },
+  "geography-Egitto/Egypt": {
+    "es": [
+      "País: Egipto. ¿Cuál es la capital?",
+      "El Cairo",
+      "Egipto · El Cairo"
+    ],
+    "fr": [
+      "Pays : Égypte. Quelle est la capitale ?",
+      "Le Caire",
+      "Égypte · Le Caire"
+    ],
+    "de": [
+      "Land: Ägypten. Wie heißt die Hauptstadt?",
+      "Kairo",
+      "Ägypten · Kairo"
+    ],
+    "pt-BR": [
+      "País: Egito. Qual é a capital?",
+      "Cairo",
+      "Egito · Cairo"
+    ]
+  },
+  "geography-Kenya": {
+    "es": [
+      "País: Kenia. ¿Cuál es la capital?",
+      "Nairobi",
+      "Kenia · Nairobi"
+    ],
+    "fr": [
+      "Pays : Kenya. Quelle est la capitale ?",
+      "Nairobi",
+      "Kenya · Nairobi"
+    ],
+    "de": [
+      "Land: Kenia. Wie heißt die Hauptstadt?",
+      "Nairobi",
+      "Kenia · Nairobi"
+    ],
+    "pt-BR": [
+      "País: Quênia. Qual é a capital?",
+      "Nairobi",
+      "Quênia · Nairobi"
+    ]
+  },
+  "geography-Nigeria": {
+    "es": [
+      "País: Nigeria. ¿Cuál es la capital?",
+      "Abuja",
+      "Nigeria · Abuja"
+    ],
+    "fr": [
+      "Pays : Nigeria. Quelle est la capitale ?",
+      "Abuja",
+      "Nigeria · Abuja"
+    ],
+    "de": [
+      "Land: Nigeria. Wie heißt die Hauptstadt?",
+      "Abuja",
+      "Nigeria · Abuja"
+    ],
+    "pt-BR": [
+      "País: Nigéria. Qual é a capital?",
+      "Abuja",
+      "Nigéria · Abuja"
+    ]
+  },
+  "geography-Croazia/Croatia": {
+    "es": [
+      "País: Croacia. ¿Cuál es la capital?",
+      "Zagreb",
+      "Croacia · Zagreb"
+    ],
+    "fr": [
+      "Pays : Croatie. Quelle est la capitale ?",
+      "Zagreb",
+      "Croatie · Zagreb"
+    ],
+    "de": [
+      "Land: Kroatien. Wie heißt die Hauptstadt?",
+      "Zagreb",
+      "Kroatien · Zagreb"
+    ],
+    "pt-BR": [
+      "País: Croácia. Qual é a capital?",
+      "Zagreb",
+      "Croácia · Zagreb"
+    ]
+  },
+  "geography-Slovenia": {
+    "es": [
+      "País: Eslovenia. ¿Cuál es la capital?",
+      "Liubliana",
+      "Eslovenia · Liubliana"
+    ],
+    "fr": [
+      "Pays : Slovénie. Quelle est la capitale ?",
+      "Ljubljana",
+      "Slovénie · Ljubljana"
+    ],
+    "de": [
+      "Land: Slowenien. Wie heißt die Hauptstadt?",
+      "Ljubljana",
+      "Slowenien · Ljubljana"
+    ],
+    "pt-BR": [
+      "País: Eslovênia. Qual é a capital?",
+      "Liubliana",
+      "Eslovênia · Liubliana"
+    ]
+  },
+  "geography-Slovacchia/Slovakia": {
+    "es": [
+      "País: Eslovaquia. ¿Cuál es la capital?",
+      "Bratislava",
+      "Eslovaquia · Bratislava"
+    ],
+    "fr": [
+      "Pays : Slovaquie. Quelle est la capitale ?",
+      "Bratislava",
+      "Slovaquie · Bratislava"
+    ],
+    "de": [
+      "Land: Slowakei. Wie heißt die Hauptstadt?",
+      "Bratislava",
+      "Slowakei · Bratislava"
+    ],
+    "pt-BR": [
+      "País: Eslováquia. Qual é a capital?",
+      "Bratislava",
+      "Eslováquia · Bratislava"
+    ]
+  },
+  "geography-Estonia": {
+    "es": [
+      "País: Estonia. ¿Cuál es la capital?",
+      "Tallin",
+      "Estonia · Tallin"
+    ],
+    "fr": [
+      "Pays : Estonie. Quelle est la capitale ?",
+      "Tallinn",
+      "Estonie · Tallinn"
+    ],
+    "de": [
+      "Land: Estland. Wie heißt die Hauptstadt?",
+      "Tallinn",
+      "Estland · Tallinn"
+    ],
+    "pt-BR": [
+      "País: Estônia. Qual é a capital?",
+      "Tallinn",
+      "Estônia · Tallinn"
+    ]
+  },
+  "geography-Lettonia/Latvia": {
+    "es": [
+      "País: Letonia. ¿Cuál es la capital?",
+      "Riga",
+      "Letonia · Riga"
+    ],
+    "fr": [
+      "Pays : Lettonie. Quelle est la capitale ?",
+      "Riga",
+      "Lettonie · Riga"
+    ],
+    "de": [
+      "Land: Lettland. Wie heißt die Hauptstadt?",
+      "Riga",
+      "Lettland · Riga"
+    ],
+    "pt-BR": [
+      "País: Letônia. Qual é a capital?",
+      "Riga",
+      "Letônia · Riga"
+    ]
+  },
+  "geography-Lituania/Lithuania": {
+    "es": [
+      "País: Lituania. ¿Cuál es la capital?",
+      "Vilnius",
+      "Lituania · Vilnius"
+    ],
+    "fr": [
+      "Pays : Lituanie. Quelle est la capitale ?",
+      "Vilnius",
+      "Lituanie · Vilnius"
+    ],
+    "de": [
+      "Land: Litauen. Wie heißt die Hauptstadt?",
+      "Vilnius",
+      "Litauen · Vilnius"
+    ],
+    "pt-BR": [
+      "País: Lituânia. Qual é a capital?",
+      "Vilnius",
+      "Lituânia · Vilnius"
+    ]
+  },
+  "geography-Bulgaria": {
+    "es": [
+      "País: Bulgaria. ¿Cuál es la capital?",
+      "Sofia",
+      "Bulgaria · Sofia"
+    ],
+    "fr": [
+      "Pays : Bulgarie. Quelle est la capitale ?",
+      "Sofia",
+      "Bulgarie · Sofia"
+    ],
+    "de": [
+      "Land: Bulgarien. Wie heißt die Hauptstadt?",
+      "Sofia",
+      "Bulgarien · Sofia"
+    ],
+    "pt-BR": [
+      "País: Bulgária. Qual é a capital?",
+      "Sofia",
+      "Bulgária · Sofia"
+    ]
+  },
+  "geography-Romania": {
+    "es": [
+      "País: Rumanía. ¿Cuál es la capital?",
+      "Bucarest",
+      "Rumanía · Bucarest"
+    ],
+    "fr": [
+      "Pays : Roumanie. Quelle est la capitale ?",
+      "Bucarest",
+      "Roumanie · Bucarest"
+    ],
+    "de": [
+      "Land: Rumänien. Wie heißt die Hauptstadt?",
+      "Bukarest",
+      "Rumänien · Bukarest"
+    ],
+    "pt-BR": [
+      "País: Romênia. Qual é a capital?",
+      "Bucareste",
+      "Romênia · Bucareste"
+    ]
+  },
+  "geography-Serbia": {
+    "es": [
+      "País: Serbia. ¿Cuál es la capital?",
+      "Belgrado",
+      "Serbia · Belgrado"
+    ],
+    "fr": [
+      "Pays : Serbie. Quelle est la capitale ?",
+      "Belgrade",
+      "Serbie · Belgrade"
+    ],
+    "de": [
+      "Land: Serbien. Wie heißt die Hauptstadt?",
+      "Belgrad",
+      "Serbien · Belgrad"
+    ],
+    "pt-BR": [
+      "País: Sérvia. Qual é a capital?",
+      "Belgrado",
+      "Sérvia · Belgrado"
+    ]
+  },
+  "geography-Austria": {
+    "es": [
+      "País: Austria. ¿Cuál es la capital?",
+      "Viena",
+      "Austria · Viena"
+    ],
+    "fr": [
+      "Pays : Autriche. Quelle est la capitale ?",
+      "Vienne",
+      "Autriche · Vienne"
+    ],
+    "de": [
+      "Land: Österreich. Wie heißt die Hauptstadt?",
+      "Wien",
+      "Österreich · Wien"
+    ],
+    "pt-BR": [
+      "País: Áustria. Qual é a capital?",
+      "Viena",
+      "Áustria · Viena"
+    ]
+  },
+  "geography-Ungheria/Hungary": {
+    "es": [
+      "País: Hungría. ¿Cuál es la capital?",
+      "Budapest",
+      "Hungría · Budapest"
+    ],
+    "fr": [
+      "Pays : Hongrie. Quelle est la capitale ?",
+      "Budapest",
+      "Hongrie · Budapest"
+    ],
+    "de": [
+      "Land: Ungarn. Wie heißt die Hauptstadt?",
+      "Budapest",
+      "Ungarn · Budapest"
+    ],
+    "pt-BR": [
+      "País: Hungria. Qual é a capital?",
+      "Budapest",
+      "Hungria · Budapest"
+    ]
+  },
+  "geography-Irlanda/Ireland": {
+    "es": [
+      "País: Irlanda. ¿Cuál es la capital?",
+      "Dublín",
+      "Irlanda · Dublín"
+    ],
+    "fr": [
+      "Pays : Irlande. Quelle est la capitale ?",
+      "Dublin",
+      "Irlande · Dublin"
+    ],
+    "de": [
+      "Land: Irland. Wie heißt die Hauptstadt?",
+      "Dublin",
+      "Irland · Dublin"
+    ],
+    "pt-BR": [
+      "País: Irlanda. Qual é a capital?",
+      "Dublin",
+      "Irlanda · Dublin"
+    ]
+  },
+  "geography-Belgio/Belgium": {
+    "es": [
+      "País: Bélgica. ¿Cuál es la capital?",
+      "Bruselas",
+      "Bélgica · Bruselas"
+    ],
+    "fr": [
+      "Pays : Belgique. Quelle est la capitale ?",
+      "Bruxelles",
+      "Belgique · Bruxelles"
+    ],
+    "de": [
+      "Land: Belgien. Wie heißt die Hauptstadt?",
+      "Brüssel",
+      "Belgien · Brüssel"
+    ],
+    "pt-BR": [
+      "País: Bélgica. Qual é a capital?",
+      "Bruxelas",
+      "Bélgica · Bruxelas"
+    ]
+  },
+  "geography-Portogallo/Portugal": {
+    "es": [
+      "País: Portugal. ¿Cuál es la capital?",
+      "Lisboa",
+      "Portugal · Lisboa"
+    ],
+    "fr": [
+      "Pays : Portugal. Quelle est la capitale ?",
+      "Lisbonne",
+      "Portugal · Lisbonne"
+    ],
+    "de": [
+      "Land: Portugal. Wie heißt die Hauptstadt?",
+      "Lissabon",
+      "Portugal · Lissabon"
+    ],
+    "pt-BR": [
+      "País: Portugal. Qual é a capital?",
+      "Lisboa",
+      "Portugal · Lisboa"
+    ]
+  },
+  "geography-Polonia/Poland": {
+    "es": [
+      "País: Polonia. ¿Cuál es la capital?",
+      "Varsovia",
+      "Polonia · Varsovia"
+    ],
+    "fr": [
+      "Pays : Pologne. Quelle est la capitale ?",
+      "Varsovie",
+      "Pologne · Varsovie"
+    ],
+    "de": [
+      "Land: Polen. Wie heißt die Hauptstadt?",
+      "Warschau",
+      "Polen · Warschau"
+    ],
+    "pt-BR": [
+      "País: Polônia. Qual é a capital?",
+      "Varsóvia",
+      "Polônia · Varsóvia"
+    ]
+  },
+  "geography-Cuba": {
+    "es": [
+      "País: Cuba. ¿Cuál es la capital?",
+      "La Habana",
+      "Cuba · La Habana"
+    ],
+    "fr": [
+      "Pays : Cuba. Quelle est la capitale ?",
+      "La Havane",
+      "Cuba · La Havane"
+    ],
+    "de": [
+      "Land: Kuba. Wie heißt die Hauptstadt?",
+      "Havanna",
+      "Kuba · Havanna"
+    ],
+    "pt-BR": [
+      "País: Cuba. Qual é a capital?",
+      "Havana",
+      "Cuba · Havana"
+    ]
+  },
+  "geography-Giamaica/Jamaica": {
+    "es": [
+      "País: Jamaica. ¿Cuál es la capital?",
+      "Kingston",
+      "Jamaica · Kingston"
+    ],
+    "fr": [
+      "Pays : Jamaïque. Quelle est la capitale ?",
+      "Kingston",
+      "Jamaïque · Kingston"
+    ],
+    "de": [
+      "Land: Jamaika. Wie heißt die Hauptstadt?",
+      "Kingston",
+      "Jamaika · Kingston"
+    ],
+    "pt-BR": [
+      "País: Jamaica. Qual é a capital?",
+      "Kingston",
+      "Jamaica · Kingston"
+    ]
+  },
+  "geography-Venezuela": {
+    "es": [
+      "País: Venezuela. ¿Cuál es la capital?",
+      "Caracas",
+      "Venezuela · Caracas"
+    ],
+    "fr": [
+      "Pays : Venezuela. Quelle est la capitale ?",
+      "Caracas",
+      "Venezuela · Caracas"
+    ],
+    "de": [
+      "Land: Venezuela. Wie heißt die Hauptstadt?",
+      "Caracas",
+      "Venezuela · Caracas"
+    ],
+    "pt-BR": [
+      "País: Venezuela. Qual é a capital?",
+      "Caracas",
+      "Venezuela · Caracas"
+    ]
+  },
+  "geography-Costa Rica": {
+    "es": [
+      "País: Costa Rica. ¿Cuál es la capital?",
+      "San José",
+      "Costa Rica · San José"
+    ],
+    "fr": [
+      "Pays : Costa Rica. Quelle est la capitale ?",
+      "San José",
+      "Costa Rica · San José"
+    ],
+    "de": [
+      "Land: Costa Rica. Wie heißt die Hauptstadt?",
+      "San José",
+      "Costa Rica · San José"
+    ],
+    "pt-BR": [
+      "País: Costa Rica. Qual é a capital?",
+      "San José",
+      "Costa Rica · San José"
+    ]
+  },
+  "geography-Ecuador": {
+    "es": [
+      "País: Ecuador. ¿Cuál es la capital?",
+      "Quito",
+      "Ecuador · Quito"
+    ],
+    "fr": [
+      "Pays : Équateur. Quelle est la capitale ?",
+      "Quito",
+      "Équateur · Quito"
+    ],
+    "de": [
+      "Land: Ecuador. Wie heißt die Hauptstadt?",
+      "Quito",
+      "Ecuador · Quito"
+    ],
+    "pt-BR": [
+      "País: Equador. Qual é a capital?",
+      "Quito",
+      "Equador · Quito"
+    ]
+  },
+  "geography-Paraguay": {
+    "es": [
+      "País: Paraguay. ¿Cuál es la capital?",
+      "Asunción",
+      "Paraguay · Asunción"
+    ],
+    "fr": [
+      "Pays : Paraguay. Quelle est la capitale ?",
+      "Asunción",
+      "Paraguay · Asunción"
+    ],
+    "de": [
+      "Land: Paraguay. Wie heißt die Hauptstadt?",
+      "Asunción",
+      "Paraguay · Asunción"
+    ],
+    "pt-BR": [
+      "País: Paraguai. Qual é a capital?",
+      "Asunción",
+      "Paraguai · Asunción"
+    ]
+  },
+  "geography-Filippine/Philippines": {
+    "es": [
+      "País: Filipinas. ¿Cuál es la capital?",
+      "Manila",
+      "Filipinas · Manila"
+    ],
+    "fr": [
+      "Pays : Philippines. Quelle est la capitale ?",
+      "Manila",
+      "Philippines · Manila"
+    ],
+    "de": [
+      "Land: Philippinen. Wie heißt die Hauptstadt?",
+      "Manila",
+      "Philippinen · Manila"
+    ],
+    "pt-BR": [
+      "País: Filipinas. Qual é a capital?",
+      "Manila",
+      "Filipinas · Manila"
+    ]
+  },
+  "geography-Nepal": {
+    "es": [
+      "País: Nepal. ¿Cuál es la capital?",
+      "Kathmandu",
+      "Nepal · Kathmandu"
+    ],
+    "fr": [
+      "Pays : Népal. Quelle est la capitale ?",
+      "Kathmandu",
+      "Népal · Kathmandu"
+    ],
+    "de": [
+      "Land: Nepal. Wie heißt die Hauptstadt?",
+      "Kathmandu",
+      "Nepal · Kathmandu"
+    ],
+    "pt-BR": [
+      "País: Nepal. Qual é a capital?",
+      "Kathmandu",
+      "Nepal · Kathmandu"
+    ]
+  },
+  "geography-Messico/Mexico": {
+    "es": [
+      "País: México. ¿Cuál es la capital?",
+      "Ciudad de México",
+      "México · Ciudad de México"
+    ],
+    "fr": [
+      "Pays : Mexique. Quelle est la capitale ?",
+      "Mexico",
+      "Mexique · Mexico"
+    ],
+    "de": [
+      "Land: Mexiko. Wie heißt die Hauptstadt?",
+      "Mexiko-Stadt",
+      "Mexiko · Mexiko-Stadt"
+    ],
+    "pt-BR": [
+      "País: México. Qual é a capital?",
+      "Cidade do México",
+      "México · Cidade do México"
+    ]
+  },
+  "geography-Danimarca/Denmark": {
+    "es": [
+      "País: Dinamarca. ¿Cuál es la capital?",
+      "Copenhague",
+      "Dinamarca · Copenhague"
+    ],
+    "fr": [
+      "Pays : Danemark. Quelle est la capitale ?",
+      "Copenhague",
+      "Danemark · Copenhague"
+    ],
+    "de": [
+      "Land: Dänemark. Wie heißt die Hauptstadt?",
+      "Kopenhagen",
+      "Dänemark · Kopenhagen"
+    ],
+    "pt-BR": [
+      "País: Dinamarca. Qual é a capital?",
+      "Copenhague",
+      "Dinamarca · Copenhague"
+    ]
+  },
+  "olympics-1900": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1900?",
+      "París",
+      "1900 · París"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1900 ?",
+      "Paris",
+      "1900 · Paris"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1900?",
+      "Paris",
+      "1900 · Paris"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1900?",
+      "Paris",
+      "1900 · Paris"
+    ]
+  },
+  "olympics-1904": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1904?",
+      "St. Louis",
+      "1904 · St. Louis"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1904 ?",
+      "St. Louis",
+      "1904 · St. Louis"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1904?",
+      "St. Louis",
+      "1904 · St. Louis"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1904?",
+      "St. Louis",
+      "1904 · St. Louis"
+    ]
+  },
+  "olympics-1908": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1908?",
+      "Londres",
+      "1908 · Londres"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1908 ?",
+      "Londres",
+      "1908 · Londres"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1908?",
+      "London",
+      "1908 · London"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1908?",
+      "Londres",
+      "1908 · Londres"
+    ]
+  },
+  "olympics-1912": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1912?",
+      "Estocolmo",
+      "1912 · Estocolmo"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1912 ?",
+      "Stockholm",
+      "1912 · Stockholm"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1912?",
+      "Stockholm",
+      "1912 · Stockholm"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1912?",
+      "Estocolmo",
+      "1912 · Estocolmo"
+    ]
+  },
+  "olympics-1920": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1920?",
+      "Amberes",
+      "1920 · Amberes"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1920 ?",
+      "Anvers",
+      "1920 · Anvers"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1920?",
+      "Antwerpen",
+      "1920 · Antwerpen"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1920?",
+      "Antuérpia",
+      "1920 · Antuérpia"
+    ]
+  },
+  "olympics-1924": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1924?",
+      "París",
+      "1924 · París"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1924 ?",
+      "Paris",
+      "1924 · Paris"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1924?",
+      "Paris",
+      "1924 · Paris"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1924?",
+      "Paris",
+      "1924 · Paris"
+    ]
+  },
+  "olympics-1928": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1928?",
+      "Amsterdam",
+      "1928 · Amsterdam"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1928 ?",
+      "Amsterdam",
+      "1928 · Amsterdam"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1928?",
+      "Amsterdam",
+      "1928 · Amsterdam"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1928?",
+      "Amsterdam",
+      "1928 · Amsterdam"
+    ]
+  },
+  "olympics-1932": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1932?",
+      "Los Angeles",
+      "1932 · Los Angeles"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1932 ?",
+      "Los Angeles",
+      "1932 · Los Angeles"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1932?",
+      "Los Angeles",
+      "1932 · Los Angeles"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1932?",
+      "Los Angeles",
+      "1932 · Los Angeles"
+    ]
+  },
+  "olympics-1936": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1936?",
+      "Berlín",
+      "1936 · Berlín"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1936 ?",
+      "Berlin",
+      "1936 · Berlin"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1936?",
+      "Berlin",
+      "1936 · Berlin"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1936?",
+      "Berlim",
+      "1936 · Berlim"
+    ]
+  },
+  "olympics-1948": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1948?",
+      "Londres",
+      "1948 · Londres"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1948 ?",
+      "Londres",
+      "1948 · Londres"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1948?",
+      "London",
+      "1948 · London"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1948?",
+      "Londres",
+      "1948 · Londres"
+    ]
+  },
+  "olympics-1952": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1952?",
+      "Helsinki",
+      "1952 · Helsinki"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1952 ?",
+      "Helsinki",
+      "1952 · Helsinki"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1952?",
+      "Helsinki",
+      "1952 · Helsinki"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1952?",
+      "Helsinki",
+      "1952 · Helsinki"
+    ]
+  },
+  "olympics-1960": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1960?",
+      "Roma",
+      "1960 · Roma"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1960 ?",
+      "Rome",
+      "1960 · Rome"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1960?",
+      "Rom",
+      "1960 · Rom"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1960?",
+      "Roma",
+      "1960 · Roma"
+    ]
+  },
+  "olympics-1964": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1964?",
+      "Tokio",
+      "1964 · Tokio"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1964 ?",
+      "Tokyo",
+      "1964 · Tokyo"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1964?",
+      "Tokio",
+      "1964 · Tokio"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1964?",
+      "Tóquio",
+      "1964 · Tóquio"
+    ]
+  },
+  "olympics-1968": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1968?",
+      "Ciudad de México",
+      "1968 · Ciudad de México"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1968 ?",
+      "Mexico",
+      "1968 · Mexico"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1968?",
+      "Mexiko-Stadt",
+      "1968 · Mexiko-Stadt"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1968?",
+      "Cidade do México",
+      "1968 · Cidade do México"
+    ]
+  },
+  "olympics-1972": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1972?",
+      "Múnich",
+      "1972 · Múnich"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1972 ?",
+      "Munich",
+      "1972 · Munich"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1972?",
+      "München",
+      "1972 · München"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1972?",
+      "Munique",
+      "1972 · Munique"
+    ]
+  },
+  "olympics-1976": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1976?",
+      "Montréal",
+      "1976 · Montréal"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1976 ?",
+      "Montréal",
+      "1976 · Montréal"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1976?",
+      "Montréal",
+      "1976 · Montréal"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1976?",
+      "Montréal",
+      "1976 · Montréal"
+    ]
+  },
+  "olympics-1980": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1980?",
+      "Moscú",
+      "1980 · Moscú"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1980 ?",
+      "Moscou",
+      "1980 · Moscou"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1980?",
+      "Moskau",
+      "1980 · Moskau"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1980?",
+      "Moscou",
+      "1980 · Moscou"
+    ]
+  },
+  "olympics-1984": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1984?",
+      "Los Angeles",
+      "1984 · Los Angeles"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1984 ?",
+      "Los Angeles",
+      "1984 · Los Angeles"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1984?",
+      "Los Angeles",
+      "1984 · Los Angeles"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1984?",
+      "Los Angeles",
+      "1984 · Los Angeles"
+    ]
+  },
+  "olympics-1988": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1988?",
+      "Seúl",
+      "1988 · Seúl"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1988 ?",
+      "Séoul",
+      "1988 · Séoul"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1988?",
+      "Seoul",
+      "1988 · Seoul"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1988?",
+      "Seul",
+      "1988 · Seul"
+    ]
+  },
+  "olympics-1992": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1992?",
+      "Barcelona",
+      "1992 · Barcelona"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1992 ?",
+      "Barcelona",
+      "1992 · Barcelona"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1992?",
+      "Barcelona",
+      "1992 · Barcelona"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1992?",
+      "Barcelona",
+      "1992 · Barcelona"
+    ]
+  },
+  "olympics-1996": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 1996?",
+      "Atlanta",
+      "1996 · Atlanta"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 1996 ?",
+      "Atlanta",
+      "1996 · Atlanta"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 1996?",
+      "Atlanta",
+      "1996 · Atlanta"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 1996?",
+      "Atlanta",
+      "1996 · Atlanta"
+    ]
+  },
+  "olympics-2000": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 2000?",
+      "Sydney",
+      "2000 · Sydney"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 2000 ?",
+      "Sydney",
+      "2000 · Sydney"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 2000?",
+      "Sydney",
+      "2000 · Sydney"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 2000?",
+      "Sydney",
+      "2000 · Sydney"
+    ]
+  },
+  "olympics-2004": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 2004?",
+      "Atenas",
+      "2004 · Atenas"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 2004 ?",
+      "Athènes",
+      "2004 · Athènes"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 2004?",
+      "Athen",
+      "2004 · Athen"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 2004?",
+      "Atenas",
+      "2004 · Atenas"
+    ]
+  },
+  "olympics-2008": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 2008?",
+      "Pekín",
+      "2008 · Pekín"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 2008 ?",
+      "Pékin",
+      "2008 · Pékin"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 2008?",
+      "Peking",
+      "2008 · Peking"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 2008?",
+      "Pequim",
+      "2008 · Pequim"
+    ]
+  },
+  "olympics-2012": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 2012?",
+      "Londres",
+      "2012 · Londres"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 2012 ?",
+      "Londres",
+      "2012 · Londres"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 2012?",
+      "London",
+      "2012 · London"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 2012?",
+      "Londres",
+      "2012 · Londres"
+    ]
+  },
+  "olympics-2016": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 2016?",
+      "Rio de Janeiro",
+      "2016 · Rio de Janeiro"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 2016 ?",
+      "Rio de Janeiro",
+      "2016 · Rio de Janeiro"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 2016?",
+      "Rio de Janeiro",
+      "2016 · Rio de Janeiro"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 2016?",
+      "Rio de Janeiro",
+      "2016 · Rio de Janeiro"
+    ]
+  },
+  "olympics-2020": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de The event took place in 2021.?",
+      "Tokio",
+      "The event took place in 2021. · Tokio"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de The event took place in 2021. ?",
+      "Tokyo",
+      "The event took place in 2021. · Tokyo"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele The event took place in 2021.?",
+      "Tokio",
+      "The event took place in 2021. · Tokio"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de The event took place in 2021.?",
+      "Tóquio",
+      "The event took place in 2021. · Tóquio"
+    ]
+  },
+  "olympics-2024": {
+    "es": [
+      "¿Qué ciudad acogió los Juegos Olímpicos de verano de 2024?",
+      "París",
+      "2024 · París"
+    ],
+    "fr": [
+      "Quelle ville a accueilli les Jeux olympiques d’été de 2024 ?",
+      "Paris",
+      "2024 · Paris"
+    ],
+    "de": [
+      "Welche Stadt war Gastgeber der Olympischen Sommerspiele 2024?",
+      "Paris",
+      "2024 · Paris"
+    ],
+    "pt-BR": [
+      "Qual cidade sediou os Jogos Olímpicos de Verão de 2024?",
+      "Paris",
+      "2024 · Paris"
+    ]
+  },
+  "football-1930": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1930?",
+      "Uruguay",
+      "1930 · Uruguay"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1930 ?",
+      "Uruguay",
+      "1930 · Uruguay"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1930?",
+      "Uruguay",
+      "1930 · Uruguay"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1930?",
+      "Uruguai",
+      "1930 · Uruguai"
+    ]
+  },
+  "football-1934": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1934?",
+      "Italia",
+      "1934 · Italia"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1934 ?",
+      "Italie",
+      "1934 · Italie"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1934?",
+      "Italien",
+      "1934 · Italien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1934?",
+      "Itália",
+      "1934 · Itália"
+    ]
+  },
+  "football-1938": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1938?",
+      "Italia",
+      "1938 · Italia"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1938 ?",
+      "Italie",
+      "1938 · Italie"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1938?",
+      "Italien",
+      "1938 · Italien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1938?",
+      "Itália",
+      "1938 · Itália"
+    ]
+  },
+  "football-1950": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1950?",
+      "Uruguay",
+      "1950 · Uruguay"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1950 ?",
+      "Uruguay",
+      "1950 · Uruguay"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1950?",
+      "Uruguay",
+      "1950 · Uruguay"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1950?",
+      "Uruguai",
+      "1950 · Uruguai"
+    ]
+  },
+  "football-1954": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1954?",
+      "Alemania Occidental",
+      "1954 · Alemania Occidental"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1954 ?",
+      "Allemagne de l’Ouest",
+      "1954 · Allemagne de l’Ouest"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1954?",
+      "Westdeutschland",
+      "1954 · Westdeutschland"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1954?",
+      "Alemanha Ocidental",
+      "1954 · Alemanha Ocidental"
+    ]
+  },
+  "football-1958": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1958?",
+      "Brasil",
+      "1958 · Brasil"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1958 ?",
+      "Brésil",
+      "1958 · Brésil"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1958?",
+      "Brasilien",
+      "1958 · Brasilien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1958?",
+      "Brasil",
+      "1958 · Brasil"
+    ]
+  },
+  "football-1962": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1962?",
+      "Brasil",
+      "1962 · Brasil"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1962 ?",
+      "Brésil",
+      "1962 · Brésil"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1962?",
+      "Brasilien",
+      "1962 · Brasilien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1962?",
+      "Brasil",
+      "1962 · Brasil"
+    ]
+  },
+  "football-1966": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1966?",
+      "Inglaterra",
+      "1966 · Inglaterra"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1966 ?",
+      "Angleterre",
+      "1966 · Angleterre"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1966?",
+      "England",
+      "1966 · England"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1966?",
+      "Inglaterra",
+      "1966 · Inglaterra"
+    ]
+  },
+  "football-1970": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1970?",
+      "Brasil",
+      "1970 · Brasil"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1970 ?",
+      "Brésil",
+      "1970 · Brésil"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1970?",
+      "Brasilien",
+      "1970 · Brasilien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1970?",
+      "Brasil",
+      "1970 · Brasil"
+    ]
+  },
+  "football-1974": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1974?",
+      "Alemania Occidental",
+      "1974 · Alemania Occidental"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1974 ?",
+      "Allemagne de l’Ouest",
+      "1974 · Allemagne de l’Ouest"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1974?",
+      "Westdeutschland",
+      "1974 · Westdeutschland"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1974?",
+      "Alemanha Ocidental",
+      "1974 · Alemanha Ocidental"
+    ]
+  },
+  "football-1978": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1978?",
+      "Argentina",
+      "1978 · Argentina"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1978 ?",
+      "Argentine",
+      "1978 · Argentine"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1978?",
+      "Argentinien",
+      "1978 · Argentinien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1978?",
+      "Argentina",
+      "1978 · Argentina"
+    ]
+  },
+  "football-1982": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1982?",
+      "Italia",
+      "1982 · Italia"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1982 ?",
+      "Italie",
+      "1982 · Italie"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1982?",
+      "Italien",
+      "1982 · Italien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1982?",
+      "Itália",
+      "1982 · Itália"
+    ]
+  },
+  "football-1986": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1986?",
+      "Argentina",
+      "1986 · Argentina"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1986 ?",
+      "Argentine",
+      "1986 · Argentine"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1986?",
+      "Argentinien",
+      "1986 · Argentinien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1986?",
+      "Argentina",
+      "1986 · Argentina"
+    ]
+  },
+  "football-1990": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1990?",
+      "Alemania Occidental",
+      "1990 · Alemania Occidental"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1990 ?",
+      "Allemagne de l’Ouest",
+      "1990 · Allemagne de l’Ouest"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1990?",
+      "Westdeutschland",
+      "1990 · Westdeutschland"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1990?",
+      "Alemanha Ocidental",
+      "1990 · Alemanha Ocidental"
+    ]
+  },
+  "football-1994": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1994?",
+      "Brasil",
+      "1994 · Brasil"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1994 ?",
+      "Brésil",
+      "1994 · Brésil"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1994?",
+      "Brasilien",
+      "1994 · Brasilien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1994?",
+      "Brasil",
+      "1994 · Brasil"
+    ]
+  },
+  "football-1998": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 1998?",
+      "Francia",
+      "1998 · Francia"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 1998 ?",
+      "France",
+      "1998 · France"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 1998?",
+      "Frankreich",
+      "1998 · Frankreich"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 1998?",
+      "França",
+      "1998 · França"
+    ]
+  },
+  "football-2002": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 2002?",
+      "Brasil",
+      "2002 · Brasil"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 2002 ?",
+      "Brésil",
+      "2002 · Brésil"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 2002?",
+      "Brasilien",
+      "2002 · Brasilien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 2002?",
+      "Brasil",
+      "2002 · Brasil"
+    ]
+  },
+  "football-2006": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 2006?",
+      "Italia",
+      "2006 · Italia"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 2006 ?",
+      "Italie",
+      "2006 · Italie"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 2006?",
+      "Italien",
+      "2006 · Italien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 2006?",
+      "Itália",
+      "2006 · Itália"
+    ]
+  },
+  "football-2010": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 2010?",
+      "España",
+      "2010 · España"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 2010 ?",
+      "Espagne",
+      "2010 · Espagne"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 2010?",
+      "Spanien",
+      "2010 · Spanien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 2010?",
+      "Espanha",
+      "2010 · Espanha"
+    ]
+  },
+  "football-2014": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 2014?",
+      "Alemania",
+      "2014 · Alemania"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 2014 ?",
+      "Allemagne",
+      "2014 · Allemagne"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 2014?",
+      "Deutschland",
+      "2014 · Deutschland"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 2014?",
+      "Alemanha",
+      "2014 · Alemanha"
+    ]
+  },
+  "football-2018": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 2018?",
+      "Francia",
+      "2018 · Francia"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 2018 ?",
+      "France",
+      "2018 · France"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 2018?",
+      "Frankreich",
+      "2018 · Frankreich"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 2018?",
+      "França",
+      "2018 · França"
+    ]
+  },
+  "football-2022": {
+    "es": [
+      "¿Qué selección ganó el Mundial masculino de fútbol de 2022?",
+      "Argentina",
+      "2022 · Argentina"
+    ],
+    "fr": [
+      "Quel pays a remporté la Coupe du monde masculine de football en 2022 ?",
+      "Argentine",
+      "2022 · Argentine"
+    ],
+    "de": [
+      "Welches Land gewann die Fußball-WM der Männer 2022?",
+      "Argentinien",
+      "2022 · Argentinien"
+    ],
+    "pt-BR": [
+      "Qual seleção venceu a Copa do Mundo masculina de futebol de 2022?",
+      "Argentina",
+      "2022 · Argentina"
+    ]
+  },
+  "music-Abbey Road": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Abbey Road»?",
+      "The Beatles",
+      "Abbey Road · The Beatles"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Abbey Road » ?",
+      "The Beatles",
+      "Abbey Road · The Beatles"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Abbey Road“?",
+      "The Beatles",
+      "Abbey Road · The Beatles"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Abbey Road”?",
+      "The Beatles",
+      "Abbey Road · The Beatles"
+    ]
+  },
+  "music-The Dark Side of the Moon": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «The Dark Side of the Moon»?",
+      "Pink Floyd",
+      "The Dark Side of the Moon · Pink Floyd"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « The Dark Side of the Moon » ?",
+      "Pink Floyd",
+      "The Dark Side of the Moon · Pink Floyd"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „The Dark Side of the Moon“?",
+      "Pink Floyd",
+      "The Dark Side of the Moon · Pink Floyd"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “The Dark Side of the Moon”?",
+      "Pink Floyd",
+      "The Dark Side of the Moon · Pink Floyd"
+    ]
+  },
+  "music-Nevermind": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Nevermind»?",
+      "Nirvana",
+      "Nevermind · Nirvana"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Nevermind » ?",
+      "Nirvana",
+      "Nevermind · Nirvana"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Nevermind“?",
+      "Nirvana",
+      "Nevermind · Nirvana"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Nevermind”?",
+      "Nirvana",
+      "Nevermind · Nirvana"
+    ]
+  },
+  "music-Back in Black": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Back in Black»?",
+      "AC/DC",
+      "Back in Black · AC/DC"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Back in Black » ?",
+      "AC/DC",
+      "Back in Black · AC/DC"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Back in Black“?",
+      "AC/DC",
+      "Back in Black · AC/DC"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Back in Black”?",
+      "AC/DC",
+      "Back in Black · AC/DC"
+    ]
+  },
+  "music-Hotel California": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Hotel California»?",
+      "Eagles",
+      "Hotel California · Eagles"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Hotel California » ?",
+      "Eagles",
+      "Hotel California · Eagles"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Hotel California“?",
+      "Eagles",
+      "Hotel California · Eagles"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Hotel California”?",
+      "Eagles",
+      "Hotel California · Eagles"
+    ]
+  },
+  "music-Rumours": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Rumours»?",
+      "Fleetwood Mac",
+      "Rumours · Fleetwood Mac"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Rumours » ?",
+      "Fleetwood Mac",
+      "Rumours · Fleetwood Mac"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Rumours“?",
+      "Fleetwood Mac",
+      "Rumours · Fleetwood Mac"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Rumours”?",
+      "Fleetwood Mac",
+      "Rumours · Fleetwood Mac"
+    ]
+  },
+  "music-A Night at the Opera": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «A Night at the Opera»?",
+      "Queen",
+      "A Night at the Opera · Queen"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « A Night at the Opera » ?",
+      "Queen",
+      "A Night at the Opera · Queen"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „A Night at the Opera“?",
+      "Queen",
+      "A Night at the Opera · Queen"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “A Night at the Opera”?",
+      "Queen",
+      "A Night at the Opera · Queen"
+    ]
+  },
+  "music-The Joshua Tree": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «The Joshua Tree»?",
+      "U2",
+      "The Joshua Tree · U2"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « The Joshua Tree » ?",
+      "U2",
+      "The Joshua Tree · U2"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „The Joshua Tree“?",
+      "U2",
+      "The Joshua Tree · U2"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “The Joshua Tree”?",
+      "U2",
+      "The Joshua Tree · U2"
+    ]
+  },
+  "music-OK Computer": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «OK Computer»?",
+      "Radiohead",
+      "OK Computer · Radiohead"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « OK Computer » ?",
+      "Radiohead",
+      "OK Computer · Radiohead"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „OK Computer“?",
+      "Radiohead",
+      "OK Computer · Radiohead"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “OK Computer”?",
+      "Radiohead",
+      "OK Computer · Radiohead"
+    ]
+  },
+  "music-Parachutes": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Parachutes»?",
+      "Coldplay",
+      "Parachutes · Coldplay"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Parachutes » ?",
+      "Coldplay",
+      "Parachutes · Coldplay"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Parachutes“?",
+      "Coldplay",
+      "Parachutes · Coldplay"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Parachutes”?",
+      "Coldplay",
+      "Parachutes · Coldplay"
+    ]
+  },
+  "music-American Idiot": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «American Idiot»?",
+      "Green Day",
+      "American Idiot · Green Day"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « American Idiot » ?",
+      "Green Day",
+      "American Idiot · Green Day"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „American Idiot“?",
+      "Green Day",
+      "American Idiot · Green Day"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “American Idiot”?",
+      "Green Day",
+      "American Idiot · Green Day"
+    ]
+  },
+  "music-Hybrid Theory": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Hybrid Theory»?",
+      "Linkin Park",
+      "Hybrid Theory · Linkin Park"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Hybrid Theory » ?",
+      "Linkin Park",
+      "Hybrid Theory · Linkin Park"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Hybrid Theory“?",
+      "Linkin Park",
+      "Hybrid Theory · Linkin Park"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Hybrid Theory”?",
+      "Linkin Park",
+      "Hybrid Theory · Linkin Park"
+    ]
+  },
+  "music-Meteora": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Meteora»?",
+      "Linkin Park",
+      "Meteora · Linkin Park"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Meteora » ?",
+      "Linkin Park",
+      "Meteora · Linkin Park"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Meteora“?",
+      "Linkin Park",
+      "Meteora · Linkin Park"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Meteora”?",
+      "Linkin Park",
+      "Meteora · Linkin Park"
+    ]
+  },
+  "music-Californication": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Californication»?",
+      "Red Hot Chili Peppers",
+      "Californication · Red Hot Chili Peppers"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Californication » ?",
+      "Red Hot Chili Peppers",
+      "Californication · Red Hot Chili Peppers"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Californication“?",
+      "Red Hot Chili Peppers",
+      "Californication · Red Hot Chili Peppers"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Californication”?",
+      "Red Hot Chili Peppers",
+      "Californication · Red Hot Chili Peppers"
+    ]
+  },
+  "music-Appetite for Destruction": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Appetite for Destruction»?",
+      "Guns N’ Roses",
+      "Appetite for Destruction · Guns N’ Roses"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Appetite for Destruction » ?",
+      "Guns N’ Roses",
+      "Appetite for Destruction · Guns N’ Roses"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Appetite for Destruction“?",
+      "Guns N’ Roses",
+      "Appetite for Destruction · Guns N’ Roses"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Appetite for Destruction”?",
+      "Guns N’ Roses",
+      "Appetite for Destruction · Guns N’ Roses"
+    ]
+  },
+  "music-Master of Puppets": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Master of Puppets»?",
+      "Metallica",
+      "Master of Puppets · Metallica"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Master of Puppets » ?",
+      "Metallica",
+      "Master of Puppets · Metallica"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Master of Puppets“?",
+      "Metallica",
+      "Master of Puppets · Metallica"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Master of Puppets”?",
+      "Metallica",
+      "Master of Puppets · Metallica"
+    ]
+  },
+  "music-AM": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «AM»?",
+      "Arctic Monkeys",
+      "AM · Arctic Monkeys"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « AM » ?",
+      "Arctic Monkeys",
+      "AM · Arctic Monkeys"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „AM“?",
+      "Arctic Monkeys",
+      "AM · Arctic Monkeys"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “AM”?",
+      "Arctic Monkeys",
+      "AM · Arctic Monkeys"
+    ]
+  },
+  "music-Definitely Maybe": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Definitely Maybe»?",
+      "Oasis",
+      "Definitely Maybe · Oasis"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Definitely Maybe » ?",
+      "Oasis",
+      "Definitely Maybe · Oasis"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Definitely Maybe“?",
+      "Oasis",
+      "Definitely Maybe · Oasis"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Definitely Maybe”?",
+      "Oasis",
+      "Definitely Maybe · Oasis"
+    ]
+  },
+  "music-Demon Days": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Demon Days»?",
+      "Gorillaz",
+      "Demon Days · Gorillaz"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Demon Days » ?",
+      "Gorillaz",
+      "Demon Days · Gorillaz"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Demon Days“?",
+      "Gorillaz",
+      "Demon Days · Gorillaz"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Demon Days”?",
+      "Gorillaz",
+      "Demon Days · Gorillaz"
+    ]
+  },
+  "music-The Resistance": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «The Resistance»?",
+      "Muse",
+      "The Resistance · Muse"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « The Resistance » ?",
+      "Muse",
+      "The Resistance · Muse"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „The Resistance“?",
+      "Muse",
+      "The Resistance · Muse"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “The Resistance”?",
+      "Muse",
+      "The Resistance · Muse"
+    ]
+  },
+  "music-Breakfast in America": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Breakfast in America»?",
+      "Supertramp",
+      "Breakfast in America · Supertramp"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Breakfast in America » ?",
+      "Supertramp",
+      "Breakfast in America · Supertramp"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Breakfast in America“?",
+      "Supertramp",
+      "Breakfast in America · Supertramp"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Breakfast in America”?",
+      "Supertramp",
+      "Breakfast in America · Supertramp"
+    ]
+  },
+  "music-Trench": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Trench»?",
+      "Twenty One Pilots",
+      "Trench · Twenty One Pilots"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Trench » ?",
+      "Twenty One Pilots",
+      "Trench · Twenty One Pilots"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Trench“?",
+      "Twenty One Pilots",
+      "Trench · Twenty One Pilots"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Trench”?",
+      "Twenty One Pilots",
+      "Trench · Twenty One Pilots"
+    ]
+  },
+  "music-Dookie": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Dookie»?",
+      "Green Day",
+      "Dookie · Green Day"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Dookie » ?",
+      "Green Day",
+      "Dookie · Green Day"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Dookie“?",
+      "Green Day",
+      "Dookie · Green Day"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Dookie”?",
+      "Green Day",
+      "Dookie · Green Day"
+    ]
+  },
+  "music-Highway to Hell": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Highway to Hell»?",
+      "AC/DC",
+      "Highway to Hell · AC/DC"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Highway to Hell » ?",
+      "AC/DC",
+      "Highway to Hell · AC/DC"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Highway to Hell“?",
+      "AC/DC",
+      "Highway to Hell · AC/DC"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Highway to Hell”?",
+      "AC/DC",
+      "Highway to Hell · AC/DC"
+    ]
+  },
+  "music-In Utero": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «In Utero»?",
+      "Nirvana",
+      "In Utero · Nirvana"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « In Utero » ?",
+      "Nirvana",
+      "In Utero · Nirvana"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „In Utero“?",
+      "Nirvana",
+      "In Utero · Nirvana"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “In Utero”?",
+      "Nirvana",
+      "In Utero · Nirvana"
+    ]
+  },
+  "music-Arrival (1976)": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Arrival (1976)»?",
+      "ABBA",
+      "Arrival (1976) · ABBA"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Arrival (1976) » ?",
+      "ABBA",
+      "Arrival (1976) · ABBA"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Arrival (1976)“?",
+      "ABBA",
+      "Arrival (1976) · ABBA"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Arrival (1976)”?",
+      "ABBA",
+      "Arrival (1976) · ABBA"
+    ]
+  },
+  "music-Songs About Jane": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Songs About Jane»?",
+      "Maroon 5",
+      "Songs About Jane · Maroon 5"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Songs About Jane » ?",
+      "Maroon 5",
+      "Songs About Jane · Maroon 5"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Songs About Jane“?",
+      "Maroon 5",
+      "Songs About Jane · Maroon 5"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Songs About Jane”?",
+      "Maroon 5",
+      "Songs About Jane · Maroon 5"
+    ]
+  },
+  "music-Night Visions": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Night Visions»?",
+      "Imagine Dragons",
+      "Night Visions · Imagine Dragons"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Night Visions » ?",
+      "Imagine Dragons",
+      "Night Visions · Imagine Dragons"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Night Visions“?",
+      "Imagine Dragons",
+      "Night Visions · Imagine Dragons"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Night Visions”?",
+      "Imagine Dragons",
+      "Night Visions · Imagine Dragons"
+    ]
+  },
+  "music-The Number of the Beast": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «The Number of the Beast»?",
+      "Iron Maiden",
+      "The Number of the Beast · Iron Maiden"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « The Number of the Beast » ?",
+      "Iron Maiden",
+      "The Number of the Beast · Iron Maiden"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „The Number of the Beast“?",
+      "Iron Maiden",
+      "The Number of the Beast · Iron Maiden"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “The Number of the Beast”?",
+      "Iron Maiden",
+      "The Number of the Beast · Iron Maiden"
+    ]
+  },
+  "music-The Queen Is Dead": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «The Queen Is Dead»?",
+      "The Smiths",
+      "The Queen Is Dead · The Smiths"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « The Queen Is Dead » ?",
+      "The Smiths",
+      "The Queen Is Dead · The Smiths"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „The Queen Is Dead“?",
+      "The Smiths",
+      "The Queen Is Dead · The Smiths"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “The Queen Is Dead”?",
+      "The Smiths",
+      "The Queen Is Dead · The Smiths"
+    ]
+  },
+  "music-Elephant (2003)": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Elephant (2003)»?",
+      "The White Stripes",
+      "Elephant (2003) · The White Stripes"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Elephant (2003) » ?",
+      "The White Stripes",
+      "Elephant (2003) · The White Stripes"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Elephant (2003)“?",
+      "The White Stripes",
+      "Elephant (2003) · The White Stripes"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Elephant (2003)”?",
+      "The White Stripes",
+      "Elephant (2003) · The White Stripes"
+    ]
+  },
+  "music-Brothers in Arms": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Brothers in Arms»?",
+      "Dire Straits",
+      "Brothers in Arms · Dire Straits"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Brothers in Arms » ?",
+      "Dire Straits",
+      "Brothers in Arms · Dire Straits"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Brothers in Arms“?",
+      "Dire Straits",
+      "Brothers in Arms · Dire Straits"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Brothers in Arms”?",
+      "Dire Straits",
+      "Brothers in Arms · Dire Straits"
+    ]
+  },
+  "music-Sticky Fingers": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Sticky Fingers»?",
+      "The Rolling Stones",
+      "Sticky Fingers · The Rolling Stones"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Sticky Fingers » ?",
+      "The Rolling Stones",
+      "Sticky Fingers · The Rolling Stones"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Sticky Fingers“?",
+      "The Rolling Stones",
+      "Sticky Fingers · The Rolling Stones"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Sticky Fingers”?",
+      "The Rolling Stones",
+      "Sticky Fingers · The Rolling Stones"
+    ]
+  },
+  "music-The Wall": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «The Wall»?",
+      "Pink Floyd",
+      "The Wall · Pink Floyd"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « The Wall » ?",
+      "Pink Floyd",
+      "The Wall · Pink Floyd"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „The Wall“?",
+      "Pink Floyd",
+      "The Wall · Pink Floyd"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “The Wall”?",
+      "Pink Floyd",
+      "The Wall · Pink Floyd"
+    ]
+  },
+  "music-Sgt. Pepper’s Lonely Hearts Club Band": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Sgt. Pepper’s Lonely Hearts Club Band»?",
+      "The Beatles",
+      "Sgt. Pepper’s Lonely Hearts Club Band · The Beatles"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Sgt. Pepper’s Lonely Hearts Club Band » ?",
+      "The Beatles",
+      "Sgt. Pepper’s Lonely Hearts Club Band · The Beatles"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Sgt. Pepper’s Lonely Hearts Club Band“?",
+      "The Beatles",
+      "Sgt. Pepper’s Lonely Hearts Club Band · The Beatles"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Sgt. Pepper’s Lonely Hearts Club Band”?",
+      "The Beatles",
+      "Sgt. Pepper’s Lonely Hearts Club Band · The Beatles"
+    ]
+  },
+  "music-In Rainbows": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «In Rainbows»?",
+      "Radiohead",
+      "In Rainbows · Radiohead"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « In Rainbows » ?",
+      "Radiohead",
+      "In Rainbows · Radiohead"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „In Rainbows“?",
+      "Radiohead",
+      "In Rainbows · Radiohead"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “In Rainbows”?",
+      "Radiohead",
+      "In Rainbows · Radiohead"
+    ]
+  },
+  "music-Viva la Vida or Death and All His Friends": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Viva la Vida or Death and All His Friends»?",
+      "Coldplay",
+      "Viva la Vida or Death and All His Friends · Coldplay"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Viva la Vida or Death and All His Friends » ?",
+      "Coldplay",
+      "Viva la Vida or Death and All His Friends · Coldplay"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Viva la Vida or Death and All His Friends“?",
+      "Coldplay",
+      "Viva la Vida or Death and All His Friends · Coldplay"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Viva la Vida or Death and All His Friends”?",
+      "Coldplay",
+      "Viva la Vida or Death and All His Friends · Coldplay"
+    ]
+  },
+  "music-Hysteria (1987)": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Hysteria (1987)»?",
+      "Def Leppard",
+      "Hysteria (1987) · Def Leppard"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Hysteria (1987) » ?",
+      "Def Leppard",
+      "Hysteria (1987) · Def Leppard"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Hysteria (1987)“?",
+      "Def Leppard",
+      "Hysteria (1987) · Def Leppard"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Hysteria (1987)”?",
+      "Def Leppard",
+      "Hysteria (1987) · Def Leppard"
+    ]
+  },
+  "music-Ten (1991)": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Ten (1991)»?",
+      "Pearl Jam",
+      "Ten (1991) · Pearl Jam"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Ten (1991) » ?",
+      "Pearl Jam",
+      "Ten (1991) · Pearl Jam"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Ten (1991)“?",
+      "Pearl Jam",
+      "Ten (1991) · Pearl Jam"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Ten (1991)”?",
+      "Pearl Jam",
+      "Ten (1991) · Pearl Jam"
+    ]
+  },
+  "music-Hot Fuss": {
+    "es": [
+      "¿Qué grupo lanzó el álbum «Hot Fuss»?",
+      "The Killers",
+      "Hot Fuss · The Killers"
+    ],
+    "fr": [
+      "Quel groupe a sorti l’album « Hot Fuss » ?",
+      "The Killers",
+      "Hot Fuss · The Killers"
+    ],
+    "de": [
+      "Welche Band veröffentlichte das Album „Hot Fuss“?",
+      "The Killers",
+      "Hot Fuss · The Killers"
+    ],
+    "pt-BR": [
+      "Qual banda lançou o álbum “Hot Fuss”?",
+      "The Killers",
+      "Hot Fuss · The Killers"
+    ]
+  },
+  "cinema-Casablanca": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Casablanca» ganó el Óscar a mejor película?",
+      "1944",
+      "Casablanca · 1944"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Casablanca » a reçu l’Oscar du meilleur film ?",
+      "1944",
+      "Casablanca · 1944"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Casablanca“ bei der Oscarverleihung den Preis als bester Film?",
+      "1944",
+      "Casablanca · 1944"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Casablanca” ganhou o Oscar de melhor filme?",
+      "1944",
+      "Casablanca · 1944"
+    ]
+  },
+  "cinema-Ben-Hur": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Ben-Hur» ganó el Óscar a mejor película?",
+      "1960",
+      "Ben-Hur · 1960"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Ben-Hur » a reçu l’Oscar du meilleur film ?",
+      "1960",
+      "Ben-Hur · 1960"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Ben-Hur“ bei der Oscarverleihung den Preis als bester Film?",
+      "1960",
+      "Ben-Hur · 1960"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Ben-Hur” ganhou o Oscar de melhor filme?",
+      "1960",
+      "Ben-Hur · 1960"
+    ]
+  },
+  "cinema-West Side Story": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «West Side Story» ganó el Óscar a mejor película?",
+      "1962",
+      "West Side Story · 1962"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « West Side Story » a reçu l’Oscar du meilleur film ?",
+      "1962",
+      "West Side Story · 1962"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „West Side Story“ bei der Oscarverleihung den Preis als bester Film?",
+      "1962",
+      "West Side Story · 1962"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “West Side Story” ganhou o Oscar de melhor filme?",
+      "1962",
+      "West Side Story · 1962"
+    ]
+  },
+  "cinema-Lawrence d’Arabia/Lawrence of Arabia": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Lawrence of Arabia» ganó el Óscar a mejor película?",
+      "1963",
+      "Lawrence of Arabia · 1963"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Lawrence of Arabia » a reçu l’Oscar du meilleur film ?",
+      "1963",
+      "Lawrence of Arabia · 1963"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Lawrence of Arabia“ bei der Oscarverleihung den Preis als bester Film?",
+      "1963",
+      "Lawrence of Arabia · 1963"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Lawrence of Arabia” ganhou o Oscar de melhor filme?",
+      "1963",
+      "Lawrence of Arabia · 1963"
+    ]
+  },
+  "cinema-My Fair Lady": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «My Fair Lady» ganó el Óscar a mejor película?",
+      "1965",
+      "My Fair Lady · 1965"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « My Fair Lady » a reçu l’Oscar du meilleur film ?",
+      "1965",
+      "My Fair Lady · 1965"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „My Fair Lady“ bei der Oscarverleihung den Preis als bester Film?",
+      "1965",
+      "My Fair Lady · 1965"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “My Fair Lady” ganhou o Oscar de melhor filme?",
+      "1965",
+      "My Fair Lady · 1965"
+    ]
+  },
+  "cinema-Tutti insieme appassionatamente/The Sound of Music": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Sound of Music» ganó el Óscar a mejor película?",
+      "1966",
+      "The Sound of Music · 1966"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Sound of Music » a reçu l’Oscar du meilleur film ?",
+      "1966",
+      "The Sound of Music · 1966"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Sound of Music“ bei der Oscarverleihung den Preis als bester Film?",
+      "1966",
+      "The Sound of Music · 1966"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Sound of Music” ganhou o Oscar de melhor filme?",
+      "1966",
+      "The Sound of Music · 1966"
+    ]
+  },
+  "cinema-Il padrino/The Godfather": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Godfather» ganó el Óscar a mejor película?",
+      "1973",
+      "The Godfather · 1973"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Godfather » a reçu l’Oscar du meilleur film ?",
+      "1973",
+      "The Godfather · 1973"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Godfather“ bei der Oscarverleihung den Preis als bester Film?",
+      "1973",
+      "The Godfather · 1973"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Godfather” ganhou o Oscar de melhor filme?",
+      "1973",
+      "The Godfather · 1973"
+    ]
+  },
+  "cinema-La stangata/The Sting": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Sting» ganó el Óscar a mejor película?",
+      "1974",
+      "The Sting · 1974"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Sting » a reçu l’Oscar du meilleur film ?",
+      "1974",
+      "The Sting · 1974"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Sting“ bei der Oscarverleihung den Preis als bester Film?",
+      "1974",
+      "The Sting · 1974"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Sting” ganhou o Oscar de melhor filme?",
+      "1974",
+      "The Sting · 1974"
+    ]
+  },
+  "cinema-Rocky": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Rocky» ganó el Óscar a mejor película?",
+      "1977",
+      "Rocky · 1977"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Rocky » a reçu l’Oscar du meilleur film ?",
+      "1977",
+      "Rocky · 1977"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Rocky“ bei der Oscarverleihung den Preis als bester Film?",
+      "1977",
+      "Rocky · 1977"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Rocky” ganhou o Oscar de melhor filme?",
+      "1977",
+      "Rocky · 1977"
+    ]
+  },
+  "cinema-Il cacciatore/The Deer Hunter": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Deer Hunter» ganó el Óscar a mejor película?",
+      "1979",
+      "The Deer Hunter · 1979"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Deer Hunter » a reçu l’Oscar du meilleur film ?",
+      "1979",
+      "The Deer Hunter · 1979"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Deer Hunter“ bei der Oscarverleihung den Preis als bester Film?",
+      "1979",
+      "The Deer Hunter · 1979"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Deer Hunter” ganhou o Oscar de melhor filme?",
+      "1979",
+      "The Deer Hunter · 1979"
+    ]
+  },
+  "cinema-Kramer contro Kramer/Kramer vs. Kramer": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Kramer vs. Kramer» ganó el Óscar a mejor película?",
+      "1980",
+      "Kramer vs. Kramer · 1980"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Kramer vs. Kramer » a reçu l’Oscar du meilleur film ?",
+      "1980",
+      "Kramer vs. Kramer · 1980"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Kramer vs. Kramer“ bei der Oscarverleihung den Preis als bester Film?",
+      "1980",
+      "Kramer vs. Kramer · 1980"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Kramer vs. Kramer” ganhou o Oscar de melhor filme?",
+      "1980",
+      "Kramer vs. Kramer · 1980"
+    ]
+  },
+  "cinema-Gandhi": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Gandhi» ganó el Óscar a mejor película?",
+      "1983",
+      "Gandhi · 1983"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Gandhi » a reçu l’Oscar du meilleur film ?",
+      "1983",
+      "Gandhi · 1983"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Gandhi“ bei der Oscarverleihung den Preis als bester Film?",
+      "1983",
+      "Gandhi · 1983"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Gandhi” ganhou o Oscar de melhor filme?",
+      "1983",
+      "Gandhi · 1983"
+    ]
+  },
+  "cinema-Amadeus": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Amadeus» ganó el Óscar a mejor película?",
+      "1985",
+      "Amadeus · 1985"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Amadeus » a reçu l’Oscar du meilleur film ?",
+      "1985",
+      "Amadeus · 1985"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Amadeus“ bei der Oscarverleihung den Preis als bester Film?",
+      "1985",
+      "Amadeus · 1985"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Amadeus” ganhou o Oscar de melhor filme?",
+      "1985",
+      "Amadeus · 1985"
+    ]
+  },
+  "cinema-Platoon": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Platoon» ganó el Óscar a mejor película?",
+      "1987",
+      "Platoon · 1987"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Platoon » a reçu l’Oscar du meilleur film ?",
+      "1987",
+      "Platoon · 1987"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Platoon“ bei der Oscarverleihung den Preis als bester Film?",
+      "1987",
+      "Platoon · 1987"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Platoon” ganhou o Oscar de melhor filme?",
+      "1987",
+      "Platoon · 1987"
+    ]
+  },
+  "cinema-Rain Man": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Rain Man» ganó el Óscar a mejor película?",
+      "1989",
+      "Rain Man · 1989"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Rain Man » a reçu l’Oscar du meilleur film ?",
+      "1989",
+      "Rain Man · 1989"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Rain Man“ bei der Oscarverleihung den Preis als bester Film?",
+      "1989",
+      "Rain Man · 1989"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Rain Man” ganhou o Oscar de melhor filme?",
+      "1989",
+      "Rain Man · 1989"
+    ]
+  },
+  "cinema-Balla coi lupi/Dances with Wolves": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Dances with Wolves» ganó el Óscar a mejor película?",
+      "1991",
+      "Dances with Wolves · 1991"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Dances with Wolves » a reçu l’Oscar du meilleur film ?",
+      "1991",
+      "Dances with Wolves · 1991"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Dances with Wolves“ bei der Oscarverleihung den Preis als bester Film?",
+      "1991",
+      "Dances with Wolves · 1991"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Dances with Wolves” ganhou o Oscar de melhor filme?",
+      "1991",
+      "Dances with Wolves · 1991"
+    ]
+  },
+  "cinema-Il silenzio degli innocenti/The Silence of the Lambs": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Silence of the Lambs» ganó el Óscar a mejor película?",
+      "1992",
+      "The Silence of the Lambs · 1992"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Silence of the Lambs » a reçu l’Oscar du meilleur film ?",
+      "1992",
+      "The Silence of the Lambs · 1992"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Silence of the Lambs“ bei der Oscarverleihung den Preis als bester Film?",
+      "1992",
+      "The Silence of the Lambs · 1992"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Silence of the Lambs” ganhou o Oscar de melhor filme?",
+      "1992",
+      "The Silence of the Lambs · 1992"
+    ]
+  },
+  "cinema-Schindler’s List": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Schindler’s List» ganó el Óscar a mejor película?",
+      "1994",
+      "Schindler’s List · 1994"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Schindler’s List » a reçu l’Oscar du meilleur film ?",
+      "1994",
+      "Schindler’s List · 1994"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Schindler’s List“ bei der Oscarverleihung den Preis als bester Film?",
+      "1994",
+      "Schindler’s List · 1994"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Schindler’s List” ganhou o Oscar de melhor filme?",
+      "1994",
+      "Schindler’s List · 1994"
+    ]
+  },
+  "cinema-Forrest Gump": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Forrest Gump» ganó el Óscar a mejor película?",
+      "1995",
+      "Forrest Gump · 1995"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Forrest Gump » a reçu l’Oscar du meilleur film ?",
+      "1995",
+      "Forrest Gump · 1995"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Forrest Gump“ bei der Oscarverleihung den Preis als bester Film?",
+      "1995",
+      "Forrest Gump · 1995"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Forrest Gump” ganhou o Oscar de melhor filme?",
+      "1995",
+      "Forrest Gump · 1995"
+    ]
+  },
+  "cinema-Braveheart": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Braveheart» ganó el Óscar a mejor película?",
+      "1996",
+      "Braveheart · 1996"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Braveheart » a reçu l’Oscar du meilleur film ?",
+      "1996",
+      "Braveheart · 1996"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Braveheart“ bei der Oscarverleihung den Preis als bester Film?",
+      "1996",
+      "Braveheart · 1996"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Braveheart” ganhou o Oscar de melhor filme?",
+      "1996",
+      "Braveheart · 1996"
+    ]
+  },
+  "cinema-Titanic": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Titanic» ganó el Óscar a mejor película?",
+      "1998",
+      "Titanic · 1998"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Titanic » a reçu l’Oscar du meilleur film ?",
+      "1998",
+      "Titanic · 1998"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Titanic“ bei der Oscarverleihung den Preis als bester Film?",
+      "1998",
+      "Titanic · 1998"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Titanic” ganhou o Oscar de melhor filme?",
+      "1998",
+      "Titanic · 1998"
+    ]
+  },
+  "cinema-American Beauty": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «American Beauty» ganó el Óscar a mejor película?",
+      "2000",
+      "American Beauty · 2000"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « American Beauty » a reçu l’Oscar du meilleur film ?",
+      "2000",
+      "American Beauty · 2000"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „American Beauty“ bei der Oscarverleihung den Preis als bester Film?",
+      "2000",
+      "American Beauty · 2000"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “American Beauty” ganhou o Oscar de melhor filme?",
+      "2000",
+      "American Beauty · 2000"
+    ]
+  },
+  "cinema-Il gladiatore/Gladiator": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Gladiator» ganó el Óscar a mejor película?",
+      "2001",
+      "Gladiator · 2001"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Gladiator » a reçu l’Oscar du meilleur film ?",
+      "2001",
+      "Gladiator · 2001"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Gladiator“ bei der Oscarverleihung den Preis als bester Film?",
+      "2001",
+      "Gladiator · 2001"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Gladiator” ganhou o Oscar de melhor filme?",
+      "2001",
+      "Gladiator · 2001"
+    ]
+  },
+  "cinema-A Beautiful Mind": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «A Beautiful Mind» ganó el Óscar a mejor película?",
+      "2002",
+      "A Beautiful Mind · 2002"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « A Beautiful Mind » a reçu l’Oscar du meilleur film ?",
+      "2002",
+      "A Beautiful Mind · 2002"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „A Beautiful Mind“ bei der Oscarverleihung den Preis als bester Film?",
+      "2002",
+      "A Beautiful Mind · 2002"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “A Beautiful Mind” ganhou o Oscar de melhor filme?",
+      "2002",
+      "A Beautiful Mind · 2002"
+    ]
+  },
+  "cinema-Chicago": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Chicago» ganó el Óscar a mejor película?",
+      "2003",
+      "Chicago · 2003"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Chicago » a reçu l’Oscar du meilleur film ?",
+      "2003",
+      "Chicago · 2003"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Chicago“ bei der Oscarverleihung den Preis als bester Film?",
+      "2003",
+      "Chicago · 2003"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Chicago” ganhou o Oscar de melhor filme?",
+      "2003",
+      "Chicago · 2003"
+    ]
+  },
+  "cinema-Il ritorno del re/The Return of the King": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Return of the King» ganó el Óscar a mejor película?",
+      "2004",
+      "The Return of the King · 2004"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Return of the King » a reçu l’Oscar du meilleur film ?",
+      "2004",
+      "The Return of the King · 2004"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Return of the King“ bei der Oscarverleihung den Preis als bester Film?",
+      "2004",
+      "The Return of the King · 2004"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Return of the King” ganhou o Oscar de melhor filme?",
+      "2004",
+      "The Return of the King · 2004"
+    ]
+  },
+  "cinema-Million Dollar Baby": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Million Dollar Baby» ganó el Óscar a mejor película?",
+      "2005",
+      "Million Dollar Baby · 2005"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Million Dollar Baby » a reçu l’Oscar du meilleur film ?",
+      "2005",
+      "Million Dollar Baby · 2005"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Million Dollar Baby“ bei der Oscarverleihung den Preis als bester Film?",
+      "2005",
+      "Million Dollar Baby · 2005"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Million Dollar Baby” ganhou o Oscar de melhor filme?",
+      "2005",
+      "Million Dollar Baby · 2005"
+    ]
+  },
+  "cinema-The Departed": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Departed» ganó el Óscar a mejor película?",
+      "2007",
+      "The Departed · 2007"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Departed » a reçu l’Oscar du meilleur film ?",
+      "2007",
+      "The Departed · 2007"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Departed“ bei der Oscarverleihung den Preis als bester Film?",
+      "2007",
+      "The Departed · 2007"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Departed” ganhou o Oscar de melhor filme?",
+      "2007",
+      "The Departed · 2007"
+    ]
+  },
+  "cinema-Non è un paese per vecchi/No Country for Old Men": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «No Country for Old Men» ganó el Óscar a mejor película?",
+      "2008",
+      "No Country for Old Men · 2008"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « No Country for Old Men » a reçu l’Oscar du meilleur film ?",
+      "2008",
+      "No Country for Old Men · 2008"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „No Country for Old Men“ bei der Oscarverleihung den Preis als bester Film?",
+      "2008",
+      "No Country for Old Men · 2008"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “No Country for Old Men” ganhou o Oscar de melhor filme?",
+      "2008",
+      "No Country for Old Men · 2008"
+    ]
+  },
+  "cinema-The Hurt Locker": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Hurt Locker» ganó el Óscar a mejor película?",
+      "2010",
+      "The Hurt Locker · 2010"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Hurt Locker » a reçu l’Oscar du meilleur film ?",
+      "2010",
+      "The Hurt Locker · 2010"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Hurt Locker“ bei der Oscarverleihung den Preis als bester Film?",
+      "2010",
+      "The Hurt Locker · 2010"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Hurt Locker” ganhou o Oscar de melhor filme?",
+      "2010",
+      "The Hurt Locker · 2010"
+    ]
+  },
+  "cinema-Il discorso del re/The King’s Speech": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The King’s Speech» ganó el Óscar a mejor película?",
+      "2011",
+      "The King’s Speech · 2011"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The King’s Speech » a reçu l’Oscar du meilleur film ?",
+      "2011",
+      "The King’s Speech · 2011"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The King’s Speech“ bei der Oscarverleihung den Preis als bester Film?",
+      "2011",
+      "The King’s Speech · 2011"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The King’s Speech” ganhou o Oscar de melhor filme?",
+      "2011",
+      "The King’s Speech · 2011"
+    ]
+  },
+  "cinema-The Artist": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «The Artist» ganó el Óscar a mejor película?",
+      "2012",
+      "The Artist · 2012"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « The Artist » a reçu l’Oscar du meilleur film ?",
+      "2012",
+      "The Artist · 2012"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „The Artist“ bei der Oscarverleihung den Preis als bester Film?",
+      "2012",
+      "The Artist · 2012"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “The Artist” ganhou o Oscar de melhor filme?",
+      "2012",
+      "The Artist · 2012"
+    ]
+  },
+  "cinema-Argo": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Argo» ganó el Óscar a mejor película?",
+      "2013",
+      "Argo · 2013"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Argo » a reçu l’Oscar du meilleur film ?",
+      "2013",
+      "Argo · 2013"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Argo“ bei der Oscarverleihung den Preis als bester Film?",
+      "2013",
+      "Argo · 2013"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Argo” ganhou o Oscar de melhor filme?",
+      "2013",
+      "Argo · 2013"
+    ]
+  },
+  "cinema-12 anni schiavo/12 Years a Slave": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «12 Years a Slave» ganó el Óscar a mejor película?",
+      "2014",
+      "12 Years a Slave · 2014"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « 12 Years a Slave » a reçu l’Oscar du meilleur film ?",
+      "2014",
+      "12 Years a Slave · 2014"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „12 Years a Slave“ bei der Oscarverleihung den Preis als bester Film?",
+      "2014",
+      "12 Years a Slave · 2014"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “12 Years a Slave” ganhou o Oscar de melhor filme?",
+      "2014",
+      "12 Years a Slave · 2014"
+    ]
+  },
+  "cinema-Birdman": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Birdman» ganó el Óscar a mejor película?",
+      "2015",
+      "Birdman · 2015"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Birdman » a reçu l’Oscar du meilleur film ?",
+      "2015",
+      "Birdman · 2015"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Birdman“ bei der Oscarverleihung den Preis als bester Film?",
+      "2015",
+      "Birdman · 2015"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Birdman” ganhou o Oscar de melhor filme?",
+      "2015",
+      "Birdman · 2015"
+    ]
+  },
+  "cinema-Moonlight": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Moonlight» ganó el Óscar a mejor película?",
+      "2017",
+      "Moonlight · 2017"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Moonlight » a reçu l’Oscar du meilleur film ?",
+      "2017",
+      "Moonlight · 2017"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Moonlight“ bei der Oscarverleihung den Preis als bester Film?",
+      "2017",
+      "Moonlight · 2017"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Moonlight” ganhou o Oscar de melhor filme?",
+      "2017",
+      "Moonlight · 2017"
+    ]
+  },
+  "cinema-Green Book": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Green Book» ganó el Óscar a mejor película?",
+      "2019",
+      "Green Book · 2019"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Green Book » a reçu l’Oscar du meilleur film ?",
+      "2019",
+      "Green Book · 2019"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Green Book“ bei der Oscarverleihung den Preis als bester Film?",
+      "2019",
+      "Green Book · 2019"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Green Book” ganhou o Oscar de melhor filme?",
+      "2019",
+      "Green Book · 2019"
+    ]
+  },
+  "cinema-Parasite": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Parasite» ganó el Óscar a mejor película?",
+      "2020",
+      "Parasite · 2020"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Parasite » a reçu l’Oscar du meilleur film ?",
+      "2020",
+      "Parasite · 2020"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Parasite“ bei der Oscarverleihung den Preis als bester Film?",
+      "2020",
+      "Parasite · 2020"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Parasite” ganhou o Oscar de melhor filme?",
+      "2020",
+      "Parasite · 2020"
+    ]
+  },
+  "cinema-Nomadland": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Nomadland» ganó el Óscar a mejor película?",
+      "2021",
+      "Nomadland · 2021"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Nomadland » a reçu l’Oscar du meilleur film ?",
+      "2021",
+      "Nomadland · 2021"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Nomadland“ bei der Oscarverleihung den Preis als bester Film?",
+      "2021",
+      "Nomadland · 2021"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Nomadland” ganhou o Oscar de melhor filme?",
+      "2021",
+      "Nomadland · 2021"
+    ]
+  },
+  "cinema-Oppenheimer": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Oppenheimer» ganó el Óscar a mejor película?",
+      "2024",
+      "Oppenheimer · 2024"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Oppenheimer » a reçu l’Oscar du meilleur film ?",
+      "2024",
+      "Oppenheimer · 2024"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Oppenheimer“ bei der Oscarverleihung den Preis als bester Film?",
+      "2024",
+      "Oppenheimer · 2024"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Oppenheimer” ganhou o Oscar de melhor filme?",
+      "2024",
+      "Oppenheimer · 2024"
+    ]
+  },
+  "cinema-Anora": {
+    "es": [
+      "¿En qué año se celebró la gala en la que «Anora» ganó el Óscar a mejor película?",
+      "2025",
+      "Anora · 2025"
+    ],
+    "fr": [
+      "En quelle année a eu lieu la cérémonie où « Anora » a reçu l’Oscar du meilleur film ?",
+      "2025",
+      "Anora · 2025"
+    ],
+    "de": [
+      "In welchem Jahr erhielt „Anora“ bei der Oscarverleihung den Preis als bester Film?",
+      "2025",
+      "Anora · 2025"
+    ],
+    "pt-BR": [
+      "Em que ano ocorreu a cerimônia em que “Anora” ganhou o Oscar de melhor filme?",
+      "2025",
+      "Anora · 2025"
+    ]
+  },
+  "literature-Rudyard Kipling": {
+    "es": [
+      "¿En qué año recibió Rudyard Kipling el Nobel de Literatura?",
+      "1907",
+      "Rudyard Kipling · 1907"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Rudyard Kipling ?",
+      "1907",
+      "Rudyard Kipling · 1907"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Rudyard Kipling den Literaturnobelpreis?",
+      "1907",
+      "Rudyard Kipling · 1907"
+    ],
+    "pt-BR": [
+      "Em que ano Rudyard Kipling recebeu o Nobel de Literatura?",
+      "1907",
+      "Rudyard Kipling · 1907"
+    ]
+  },
+  "literature-W. B. Yeats": {
+    "es": [
+      "¿En qué año recibió W. B. Yeats el Nobel de Literatura?",
+      "1923",
+      "W. B. Yeats · 1923"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à W. B. Yeats ?",
+      "1923",
+      "W. B. Yeats · 1923"
+    ],
+    "de": [
+      "In welchem Jahr erhielt W. B. Yeats den Literaturnobelpreis?",
+      "1923",
+      "W. B. Yeats · 1923"
+    ],
+    "pt-BR": [
+      "Em que ano W. B. Yeats recebeu o Nobel de Literatura?",
+      "1923",
+      "W. B. Yeats · 1923"
+    ]
+  },
+  "literature-George Bernard Shaw": {
+    "es": [
+      "¿En qué año recibió George Bernard Shaw el Nobel de Literatura?",
+      "1925",
+      "George Bernard Shaw · 1925"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à George Bernard Shaw ?",
+      "1925",
+      "George Bernard Shaw · 1925"
+    ],
+    "de": [
+      "In welchem Jahr erhielt George Bernard Shaw den Literaturnobelpreis?",
+      "1925",
+      "George Bernard Shaw · 1925"
+    ],
+    "pt-BR": [
+      "Em que ano George Bernard Shaw recebeu o Nobel de Literatura?",
+      "1925",
+      "George Bernard Shaw · 1925"
+    ]
+  },
+  "literature-Grazia Deledda": {
+    "es": [
+      "¿En qué año recibió Grazia Deledda el Nobel de Literatura?",
+      "1926",
+      "Grazia Deledda · 1926"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Grazia Deledda ?",
+      "1926",
+      "Grazia Deledda · 1926"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Grazia Deledda den Literaturnobelpreis?",
+      "1926",
+      "Grazia Deledda · 1926"
+    ],
+    "pt-BR": [
+      "Em que ano Grazia Deledda recebeu o Nobel de Literatura?",
+      "1926",
+      "Grazia Deledda · 1926"
+    ]
+  },
+  "literature-Thomas Mann": {
+    "es": [
+      "¿En qué año recibió Thomas Mann el Nobel de Literatura?",
+      "1929",
+      "Thomas Mann · 1929"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Thomas Mann ?",
+      "1929",
+      "Thomas Mann · 1929"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Thomas Mann den Literaturnobelpreis?",
+      "1929",
+      "Thomas Mann · 1929"
+    ],
+    "pt-BR": [
+      "Em que ano Thomas Mann recebeu o Nobel de Literatura?",
+      "1929",
+      "Thomas Mann · 1929"
+    ]
+  },
+  "literature-Luigi Pirandello": {
+    "es": [
+      "¿En qué año recibió Luigi Pirandello el Nobel de Literatura?",
+      "1934",
+      "Luigi Pirandello · 1934"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Luigi Pirandello ?",
+      "1934",
+      "Luigi Pirandello · 1934"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Luigi Pirandello den Literaturnobelpreis?",
+      "1934",
+      "Luigi Pirandello · 1934"
+    ],
+    "pt-BR": [
+      "Em que ano Luigi Pirandello recebeu o Nobel de Literatura?",
+      "1934",
+      "Luigi Pirandello · 1934"
+    ]
+  },
+  "literature-Hermann Hesse": {
+    "es": [
+      "¿En qué año recibió Hermann Hesse el Nobel de Literatura?",
+      "1946",
+      "Hermann Hesse · 1946"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Hermann Hesse ?",
+      "1946",
+      "Hermann Hesse · 1946"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Hermann Hesse den Literaturnobelpreis?",
+      "1946",
+      "Hermann Hesse · 1946"
+    ],
+    "pt-BR": [
+      "Em que ano Hermann Hesse recebeu o Nobel de Literatura?",
+      "1946",
+      "Hermann Hesse · 1946"
+    ]
+  },
+  "literature-T. S. Eliot": {
+    "es": [
+      "¿En qué año recibió T. S. Eliot el Nobel de Literatura?",
+      "1948",
+      "T. S. Eliot · 1948"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à T. S. Eliot ?",
+      "1948",
+      "T. S. Eliot · 1948"
+    ],
+    "de": [
+      "In welchem Jahr erhielt T. S. Eliot den Literaturnobelpreis?",
+      "1948",
+      "T. S. Eliot · 1948"
+    ],
+    "pt-BR": [
+      "Em que ano T. S. Eliot recebeu o Nobel de Literatura?",
+      "1948",
+      "T. S. Eliot · 1948"
+    ]
+  },
+  "literature-William Faulkner": {
+    "es": [
+      "¿En qué año recibió William Faulkner el Nobel de Literatura?",
+      "1949",
+      "William Faulkner · 1949"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à William Faulkner ?",
+      "1949",
+      "William Faulkner · 1949"
+    ],
+    "de": [
+      "In welchem Jahr erhielt William Faulkner den Literaturnobelpreis?",
+      "1949",
+      "William Faulkner · 1949"
+    ],
+    "pt-BR": [
+      "Em que ano William Faulkner recebeu o Nobel de Literatura?",
+      "1949",
+      "William Faulkner · 1949"
+    ]
+  },
+  "literature-Bertrand Russell": {
+    "es": [
+      "¿En qué año recibió Bertrand Russell el Nobel de Literatura?",
+      "1950",
+      "Bertrand Russell · 1950"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Bertrand Russell ?",
+      "1950",
+      "Bertrand Russell · 1950"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Bertrand Russell den Literaturnobelpreis?",
+      "1950",
+      "Bertrand Russell · 1950"
+    ],
+    "pt-BR": [
+      "Em que ano Bertrand Russell recebeu o Nobel de Literatura?",
+      "1950",
+      "Bertrand Russell · 1950"
+    ]
+  },
+  "literature-Winston Churchill": {
+    "es": [
+      "¿En qué año recibió Winston Churchill el Nobel de Literatura?",
+      "1953",
+      "Winston Churchill · 1953"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Winston Churchill ?",
+      "1953",
+      "Winston Churchill · 1953"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Winston Churchill den Literaturnobelpreis?",
+      "1953",
+      "Winston Churchill · 1953"
+    ],
+    "pt-BR": [
+      "Em que ano Winston Churchill recebeu o Nobel de Literatura?",
+      "1953",
+      "Winston Churchill · 1953"
+    ]
+  },
+  "literature-Ernest Hemingway": {
+    "es": [
+      "¿En qué año recibió Ernest Hemingway el Nobel de Literatura?",
+      "1954",
+      "Ernest Hemingway · 1954"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Ernest Hemingway ?",
+      "1954",
+      "Ernest Hemingway · 1954"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Ernest Hemingway den Literaturnobelpreis?",
+      "1954",
+      "Ernest Hemingway · 1954"
+    ],
+    "pt-BR": [
+      "Em que ano Ernest Hemingway recebeu o Nobel de Literatura?",
+      "1954",
+      "Ernest Hemingway · 1954"
+    ]
+  },
+  "literature-Albert Camus": {
+    "es": [
+      "¿En qué año recibió Albert Camus el Nobel de Literatura?",
+      "1957",
+      "Albert Camus · 1957"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Albert Camus ?",
+      "1957",
+      "Albert Camus · 1957"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Albert Camus den Literaturnobelpreis?",
+      "1957",
+      "Albert Camus · 1957"
+    ],
+    "pt-BR": [
+      "Em que ano Albert Camus recebeu o Nobel de Literatura?",
+      "1957",
+      "Albert Camus · 1957"
+    ]
+  },
+  "literature-John Steinbeck": {
+    "es": [
+      "¿En qué año recibió John Steinbeck el Nobel de Literatura?",
+      "1962",
+      "John Steinbeck · 1962"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à John Steinbeck ?",
+      "1962",
+      "John Steinbeck · 1962"
+    ],
+    "de": [
+      "In welchem Jahr erhielt John Steinbeck den Literaturnobelpreis?",
+      "1962",
+      "John Steinbeck · 1962"
+    ],
+    "pt-BR": [
+      "Em que ano John Steinbeck recebeu o Nobel de Literatura?",
+      "1962",
+      "John Steinbeck · 1962"
+    ]
+  },
+  "literature-Samuel Beckett": {
+    "es": [
+      "¿En qué año recibió Samuel Beckett el Nobel de Literatura?",
+      "1969",
+      "Samuel Beckett · 1969"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Samuel Beckett ?",
+      "1969",
+      "Samuel Beckett · 1969"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Samuel Beckett den Literaturnobelpreis?",
+      "1969",
+      "Samuel Beckett · 1969"
+    ],
+    "pt-BR": [
+      "Em que ano Samuel Beckett recebeu o Nobel de Literatura?",
+      "1969",
+      "Samuel Beckett · 1969"
+    ]
+  },
+  "literature-Pablo Neruda": {
+    "es": [
+      "¿En qué año recibió Pablo Neruda el Nobel de Literatura?",
+      "1971",
+      "Pablo Neruda · 1971"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Pablo Neruda ?",
+      "1971",
+      "Pablo Neruda · 1971"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Pablo Neruda den Literaturnobelpreis?",
+      "1971",
+      "Pablo Neruda · 1971"
+    ],
+    "pt-BR": [
+      "Em que ano Pablo Neruda recebeu o Nobel de Literatura?",
+      "1971",
+      "Pablo Neruda · 1971"
+    ]
+  },
+  "literature-Eugenio Montale": {
+    "es": [
+      "¿En qué año recibió Eugenio Montale el Nobel de Literatura?",
+      "1975",
+      "Eugenio Montale · 1975"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Eugenio Montale ?",
+      "1975",
+      "Eugenio Montale · 1975"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Eugenio Montale den Literaturnobelpreis?",
+      "1975",
+      "Eugenio Montale · 1975"
+    ],
+    "pt-BR": [
+      "Em que ano Eugenio Montale recebeu o Nobel de Literatura?",
+      "1975",
+      "Eugenio Montale · 1975"
+    ]
+  },
+  "literature-Gabriel García Márquez": {
+    "es": [
+      "¿En qué año recibió Gabriel García Márquez el Nobel de Literatura?",
+      "1982",
+      "Gabriel García Márquez · 1982"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Gabriel García Márquez ?",
+      "1982",
+      "Gabriel García Márquez · 1982"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Gabriel García Márquez den Literaturnobelpreis?",
+      "1982",
+      "Gabriel García Márquez · 1982"
+    ],
+    "pt-BR": [
+      "Em que ano Gabriel García Márquez recebeu o Nobel de Literatura?",
+      "1982",
+      "Gabriel García Márquez · 1982"
+    ]
+  },
+  "literature-William Golding": {
+    "es": [
+      "¿En qué año recibió William Golding el Nobel de Literatura?",
+      "1983",
+      "William Golding · 1983"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à William Golding ?",
+      "1983",
+      "William Golding · 1983"
+    ],
+    "de": [
+      "In welchem Jahr erhielt William Golding den Literaturnobelpreis?",
+      "1983",
+      "William Golding · 1983"
+    ],
+    "pt-BR": [
+      "Em que ano William Golding recebeu o Nobel de Literatura?",
+      "1983",
+      "William Golding · 1983"
+    ]
+  },
+  "literature-Toni Morrison": {
+    "es": [
+      "¿En qué año recibió Toni Morrison el Nobel de Literatura?",
+      "1993",
+      "Toni Morrison · 1993"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Toni Morrison ?",
+      "1993",
+      "Toni Morrison · 1993"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Toni Morrison den Literaturnobelpreis?",
+      "1993",
+      "Toni Morrison · 1993"
+    ],
+    "pt-BR": [
+      "Em que ano Toni Morrison recebeu o Nobel de Literatura?",
+      "1993",
+      "Toni Morrison · 1993"
+    ]
+  },
+  "literature-Dario Fo": {
+    "es": [
+      "¿En qué año recibió Dario Fo el Nobel de Literatura?",
+      "1997",
+      "Dario Fo · 1997"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Dario Fo ?",
+      "1997",
+      "Dario Fo · 1997"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Dario Fo den Literaturnobelpreis?",
+      "1997",
+      "Dario Fo · 1997"
+    ],
+    "pt-BR": [
+      "Em que ano Dario Fo recebeu o Nobel de Literatura?",
+      "1997",
+      "Dario Fo · 1997"
+    ]
+  },
+  "literature-José Saramago": {
+    "es": [
+      "¿En qué año recibió José Saramago el Nobel de Literatura?",
+      "1998",
+      "José Saramago · 1998"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à José Saramago ?",
+      "1998",
+      "José Saramago · 1998"
+    ],
+    "de": [
+      "In welchem Jahr erhielt José Saramago den Literaturnobelpreis?",
+      "1998",
+      "José Saramago · 1998"
+    ],
+    "pt-BR": [
+      "Em que ano José Saramago recebeu o Nobel de Literatura?",
+      "1998",
+      "José Saramago · 1998"
+    ]
+  },
+  "literature-Harold Pinter": {
+    "es": [
+      "¿En qué año recibió Harold Pinter el Nobel de Literatura?",
+      "2005",
+      "Harold Pinter · 2005"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Harold Pinter ?",
+      "2005",
+      "Harold Pinter · 2005"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Harold Pinter den Literaturnobelpreis?",
+      "2005",
+      "Harold Pinter · 2005"
+    ],
+    "pt-BR": [
+      "Em que ano Harold Pinter recebeu o Nobel de Literatura?",
+      "2005",
+      "Harold Pinter · 2005"
+    ]
+  },
+  "literature-Doris Lessing": {
+    "es": [
+      "¿En qué año recibió Doris Lessing el Nobel de Literatura?",
+      "2007",
+      "Doris Lessing · 2007"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Doris Lessing ?",
+      "2007",
+      "Doris Lessing · 2007"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Doris Lessing den Literaturnobelpreis?",
+      "2007",
+      "Doris Lessing · 2007"
+    ],
+    "pt-BR": [
+      "Em que ano Doris Lessing recebeu o Nobel de Literatura?",
+      "2007",
+      "Doris Lessing · 2007"
+    ]
+  },
+  "literature-Mario Vargas Llosa": {
+    "es": [
+      "¿En qué año recibió Mario Vargas Llosa el Nobel de Literatura?",
+      "2010",
+      "Mario Vargas Llosa · 2010"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Mario Vargas Llosa ?",
+      "2010",
+      "Mario Vargas Llosa · 2010"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Mario Vargas Llosa den Literaturnobelpreis?",
+      "2010",
+      "Mario Vargas Llosa · 2010"
+    ],
+    "pt-BR": [
+      "Em que ano Mario Vargas Llosa recebeu o Nobel de Literatura?",
+      "2010",
+      "Mario Vargas Llosa · 2010"
+    ]
+  },
+  "literature-Alice Munro": {
+    "es": [
+      "¿En qué año recibió Alice Munro el Nobel de Literatura?",
+      "2013",
+      "Alice Munro · 2013"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Alice Munro ?",
+      "2013",
+      "Alice Munro · 2013"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Alice Munro den Literaturnobelpreis?",
+      "2013",
+      "Alice Munro · 2013"
+    ],
+    "pt-BR": [
+      "Em que ano Alice Munro recebeu o Nobel de Literatura?",
+      "2013",
+      "Alice Munro · 2013"
+    ]
+  },
+  "literature-Bob Dylan": {
+    "es": [
+      "¿En qué año recibió Bob Dylan el Nobel de Literatura?",
+      "2016",
+      "Bob Dylan · 2016"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Bob Dylan ?",
+      "2016",
+      "Bob Dylan · 2016"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Bob Dylan den Literaturnobelpreis?",
+      "2016",
+      "Bob Dylan · 2016"
+    ],
+    "pt-BR": [
+      "Em que ano Bob Dylan recebeu o Nobel de Literatura?",
+      "2016",
+      "Bob Dylan · 2016"
+    ]
+  },
+  "literature-Kazuo Ishiguro": {
+    "es": [
+      "¿En qué año recibió Kazuo Ishiguro el Nobel de Literatura?",
+      "2017",
+      "Kazuo Ishiguro · 2017"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Kazuo Ishiguro ?",
+      "2017",
+      "Kazuo Ishiguro · 2017"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Kazuo Ishiguro den Literaturnobelpreis?",
+      "2017",
+      "Kazuo Ishiguro · 2017"
+    ],
+    "pt-BR": [
+      "Em que ano Kazuo Ishiguro recebeu o Nobel de Literatura?",
+      "2017",
+      "Kazuo Ishiguro · 2017"
+    ]
+  },
+  "literature-Annie Ernaux": {
+    "es": [
+      "¿En qué año recibió Annie Ernaux el Nobel de Literatura?",
+      "2022",
+      "Annie Ernaux · 2022"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Annie Ernaux ?",
+      "2022",
+      "Annie Ernaux · 2022"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Annie Ernaux den Literaturnobelpreis?",
+      "2022",
+      "Annie Ernaux · 2022"
+    ],
+    "pt-BR": [
+      "Em que ano Annie Ernaux recebeu o Nobel de Literatura?",
+      "2022",
+      "Annie Ernaux · 2022"
+    ]
+  },
+  "literature-Han Kang": {
+    "es": [
+      "¿En qué año recibió Han Kang el Nobel de Literatura?",
+      "2024",
+      "Han Kang · 2024"
+    ],
+    "fr": [
+      "En quelle année le prix Nobel de littérature a-t-il été décerné à Han Kang ?",
+      "2024",
+      "Han Kang · 2024"
+    ],
+    "de": [
+      "In welchem Jahr erhielt Han Kang den Literaturnobelpreis?",
+      "2024",
+      "Han Kang · 2024"
+    ],
+    "pt-BR": [
+      "Em que ano Han Kang recebeu o Nobel de Literatura?",
+      "2024",
+      "Han Kang · 2024"
+    ]
+  },
+  "brands-Spotify": {
+    "es": [
+      "¿En qué país se fundó la empresa Spotify?",
+      "Suecia",
+      "Spotify · Suecia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Spotify a-t-elle été fondée ?",
+      "Suède",
+      "Spotify · Suède"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Spotify gegründet?",
+      "Schweden",
+      "Spotify · Schweden"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Spotify?",
+      "Suécia",
+      "Spotify · Suécia"
+    ]
+  },
+  "brands-LEGO": {
+    "es": [
+      "¿En qué país se fundó la empresa LEGO?",
+      "Dinamarca",
+      "LEGO · Dinamarca"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise LEGO a-t-elle été fondée ?",
+      "Danemark",
+      "LEGO · Danemark"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen LEGO gegründet?",
+      "Dänemark",
+      "LEGO · Dänemark"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa LEGO?",
+      "Dinamarca",
+      "LEGO · Dinamarca"
+    ]
+  },
+  "brands-IKEA": {
+    "es": [
+      "¿En qué país se fundó la empresa IKEA?",
+      "Suecia",
+      "IKEA · Suecia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise IKEA a-t-elle été fondée ?",
+      "Suède",
+      "IKEA · Suède"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen IKEA gegründet?",
+      "Schweden",
+      "IKEA · Schweden"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa IKEA?",
+      "Suécia",
+      "IKEA · Suécia"
+    ]
+  },
+  "brands-Nintendo": {
+    "es": [
+      "¿En qué país se fundó la empresa Nintendo?",
+      "Japón",
+      "Nintendo · Japón"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Nintendo a-t-elle été fondée ?",
+      "Japon",
+      "Nintendo · Japon"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Nintendo gegründet?",
+      "Japan",
+      "Nintendo · Japan"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Nintendo?",
+      "Japão",
+      "Nintendo · Japão"
+    ]
+  },
+  "brands-Samsung": {
+    "es": [
+      "¿En qué país se fundó la empresa Samsung?",
+      "Corea del Sur",
+      "Samsung · Corea del Sur"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Samsung a-t-elle été fondée ?",
+      "Corée du Sud",
+      "Samsung · Corée du Sud"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Samsung gegründet?",
+      "Südkorea",
+      "Samsung · Südkorea"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Samsung?",
+      "Coreia do Sul",
+      "Samsung · Coreia do Sul"
+    ]
+  },
+  "brands-Nokia": {
+    "es": [
+      "¿En qué país se fundó la empresa Nokia?",
+      "Finlandia",
+      "Nokia · Finlandia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Nokia a-t-elle été fondée ?",
+      "Finlande",
+      "Nokia · Finlande"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Nokia gegründet?",
+      "Finnland",
+      "Nokia · Finnland"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Nokia?",
+      "Finlândia",
+      "Nokia · Finlândia"
+    ]
+  },
+  "brands-Adidas": {
+    "es": [
+      "¿En qué país se fundó la empresa Adidas?",
+      "Alemania",
+      "Adidas · Alemania"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Adidas a-t-elle été fondée ?",
+      "Allemagne",
+      "Adidas · Allemagne"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Adidas gegründet?",
+      "Deutschland",
+      "Adidas · Deutschland"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Adidas?",
+      "Alemanha",
+      "Adidas · Alemanha"
+    ]
+  },
+  "brands-Puma": {
+    "es": [
+      "¿En qué país se fundó la empresa Puma?",
+      "Alemania",
+      "Puma · Alemania"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Puma a-t-elle été fondée ?",
+      "Allemagne",
+      "Puma · Allemagne"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Puma gegründet?",
+      "Deutschland",
+      "Puma · Deutschland"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Puma?",
+      "Alemanha",
+      "Puma · Alemanha"
+    ]
+  },
+  "brands-Zara": {
+    "es": [
+      "¿En qué país se fundó la empresa Zara?",
+      "España",
+      "Zara · España"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Zara a-t-elle été fondée ?",
+      "Espagne",
+      "Zara · Espagne"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Zara gegründet?",
+      "Spanien",
+      "Zara · Spanien"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Zara?",
+      "Espanha",
+      "Zara · Espanha"
+    ]
+  },
+  "brands-Patagonia (abbigliamento)/Patagonia (clothing)": {
+    "es": [
+      "¿En qué país se fundó la empresa Patagonia (clothing)?",
+      "Estados Unidos",
+      "Patagonia (clothing) · Estados Unidos"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Patagonia (clothing) a-t-elle été fondée ?",
+      "États-Unis",
+      "Patagonia (clothing) · États-Unis"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Patagonia (clothing) gegründet?",
+      "Vereinigte Staaten",
+      "Patagonia (clothing) · Vereinigte Staaten"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Patagonia (clothing)?",
+      "Estados Unidos",
+      "Patagonia (clothing) · Estados Unidos"
+    ]
+  },
+  "brands-Rolex": {
+    "es": [
+      "¿En qué país se fundó la empresa The company began in London before moving to Geneva.?",
+      "Reino Unido",
+      "The company began in London before moving to Geneva. · Reino Unido"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise The company began in London before moving to Geneva. a-t-elle été fondée ?",
+      "Royaume-Uni",
+      "The company began in London before moving to Geneva. · Royaume-Uni"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen The company began in London before moving to Geneva. gegründet?",
+      "Vereinigtes Königreich",
+      "The company began in London before moving to Geneva. · Vereinigtes Königreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa The company began in London before moving to Geneva.?",
+      "Reino Unido",
+      "The company began in London before moving to Geneva. · Reino Unido"
+    ]
+  },
+  "brands-Philips": {
+    "es": [
+      "¿En qué país se fundó la empresa Philips?",
+      "Países Bajos",
+      "Philips · Países Bajos"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Philips a-t-elle été fondée ?",
+      "Pays-Bas",
+      "Philips · Pays-Bas"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Philips gegründet?",
+      "Niederlande",
+      "Philips · Niederlande"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Philips?",
+      "Países Baixos",
+      "Philips · Países Baixos"
+    ]
+  },
+  "brands-Red Bull GmbH": {
+    "es": [
+      "¿En qué país se fundó la empresa Red Bull GmbH?",
+      "Austria",
+      "Red Bull GmbH · Austria"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Red Bull GmbH a-t-elle été fondée ?",
+      "Autriche",
+      "Red Bull GmbH · Autriche"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Red Bull GmbH gegründet?",
+      "Österreich",
+      "Red Bull GmbH · Österreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Red Bull GmbH?",
+      "Áustria",
+      "Red Bull GmbH · Áustria"
+    ]
+  },
+  "brands-Michelin": {
+    "es": [
+      "¿En qué país se fundó la empresa Michelin?",
+      "Francia",
+      "Michelin · Francia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Michelin a-t-elle été fondée ?",
+      "France",
+      "Michelin · France"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Michelin gegründet?",
+      "Frankreich",
+      "Michelin · Frankreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Michelin?",
+      "França",
+      "Michelin · França"
+    ]
+  },
+  "brands-ASICS": {
+    "es": [
+      "¿En qué país se fundó la empresa ASICS?",
+      "Japón",
+      "ASICS · Japón"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise ASICS a-t-elle été fondée ?",
+      "Japon",
+      "ASICS · Japon"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen ASICS gegründet?",
+      "Japan",
+      "ASICS · Japan"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa ASICS?",
+      "Japão",
+      "ASICS · Japão"
+    ]
+  },
+  "brands-Decathlon": {
+    "es": [
+      "¿En qué país se fundó la empresa Decathlon?",
+      "Francia",
+      "Decathlon · Francia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Decathlon a-t-elle été fondée ?",
+      "France",
+      "Decathlon · France"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Decathlon gegründet?",
+      "Frankreich",
+      "Decathlon · Frankreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Decathlon?",
+      "França",
+      "Decathlon · França"
+    ]
+  },
+  "brands-Uniqlo": {
+    "es": [
+      "¿En qué país se fundó la empresa Uniqlo?",
+      "Japón",
+      "Uniqlo · Japón"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Uniqlo a-t-elle été fondée ?",
+      "Japon",
+      "Uniqlo · Japon"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Uniqlo gegründet?",
+      "Japan",
+      "Uniqlo · Japan"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Uniqlo?",
+      "Japão",
+      "Uniqlo · Japão"
+    ]
+  },
+  "brands-H&M": {
+    "es": [
+      "¿En qué país se fundó la empresa H&M?",
+      "Suecia",
+      "H&M · Suecia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise H&M a-t-elle été fondée ?",
+      "Suède",
+      "H&M · Suède"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen H&M gegründet?",
+      "Schweden",
+      "H&M · Schweden"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa H&M?",
+      "Suécia",
+      "H&M · Suécia"
+    ]
+  },
+  "brands-Dyson": {
+    "es": [
+      "¿En qué país se fundó la empresa Dyson?",
+      "Reino Unido",
+      "Dyson · Reino Unido"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Dyson a-t-elle été fondée ?",
+      "Royaume-Uni",
+      "Dyson · Royaume-Uni"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Dyson gegründet?",
+      "Vereinigtes Königreich",
+      "Dyson · Vereinigtes Königreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Dyson?",
+      "Reino Unido",
+      "Dyson · Reino Unido"
+    ]
+  },
+  "brands-Logitech": {
+    "es": [
+      "¿En qué país se fundó la empresa Logitech?",
+      "Suiza",
+      "Logitech · Suiza"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Logitech a-t-elle été fondée ?",
+      "Suisse",
+      "Logitech · Suisse"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Logitech gegründet?",
+      "Schweiz",
+      "Logitech · Schweiz"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Logitech?",
+      "Suíça",
+      "Logitech · Suíça"
+    ]
+  },
+  "brands-Garmin": {
+    "es": [
+      "¿En qué país se fundó la empresa Garmin?",
+      "Estados Unidos",
+      "Garmin · Estados Unidos"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Garmin a-t-elle été fondée ?",
+      "États-Unis",
+      "Garmin · États-Unis"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Garmin gegründet?",
+      "Vereinigte Staaten",
+      "Garmin · Vereinigte Staaten"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Garmin?",
+      "Estados Unidos",
+      "Garmin · Estados Unidos"
+    ]
+  },
+  "brands-Seiko": {
+    "es": [
+      "¿En qué país se fundó la empresa Seiko?",
+      "Japón",
+      "Seiko · Japón"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Seiko a-t-elle été fondée ?",
+      "Japon",
+      "Seiko · Japon"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Seiko gegründet?",
+      "Japan",
+      "Seiko · Japan"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Seiko?",
+      "Japão",
+      "Seiko · Japão"
+    ]
+  },
+  "brands-Swatch": {
+    "es": [
+      "¿En qué país se fundó la empresa Swatch?",
+      "Suiza",
+      "Swatch · Suiza"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Swatch a-t-elle été fondée ?",
+      "Suisse",
+      "Swatch · Suisse"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Swatch gegründet?",
+      "Schweiz",
+      "Swatch · Schweiz"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Swatch?",
+      "Suíça",
+      "Swatch · Suíça"
+    ]
+  },
+  "brands-Acer": {
+    "es": [
+      "¿En qué país se fundó la empresa Acer?",
+      "Taiwán",
+      "Acer · Taiwán"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Acer a-t-elle été fondée ?",
+      "Taïwan",
+      "Acer · Taïwan"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Acer gegründet?",
+      "Taiwan",
+      "Acer · Taiwan"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Acer?",
+      "Taiwan",
+      "Acer · Taiwan"
+    ]
+  },
+  "brands-ASUS": {
+    "es": [
+      "¿En qué país se fundó la empresa ASUS?",
+      "Taiwán",
+      "ASUS · Taiwán"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise ASUS a-t-elle été fondée ?",
+      "Taïwan",
+      "ASUS · Taïwan"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen ASUS gegründet?",
+      "Taiwan",
+      "ASUS · Taiwan"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa ASUS?",
+      "Taiwan",
+      "ASUS · Taiwan"
+    ]
+  },
+  "brands-Bose": {
+    "es": [
+      "¿En qué país se fundó la empresa Bose?",
+      "Estados Unidos",
+      "Bose · Estados Unidos"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Bose a-t-elle été fondée ?",
+      "États-Unis",
+      "Bose · États-Unis"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Bose gegründet?",
+      "Vereinigte Staaten",
+      "Bose · Vereinigte Staaten"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Bose?",
+      "Estados Unidos",
+      "Bose · Estados Unidos"
+    ]
+  },
+  "brands-FILA": {
+    "es": [
+      "¿En qué país se fundó la empresa FILA?",
+      "Italia",
+      "FILA · Italia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise FILA a-t-elle été fondée ?",
+      "Italie",
+      "FILA · Italie"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen FILA gegründet?",
+      "Italien",
+      "FILA · Italien"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa FILA?",
+      "Itália",
+      "FILA · Itália"
+    ]
+  },
+  "brands-Lacoste": {
+    "es": [
+      "¿En qué país se fundó la empresa Lacoste?",
+      "Francia",
+      "Lacoste · Francia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Lacoste a-t-elle été fondée ?",
+      "France",
+      "Lacoste · France"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Lacoste gegründet?",
+      "Frankreich",
+      "Lacoste · Frankreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Lacoste?",
+      "França",
+      "Lacoste · França"
+    ]
+  },
+  "brands-L’Oréal": {
+    "es": [
+      "¿En qué país se fundó la empresa L’Oréal?",
+      "Francia",
+      "L’Oréal · Francia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise L’Oréal a-t-elle été fondée ?",
+      "France",
+      "L’Oréal · France"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen L’Oréal gegründet?",
+      "Frankreich",
+      "L’Oréal · Frankreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa L’Oréal?",
+      "França",
+      "L’Oréal · França"
+    ]
+  },
+  "brands-Reebok": {
+    "es": [
+      "¿En qué país se fundó la empresa Reebok?",
+      "Reino Unido",
+      "Reebok · Reino Unido"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Reebok a-t-elle été fondée ?",
+      "Royaume-Uni",
+      "Reebok · Royaume-Uni"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Reebok gegründet?",
+      "Vereinigtes Königreich",
+      "Reebok · Vereinigtes Königreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Reebok?",
+      "Reino Unido",
+      "Reebok · Reino Unido"
+    ]
+  },
+  "brands-New Balance": {
+    "es": [
+      "¿En qué país se fundó la empresa New Balance?",
+      "Estados Unidos",
+      "New Balance · Estados Unidos"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise New Balance a-t-elle été fondée ?",
+      "États-Unis",
+      "New Balance · États-Unis"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen New Balance gegründet?",
+      "Vereinigte Staaten",
+      "New Balance · Vereinigte Staaten"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa New Balance?",
+      "Estados Unidos",
+      "New Balance · Estados Unidos"
+    ]
+  },
+  "brands-Bic": {
+    "es": [
+      "¿En qué país se fundó la empresa Bic?",
+      "Francia",
+      "Bic · Francia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Bic a-t-elle été fondée ?",
+      "France",
+      "Bic · France"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Bic gegründet?",
+      "Frankreich",
+      "Bic · Frankreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Bic?",
+      "França",
+      "Bic · França"
+    ]
+  },
+  "brands-Nespresso": {
+    "es": [
+      "¿En qué país se fundó la empresa Nespresso?",
+      "Suiza",
+      "Nespresso · Suiza"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Nespresso a-t-elle été fondée ?",
+      "Suisse",
+      "Nespresso · Suisse"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Nespresso gegründet?",
+      "Schweiz",
+      "Nespresso · Schweiz"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Nespresso?",
+      "Suíça",
+      "Nespresso · Suíça"
+    ]
+  },
+  "brands-GoPro": {
+    "es": [
+      "¿En qué país se fundó la empresa GoPro?",
+      "Estados Unidos",
+      "GoPro · Estados Unidos"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise GoPro a-t-elle été fondée ?",
+      "États-Unis",
+      "GoPro · États-Unis"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen GoPro gegründet?",
+      "Vereinigte Staaten",
+      "GoPro · Vereinigte Staaten"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa GoPro?",
+      "Estados Unidos",
+      "GoPro · Estados Unidos"
+    ]
+  },
+  "brands-Atari": {
+    "es": [
+      "¿En qué país se fundó la empresa Atari?",
+      "Estados Unidos",
+      "Atari · Estados Unidos"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Atari a-t-elle été fondée ?",
+      "États-Unis",
+      "Atari · États-Unis"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Atari gegründet?",
+      "Vereinigte Staaten",
+      "Atari · Vereinigte Staaten"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Atari?",
+      "Estados Unidos",
+      "Atari · Estados Unidos"
+    ]
+  },
+  "brands-Swarovski": {
+    "es": [
+      "¿En qué país se fundó la empresa Swarovski?",
+      "Austria",
+      "Swarovski · Austria"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Swarovski a-t-elle été fondée ?",
+      "Autriche",
+      "Swarovski · Autriche"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Swarovski gegründet?",
+      "Österreich",
+      "Swarovski · Österreich"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Swarovski?",
+      "Áustria",
+      "Swarovski · Áustria"
+    ]
+  },
+  "brands-Barilla": {
+    "es": [
+      "¿En qué país se fundó la empresa Barilla?",
+      "Italia",
+      "Barilla · Italia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Barilla a-t-elle été fondée ?",
+      "Italie",
+      "Barilla · Italie"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Barilla gegründet?",
+      "Italien",
+      "Barilla · Italien"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Barilla?",
+      "Itália",
+      "Barilla · Itália"
+    ]
+  },
+  "brands-Dell": {
+    "es": [
+      "¿En qué país se fundó la empresa Dell?",
+      "Estados Unidos",
+      "Dell · Estados Unidos"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Dell a-t-elle été fondée ?",
+      "États-Unis",
+      "Dell · États-Unis"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Dell gegründet?",
+      "Vereinigte Staaten",
+      "Dell · Vereinigte Staaten"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Dell?",
+      "Estados Unidos",
+      "Dell · Estados Unidos"
+    ]
+  },
+  "brands-Volvo": {
+    "es": [
+      "¿En qué país se fundó la empresa Volvo?",
+      "Suecia",
+      "Volvo · Suecia"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Volvo a-t-elle été fondée ?",
+      "Suède",
+      "Volvo · Suède"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Volvo gegründet?",
+      "Schweden",
+      "Volvo · Schweden"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Volvo?",
+      "Suécia",
+      "Volvo · Suécia"
+    ]
+  },
+  "brands-Lindt": {
+    "es": [
+      "¿En qué país se fundó la empresa Lindt?",
+      "Suiza",
+      "Lindt · Suiza"
+    ],
+    "fr": [
+      "Dans quel pays l’entreprise Lindt a-t-elle été fondée ?",
+      "Suisse",
+      "Lindt · Suisse"
+    ],
+    "de": [
+      "In welchem Land wurde das Unternehmen Lindt gegründet?",
+      "Schweiz",
+      "Lindt · Schweiz"
+    ],
+    "pt-BR": [
+      "Em que país foi fundada a empresa Lindt?",
+      "Suíça",
+      "Lindt · Suíça"
+    ]
+  },
+  "places-il Museo del Prado/the Prado Museum": {
+    "es": [
+      "¿En qué ciudad se encuentra el Museo del Prado?",
+      "Madrid",
+      "el Museo del Prado · Madrid"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le musée du Prado ?",
+      "Madrid",
+      "le musée du Prado · Madrid"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Prado-Museum?",
+      "Madrid",
+      "das Prado-Museum · Madrid"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Museu do Prado?",
+      "Madrid",
+      "o Museu do Prado · Madrid"
+    ]
+  },
+  "places-la Galleria degli Uffizi/the Uffizi Gallery": {
+    "es": [
+      "¿En qué ciudad se encuentra la Galería Uffizi?",
+      "Florencia",
+      "la Galería Uffizi · Florencia"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir la galerie des Offices ?",
+      "Florence",
+      "la galerie des Offices · Florence"
+    ],
+    "de": [
+      "In welcher Stadt findet man die Uffizien?",
+      "Florenz",
+      "die Uffizien · Florenz"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a Galeria Uffizi?",
+      "Florença",
+      "a Galeria Uffizi · Florença"
+    ]
+  },
+  "places-il museo dell’Acropoli/the Acropolis Museum": {
+    "es": [
+      "¿En qué ciudad se encuentra el Museo de la Acrópolis?",
+      "Atenas",
+      "el Museo de la Acrópolis · Atenas"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le musée de l’Acropole ?",
+      "Athènes",
+      "le musée de l’Acropole · Athènes"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Akropolismuseum?",
+      "Athen",
+      "das Akropolismuseum · Athen"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Museu da Acrópole?",
+      "Atenas",
+      "o Museu da Acrópole · Atenas"
+    ]
+  },
+  "places-la Tate Modern/Tate Modern": {
+    "es": [
+      "¿En qué ciudad se encuentra la Tate Modern?",
+      "Londres",
+      "la Tate Modern · Londres"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir la Tate Modern ?",
+      "Londres",
+      "la Tate Modern · Londres"
+    ],
+    "de": [
+      "In welcher Stadt findet man die Tate Modern?",
+      "London",
+      "die Tate Modern · London"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a Tate Modern?",
+      "Londres",
+      "a Tate Modern · Londres"
+    ]
+  },
+  "places-il Rijksmuseum/the Rijksmuseum": {
+    "es": [
+      "¿En qué ciudad se encuentra el Rijksmuseum?",
+      "Amsterdam",
+      "el Rijksmuseum · Amsterdam"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le Rijksmuseum ?",
+      "Amsterdam",
+      "le Rijksmuseum · Amsterdam"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Rijksmuseum?",
+      "Amsterdam",
+      "das Rijksmuseum · Amsterdam"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Rijksmuseum?",
+      "Amsterdam",
+      "o Rijksmuseum · Amsterdam"
+    ]
+  },
+  "places-il Museo Egizio di via Accademia delle Scienze/the Egyptian Museum near Piazza Carignano": {
+    "es": [
+      "¿En qué ciudad se encuentra el Museo Egipcio junto a Piazza Carignano?",
+      "Turín",
+      "el Museo Egipcio junto a Piazza Carignano · Turín"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le musée égyptien près de la Piazza Carignano ?",
+      "Turin",
+      "le musée égyptien près de la Piazza Carignano · Turin"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Ägyptische Museum nahe der Piazza Carignano?",
+      "Turin",
+      "das Ägyptische Museum nahe der Piazza Carignano · Turin"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Museu Egípcio perto da Piazza Carignano?",
+      "Turim",
+      "o Museu Egípcio perto da Piazza Carignano · Turim"
+    ]
+  },
+  "places-il Musée d’Orsay/the Musée d’Orsay": {
+    "es": [
+      "¿En qué ciudad se encuentra el Museo de Orsay?",
+      "París",
+      "el Museo de Orsay · París"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le musée d’Orsay ?",
+      "Paris",
+      "le musée d’Orsay · Paris"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Musée d’Orsay?",
+      "Paris",
+      "das Musée d’Orsay · Paris"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Museu d’Orsay?",
+      "Paris",
+      "o Museu d’Orsay · Paris"
+    ]
+  },
+  "places-il museo di Vasa/the Vasa Museum": {
+    "es": [
+      "¿En qué ciudad se encuentra el Museo Vasa?",
+      "Estocolmo",
+      "el Museo Vasa · Estocolmo"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le musée Vasa ?",
+      "Stockholm",
+      "le musée Vasa · Stockholm"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Vasa-Museum?",
+      "Stockholm",
+      "das Vasa-Museum · Stockholm"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Museu Vasa?",
+      "Estocolmo",
+      "o Museu Vasa · Estocolmo"
+    ]
+  },
+  "places-il museo MUNCH inaugurato nel 2021/the MUNCH museum opened in 2021": {
+    "es": [
+      "¿En qué ciudad se encuentra el museo MUNCH inaugurado en 2021?",
+      "Oslo",
+      "el museo MUNCH inaugurado en 2021 · Oslo"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le musée MUNCH ouvert en 2021 ?",
+      "Oslo",
+      "le musée MUNCH ouvert en 2021 · Oslo"
+    ],
+    "de": [
+      "In welcher Stadt findet man das 2021 eröffnete MUNCH-Museum?",
+      "Oslo",
+      "das 2021 eröffnete MUNCH-Museum · Oslo"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o museu MUNCH inaugurado em 2021?",
+      "Oslo",
+      "o museu MUNCH inaugurado em 2021 · Oslo"
+    ]
+  },
+  "places-la Casa Batlló/Casa Batlló": {
+    "es": [
+      "¿En qué ciudad se encuentra la Casa Batlló?",
+      "Barcelona",
+      "la Casa Batlló · Barcelona"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir la Casa Batlló ?",
+      "Barcelona",
+      "la Casa Batlló · Barcelona"
+    ],
+    "de": [
+      "In welcher Stadt findet man die Casa Batlló?",
+      "Barcelona",
+      "die Casa Batlló · Barcelona"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a Casa Batlló?",
+      "Barcelona",
+      "a Casa Batlló · Barcelona"
+    ]
+  },
+  "places-il Ponte Carlo/Charles Bridge": {
+    "es": [
+      "¿En qué ciudad se encuentra el puente de Carlos?",
+      "Praga",
+      "el puente de Carlos · Praga"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le pont Charles ?",
+      "Prague",
+      "le pont Charles · Prague"
+    ],
+    "de": [
+      "In welcher Stadt findet man die Karlsbrücke?",
+      "Prag",
+      "die Karlsbrücke · Prag"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a Ponte Carlos?",
+      "Praga",
+      "a Ponte Carlos · Praga"
+    ]
+  },
+  "places-il castello di Schönbrunn/Schönbrunn Palace": {
+    "es": [
+      "¿En qué ciudad se encuentra el palacio de Schönbrunn?",
+      "Viena",
+      "el palacio de Schönbrunn · Viena"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le château de Schönbrunn ?",
+      "Vienne",
+      "le château de Schönbrunn · Vienne"
+    ],
+    "de": [
+      "In welcher Stadt findet man Schloss Schönbrunn?",
+      "Wien",
+      "Schloss Schönbrunn · Wien"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Palácio de Schönbrunn?",
+      "Viena",
+      "o Palácio de Schönbrunn · Viena"
+    ]
+  },
+  "places-il museo del Titanic nel quartiere Titanic Quarter/the Titanic museum in the Titanic Quarter": {
+    "es": [
+      "¿En qué ciudad se encuentra el museo del Titanic del Titanic Quarter?",
+      "Belfast",
+      "el museo del Titanic del Titanic Quarter · Belfast"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le musée du Titanic du Titanic Quarter ?",
+      "Belfast",
+      "le musée du Titanic du Titanic Quarter · Belfast"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Titanic-Museum im Titanic Quarter?",
+      "Belfast",
+      "das Titanic-Museum im Titanic Quarter · Belfast"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o museu do Titanic no Titanic Quarter?",
+      "Belfast",
+      "o museu do Titanic no Titanic Quarter · Belfast"
+    ]
+  },
+  "places-il museo dell’Ermitage/the State Hermitage Museum": {
+    "es": [
+      "¿En qué ciudad se encuentra el Museo del Hermitage?",
+      "San Petersburgo",
+      "el Museo del Hermitage · San Petersburgo"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le musée de l’Ermitage ?",
+      "Saint-Pétersbourg",
+      "le musée de l’Ermitage · Saint-Pétersbourg"
+    ],
+    "de": [
+      "In welcher Stadt findet man die Eremitage?",
+      "Sankt Petersburg",
+      "die Eremitage · Sankt Petersburg"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Museu Hermitage?",
+      "São Petersburgo",
+      "o Museu Hermitage · São Petersburgo"
+    ]
+  },
+  "places-il quartiere di Shibuya/the district of Shibuya": {
+    "es": [
+      "¿En qué ciudad se encuentra el distrito de Shibuya?",
+      "Tokio",
+      "el distrito de Shibuya · Tokio"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le quartier de Shibuya ?",
+      "Tokyo",
+      "le quartier de Shibuya · Tokyo"
+    ],
+    "de": [
+      "In welcher Stadt findet man den Stadtteil Shibuya?",
+      "Tokio",
+      "den Stadtteil Shibuya · Tokio"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o bairro de Shibuya?",
+      "Tóquio",
+      "o bairro de Shibuya · Tóquio"
+    ]
+  },
+  "places-la torre di Belém/Belém Tower": {
+    "es": [
+      "¿En qué ciudad se encuentra la torre de Belém?",
+      "Lisboa",
+      "la torre de Belém · Lisboa"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir la tour de Belém ?",
+      "Lisbonne",
+      "la tour de Belém · Lisbonne"
+    ],
+    "de": [
+      "In welcher Stadt findet man den Turm von Belém?",
+      "Lissabon",
+      "den Turm von Belém · Lissabon"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a Torre de Belém?",
+      "Lisboa",
+      "a Torre de Belém · Lisboa"
+    ]
+  },
+  "places-il ponte sul Bosforo del 1973/the Bosphorus Bridge opened in 1973": {
+    "es": [
+      "¿En qué ciudad se encuentra el puente del Bósforo inaugurado en 1973?",
+      "Estambul",
+      "el puente del Bósforo inaugurado en 1973 · Estambul"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le pont du Bosphore ouvert en 1973 ?",
+      "Istanbul",
+      "le pont du Bosphore ouvert en 1973 · Istanbul"
+    ],
+    "de": [
+      "In welcher Stadt findet man die 1973 eröffnete Bosporusbrücke?",
+      "Istanbul",
+      "die 1973 eröffnete Bosporusbrücke · Istanbul"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a ponte do Bósforo inaugurada em 1973?",
+      "Istambul",
+      "a ponte do Bósforo inaugurada em 1973 · Istambul"
+    ]
+  },
+  "places-la CN Tower/the CN Tower": {
+    "es": [
+      "¿En qué ciudad se encuentra la Torre CN?",
+      "Toronto",
+      "la Torre CN · Toronto"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir la tour CN ?",
+      "Toronto",
+      "la tour CN · Toronto"
+    ],
+    "de": [
+      "In welcher Stadt findet man den CN Tower?",
+      "Toronto",
+      "den CN Tower · Toronto"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a Torre CN?",
+      "Toronto",
+      "a Torre CN · Toronto"
+    ]
+  },
+  "places-il celebre teatro La Fenice/the La Fenice opera house": {
+    "es": [
+      "¿En qué ciudad se encuentra el teatro La Fenice?",
+      "Venecia",
+      "el teatro La Fenice · Venecia"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le théâtre La Fenice ?",
+      "Venise",
+      "le théâtre La Fenice · Venise"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Teatro La Fenice?",
+      "Venedig",
+      "das Teatro La Fenice · Venedig"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o teatro La Fenice?",
+      "Veneza",
+      "o teatro La Fenice · Veneza"
+    ]
+  },
+  "places-lo stadio Maracanã/Maracanã Stadium": {
+    "es": [
+      "¿En qué ciudad se encuentra el estadio Maracaná?",
+      "Rio de Janeiro",
+      "el estadio Maracaná · Rio de Janeiro"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le stade Maracanã ?",
+      "Rio de Janeiro",
+      "le stade Maracanã · Rio de Janeiro"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Maracanã-Stadion?",
+      "Rio de Janeiro",
+      "das Maracanã-Stadion · Rio de Janeiro"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o estádio do Maracanã?",
+      "Rio de Janeiro",
+      "o estádio do Maracanã · Rio de Janeiro"
+    ]
+  },
+  "places-lo stadio La Bombonera/La Bombonera stadium": {
+    "es": [
+      "¿En qué ciudad se encuentra el estadio La Bombonera?",
+      "Buenos Aires",
+      "el estadio La Bombonera · Buenos Aires"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le stade La Bombonera ?",
+      "Buenos Aires",
+      "le stade La Bombonera · Buenos Aires"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Stadion La Bombonera?",
+      "Buenos Aires",
+      "das Stadion La Bombonera · Buenos Aires"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o estádio La Bombonera?",
+      "Buenos Aires",
+      "o estádio La Bombonera · Buenos Aires"
+    ]
+  },
+  "places-il teatro alla Scala/La Scala opera house": {
+    "es": [
+      "¿En qué ciudad se encuentra el teatro La Scala?",
+      "Milán",
+      "el teatro La Scala · Milán"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le théâtre de la Scala ?",
+      "Milan",
+      "le théâtre de la Scala · Milan"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Opernhaus La Scala?",
+      "Mailand",
+      "das Opernhaus La Scala · Mailand"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o teatro La Scala?",
+      "Milão",
+      "o teatro La Scala · Milão"
+    ]
+  },
+  "places-il parco Tivoli aperto nel 1843/Tivoli Gardens opened in 1843": {
+    "es": [
+      "¿En qué ciudad se encuentra los jardines de Tívoli inaugurados en 1843?",
+      "Copenhague",
+      "los jardines de Tívoli inaugurados en 1843 · Copenhague"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir les jardins de Tivoli ouverts en 1843 ?",
+      "Copenhague",
+      "les jardins de Tivoli ouverts en 1843 · Copenhague"
+    ],
+    "de": [
+      "In welcher Stadt findet man den 1843 eröffneten Tivoli?",
+      "Kopenhagen",
+      "den 1843 eröffneten Tivoli · Kopenhagen"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos os jardins do Tivoli inaugurados em 1843?",
+      "Copenhague",
+      "os jardins do Tivoli inaugurados em 1843 · Copenhague"
+    ]
+  },
+  "places-il monumento Atomium/the Atomium": {
+    "es": [
+      "¿En qué ciudad se encuentra el Atomium?",
+      "Bruselas",
+      "el Atomium · Bruselas"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir l’Atomium ?",
+      "Bruxelles",
+      "l’Atomium · Bruxelles"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Atomium?",
+      "Brüssel",
+      "das Atomium · Brüssel"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Atomium?",
+      "Bruxelas",
+      "o Atomium · Bruxelas"
+    ]
+  },
+  "places-la Porta di Brandeburgo su Pariser Platz/the historic Brandenburg Gate on Pariser Platz": {
+    "es": [
+      "¿En qué ciudad se encuentra la puerta de Brandeburgo de Pariser Platz?",
+      "Berlín",
+      "la puerta de Brandeburgo de Pariser Platz · Berlín"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir la porte de Brandebourg sur la Pariser Platz ?",
+      "Berlin",
+      "la porte de Brandebourg sur la Pariser Platz · Berlin"
+    ],
+    "de": [
+      "In welcher Stadt findet man das Brandenburger Tor am Pariser Platz?",
+      "Berlin",
+      "das Brandenburger Tor am Pariser Platz · Berlin"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Portão de Brandemburgo na Pariser Platz?",
+      "Berlim",
+      "o Portão de Brandemburgo na Pariser Platz · Berlim"
+    ]
+  },
+  "places-la statua del David di Michelangelo originale/Michelangelo’s original David": {
+    "es": [
+      "¿En qué ciudad se encuentra el David original de Miguel Ángel?",
+      "Florencia",
+      "el David original de Miguel Ángel · Florencia"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le David original de Michel-Ange ?",
+      "Florence",
+      "le David original de Michel-Ange · Florence"
+    ],
+    "de": [
+      "In welcher Stadt findet man Michelangelos originalen David?",
+      "Florenz",
+      "Michelangelos originalen David · Florenz"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos o Davi original de Michelangelo?",
+      "Florença",
+      "o Davi original de Michelangelo · Florença"
+    ]
+  },
+  "places-la sede centrale dell’ONU/UN headquarters": {
+    "es": [
+      "¿En qué ciudad se encuentra la sede de la ONU?",
+      "Nueva York",
+      "la sede de la ONU · Nueva York"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le siège de l’ONU ?",
+      "New York",
+      "le siège de l’ONU · New York"
+    ],
+    "de": [
+      "In welcher Stadt findet man den Hauptsitz der UNO?",
+      "New York",
+      "den Hauptsitz der UNO · New York"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a sede da ONU?",
+      "Nova York",
+      "a sede da ONU · Nova York"
+    ]
+  },
+  "places-la sede centrale dell’OMS/World Health Organization headquarters": {
+    "es": [
+      "¿En qué ciudad se encuentra la sede de la OMS?",
+      "Ginebra",
+      "la sede de la OMS · Ginebra"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le siège de l’OMS ?",
+      "Genève",
+      "le siège de l’OMS · Genève"
+    ],
+    "de": [
+      "In welcher Stadt findet man den Hauptsitz der WHO?",
+      "Genf",
+      "den Hauptsitz der WHO · Genf"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a sede da OMS?",
+      "Genebra",
+      "a sede da OMS · Genebra"
+    ]
+  },
+  "places-la sede della NASA/NASA headquarters": {
+    "es": [
+      "¿En qué ciudad se encuentra la sede de la NASA?",
+      "Washington DC",
+      "la sede de la NASA · Washington DC"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir le siège de la NASA ?",
+      "Washington DC",
+      "le siège de la NASA · Washington DC"
+    ],
+    "de": [
+      "In welcher Stadt findet man den Hauptsitz der NASA?",
+      "Washington DC",
+      "den Hauptsitz der NASA · Washington DC"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a sede da NASA?",
+      "Washington DC",
+      "a sede da NASA · Washington DC"
+    ]
+  },
+  "places-la torre Space Needle/the Space Needle": {
+    "es": [
+      "¿En qué ciudad se encuentra la Space Needle?",
+      "Seattle",
+      "la Space Needle · Seattle"
+    ],
+    "fr": [
+      "Dans quelle ville peut-on voir la Space Needle ?",
+      "Seattle",
+      "la Space Needle · Seattle"
+    ],
+    "de": [
+      "In welcher Stadt findet man die Space Needle?",
+      "Seattle",
+      "die Space Needle · Seattle"
+    ],
+    "pt-BR": [
+      "Em que cidade encontramos a Space Needle?",
+      "Seattle",
+      "a Space Needle · Seattle"
+    ]
+  },
+  "counts-Quanti tasti ha un pianoforte moderno standard?/How many keys does a standard modern piano have?": {
+    "es": [
+      "¿Cuántas teclas tiene un piano moderno estándar?",
+      "88",
+      "Total : 88"
+    ],
+    "fr": [
+      "Combien de touches compte un piano moderne standard ?",
+      "88",
+      "Total : 88"
+    ],
+    "de": [
+      "Wie viele Tasten hat ein modernes Standardklavier?",
+      "88",
+      "Gesamt : 88"
+    ],
+    "pt-BR": [
+      "Quantas teclas tem um piano moderno padrão?",
+      "88",
+      "Total : 88"
+    ]
+  },
+  "counts-Quante palle ci sono a inizio partita nello snooker standard, bianca inclusa?/How many balls start a standard snooker game, including the cue ball?": {
+    "es": [
+      "¿Con cuántas bolas empieza una partida de snooker, incluida la blanca?",
+      "22",
+      "Total : 22"
+    ],
+    "fr": [
+      "Avec combien de billes commence une partie de snooker, blanche comprise ?",
+      "22",
+      "Total : 22"
+    ],
+    "de": [
+      "Mit wie vielen Kugeln beginnt eine Snookerpartie inklusive der weißen Kugel?",
+      "22",
+      "Gesamt : 22"
+    ],
+    "pt-BR": [
+      "Com quantas bolas começa uma partida de snooker, incluindo a branca?",
+      "22",
+      "Total : 22"
+    ]
+  },
+  "counts-Quante caselle ha una scacchiera standard?/How many squares make up a standard chessboard?": {
+    "es": [
+      "¿Cuántas casillas tiene un tablero de ajedrez?",
+      "64",
+      "Total : 64"
+    ],
+    "fr": [
+      "Combien de cases compte un échiquier ?",
+      "64",
+      "Total : 64"
+    ],
+    "de": [
+      "Wie viele Felder hat ein Schachbrett?",
+      "64",
+      "Gesamt : 64"
+    ],
+    "pt-BR": [
+      "Quantas casas tem um tabuleiro de xadrez?",
+      "64",
+      "Total : 64"
+    ]
+  },
+  "counts-Quanti pezzi ci sono in totale a inizio partita a scacchi?/How many pieces start on a chessboard in total?": {
+    "es": [
+      "¿Cuántas piezas hay en total al iniciar una partida de ajedrez?",
+      "32",
+      "Total : 32"
+    ],
+    "fr": [
+      "Combien de pièces y a-t-il en tout au début d’une partie d’échecs ?",
+      "32",
+      "Total : 32"
+    ],
+    "de": [
+      "Wie viele Figuren stehen bei Spielbeginn insgesamt auf dem Schachbrett?",
+      "32",
+      "Gesamt : 32"
+    ],
+    "pt-BR": [
+      "Quantas peças há no total no início de uma partida de xadrez?",
+      "32",
+      "Total : 32"
+    ]
+  },
+  "counts-Quante caselle ha il percorso del Monopoly classico?/How many spaces are on a classic Monopoly board?": {
+    "es": [
+      "¿Cuántas casillas tiene el Monopoly clásico?",
+      "40",
+      "Total : 40"
+    ],
+    "fr": [
+      "Combien de cases compte le Monopoly classique ?",
+      "40",
+      "Total : 40"
+    ],
+    "de": [
+      "Wie viele Felder hat das klassische Monopoly-Brett?",
+      "40",
+      "Gesamt : 40"
+    ],
+    "pt-BR": [
+      "Quantas casas há no tabuleiro clássico de Monopoly?",
+      "40",
+      "Total : 40"
+    ]
+  },
+  "counts-Quanti punti ci sono in totale sulle sei facce di un dado classico?/How many dots are on all six sides of a standard die combined?": {
+    "es": [
+      "¿Cuántos puntos suman las seis caras de un dado común?",
+      "21",
+      "Total : 21"
+    ],
+    "fr": [
+      "Combien de points totalisent les six faces d’un dé classique ?",
+      "21",
+      "Total : 21"
+    ],
+    "de": [
+      "Wie viele Augen haben alle sechs Seiten eines normalen Würfels zusammen?",
+      "21",
+      "Gesamt : 21"
+    ],
+    "pt-BR": [
+      "Quantos pontos somam as seis faces de um dado comum?",
+      "21",
+      "Total : 21"
+    ]
+  },
+  "counts-Quanti adesivi ha un cubo di Rubik 3×3 classico?/How many stickers are on a classic 3×3 Rubik’s Cube?": {
+    "es": [
+      "¿Cuántas pegatinas tiene un cubo de Rubik clásico de 3×3?",
+      "54",
+      "Total : 54"
+    ],
+    "fr": [
+      "Combien d’autocollants porte un Rubik’s Cube classique 3×3 ?",
+      "54",
+      "Total : 54"
+    ],
+    "de": [
+      "Wie viele Aufkleber hat ein klassischer 3×3-Zauberwürfel?",
+      "54",
+      "Gesamt : 54"
+    ],
+    "pt-BR": [
+      "Quantos adesivos tem um cubo mágico clássico 3×3?",
+      "54",
+      "Total : 54"
+    ]
+  },
+  "counts-Quante tessere ha un domino doppio sei?/How many tiles are in a double-six domino set?": {
+    "es": [
+      "¿Cuántas fichas tiene el dominó doble seis?",
+      "28",
+      "Total : 28"
+    ],
+    "fr": [
+      "Combien de pièces contient un jeu de dominos double-six ?",
+      "28",
+      "Total : 28"
+    ],
+    "de": [
+      "Wie viele Steine hat ein Doppel-Sechs-Dominospiel?",
+      "28",
+      "Gesamt : 28"
+    ],
+    "pt-BR": [
+      "Quantas peças tem um dominó duplo seis?",
+      "28",
+      "Total : 28"
+    ]
+  },
+  "counts-Quanti denti ha una dentatura umana adulta completa, inclusi quelli del giudizio?/How many teeth are in a full adult set including wisdom teeth?": {
+    "es": [
+      "¿Cuántos dientes tiene una dentadura adulta completa con las muelas del juicio?",
+      "32",
+      "Total : 32"
+    ],
+    "fr": [
+      "Combien de dents compte une dentition adulte complète, dents de sagesse incluses ?",
+      "32",
+      "Total : 32"
+    ],
+    "de": [
+      "Wie viele Zähne hat ein vollständiges Erwachsenengebiss mit Weisheitszähnen?",
+      "32",
+      "Gesamt : 32"
+    ],
+    "pt-BR": [
+      "Quantos dentes tem uma dentição adulta completa com os sisos?",
+      "32",
+      "Total : 32"
+    ]
+  },
+  "counts-Quante ossa ha di norma lo scheletro umano adulto?/How many bones are typically in an adult human skeleton?": {
+    "es": [
+      "¿Cuántos huesos suele tener un adulto?",
+      "206",
+      "Total : 206"
+    ],
+    "fr": [
+      "Combien d’os compte généralement un squelette humain adulte ?",
+      "206",
+      "Total : 206"
+    ],
+    "de": [
+      "Wie viele Knochen hat ein erwachsener Mensch normalerweise?",
+      "206",
+      "Gesamt : 206"
+    ],
+    "pt-BR": [
+      "Quantos ossos costuma ter o esqueleto humano adulto?",
+      "206",
+      "Total : 206"
+    ]
+  },
+  "counts-Quanti cuori ha un polpo?/How many hearts does an octopus have?": {
+    "es": [
+      "¿Cuántos corazones tiene un pulpo?",
+      "3",
+      "Total : 3"
+    ],
+    "fr": [
+      "Combien de cœurs a une pieuvre ?",
+      "3",
+      "Total : 3"
+    ],
+    "de": [
+      "Wie viele Herzen hat ein Oktopus?",
+      "3",
+      "Gesamt : 3"
+    ],
+    "pt-BR": [
+      "Quantos corações tem um polvo?",
+      "3",
+      "Total : 3"
+    ]
+  },
+  "counts-Quante vertebre cervicali ha una giraffa?/How many neck vertebrae does a giraffe have?": {
+    "es": [
+      "¿Cuántas vértebras cervicales tiene una jirafa?",
+      "7",
+      "Total : 7"
+    ],
+    "fr": [
+      "Combien de vertèbres cervicales a une girafe ?",
+      "7",
+      "Total : 7"
+    ],
+    "de": [
+      "Wie viele Halswirbel hat eine Giraffe?",
+      "7",
+      "Gesamt : 7"
+    ],
+    "pt-BR": [
+      "Quantas vértebras cervicais tem uma girafa?",
+      "7",
+      "Total : 7"
+    ]
+  },
+  "counts-Quanti minuti dura un tempo regolamentare nella pallamano senior?/How many minutes are in a standard half of adult team handball?": {
+    "es": [
+      "¿Cuántos minutos dura una parte de un partido de balonmano adulto?",
+      "30",
+      "Total : 30"
+    ],
+    "fr": [
+      "Combien de minutes dure une mi-temps de handball adulte ?",
+      "30",
+      "Total : 30"
+    ],
+    "de": [
+      "Wie viele Minuten dauert eine Halbzeit beim Erwachsenenhandball?",
+      "30",
+      "Gesamt : 30"
+    ],
+    "pt-BR": [
+      "Quantos minutos dura cada tempo de uma partida de handebol adulto?",
+      "30",
+      "Total : 30"
+    ]
+  },
+  "counts-Quanti minuti dura un quarto NBA senza supplementari?/How many minutes are in a regulation NBA quarter?": {
+    "es": [
+      "¿Cuántos minutos dura un cuarto de la NBA?",
+      "12",
+      "Total : 12"
+    ],
+    "fr": [
+      "Combien de minutes dure un quart-temps en NBA ?",
+      "12",
+      "Total : 12"
+    ],
+    "de": [
+      "Wie viele Minuten dauert ein NBA-Viertel?",
+      "12",
+      "Gesamt : 12"
+    ],
+    "pt-BR": [
+      "Quantos minutos dura um quarto na NBA?",
+      "12",
+      "Total : 12"
+    ]
+  },
+  "counts-Quante buche si giocano in un giro completo al Masters di golf?/How many holes make up one round at the Masters golf tournament?": {
+    "es": [
+      "¿Cuántos hoyos tiene una ronda del Masters de golf?",
+      "18",
+      "Total : 18"
+    ],
+    "fr": [
+      "Combien de trous compte un tour du Masters de golf ?",
+      "18",
+      "Total : 18"
+    ],
+    "de": [
+      "Wie viele Löcher spielt man pro Runde beim Masters im Golf?",
+      "18",
+      "Gesamt : 18"
+    ],
+    "pt-BR": [
+      "Quantos buracos tem uma rodada do Masters de golfe?",
+      "18",
+      "Total : 18"
+    ]
+  },
+  "counts-Quante corde ha un violoncello standard?/How many strings does a standard cello have?": {
+    "es": [
+      "¿Cuántas cuerdas tiene un violonchelo estándar?",
+      "4",
+      "Total : 4"
+    ],
+    "fr": [
+      "Combien de cordes a un violoncelle standard ?",
+      "4",
+      "Total : 4"
+    ],
+    "de": [
+      "Wie viele Saiten hat ein normales Cello?",
+      "4",
+      "Gesamt : 4"
+    ],
+    "pt-BR": [
+      "Quantas cordas tem um violoncelo padrão?",
+      "4",
+      "Total : 4"
+    ]
+  },
+  "counts-Quante corde ha un’arpa da concerto moderna a pedali standard?/How many strings does a standard modern concert pedal harp have?": {
+    "es": [
+      "¿Cuántas cuerdas tiene un arpa de pedales moderna de concierto estándar?",
+      "47",
+      "Total : 47"
+    ],
+    "fr": [
+      "Combien de cordes a une harpe à pédales de concert moderne standard ?",
+      "47",
+      "Total : 47"
+    ],
+    "de": [
+      "Wie viele Saiten hat eine moderne Standard-Konzertpedalharfe?",
+      "47",
+      "Gesamt : 47"
+    ],
+    "pt-BR": [
+      "Quantas cordas tem uma harpa de pedais moderna de concerto padrão?",
+      "47",
+      "Total : 47"
+    ]
+  },
+  "counts-Quanti punti vale una meta nel rugby union?/How many points is a try worth in rugby union?": {
+    "es": [
+      "¿Cuántos puntos vale un ensayo en rugby union?",
+      "5",
+      "Total : 5"
+    ],
+    "fr": [
+      "Combien de points vaut un essai en rugby union ?",
+      "5",
+      "Total : 5"
+    ],
+    "de": [
+      "Wie viele Punkte zählt ein Versuch im Rugby Union?",
+      "5",
+      "Gesamt : 5"
+    ],
+    "pt-BR": [
+      "Quantos pontos vale um try no rugby union?",
+      "5",
+      "Total : 5"
+    ]
+  },
+  "counts-Quanti titolari schiera una squadra nel rugby union classico?/How many players start for one team in rugby union’s full format?": {
+    "es": [
+      "¿Cuántos jugadores por equipo empiezan un partido de rugby union en su formato completo?",
+      "15",
+      "Total : 15"
+    ],
+    "fr": [
+      "Combien de joueurs par équipe débutent un match de rugby union en format complet ?",
+      "15",
+      "Total : 15"
+    ],
+    "de": [
+      "Wie viele Spieler beginnen pro Team im klassischen Rugby Union?",
+      "15",
+      "Gesamt : 15"
+    ],
+    "pt-BR": [
+      "Quantos jogadores por equipe começam uma partida de rugby union no formato completo?",
+      "15",
+      "Total : 15"
+    ]
+  },
+  "counts-Quanti punti vale il centro interno del bersaglio nelle freccette classiche?/How many points is the inner bull worth in standard darts?": {
+    "es": [
+      "¿Cuántos puntos vale el centro interior de una diana de dardos estándar?",
+      "50",
+      "Total : 50"
+    ],
+    "fr": [
+      "Combien de points vaut le centre intérieur d’une cible de fléchettes standard ?",
+      "50",
+      "Total : 50"
+    ],
+    "de": [
+      "Wie viele Punkte zählt das innere Bull beim klassischen Darts?",
+      "50",
+      "Gesamt : 50"
+    ],
+    "pt-BR": [
+      "Quantos pontos vale o centro interno de um alvo de dardos padrão?",
+      "50",
+      "Total : 50"
+    ]
+  },
+  "counts-Quanti minuti regolamentari si giocano in una partita di rugby union senior?/How many regulation minutes are played in a senior rugby union match?": {
+    "es": [
+      "¿Cuántos minutos reglamentarios dura un partido de rugby union adulto?",
+      "80",
+      "Total : 80"
+    ],
+    "fr": [
+      "Combien de minutes réglementaires dure un match de rugby union adulte ?",
+      "80",
+      "Total : 80"
+    ],
+    "de": [
+      "Wie viele Minuten dauert die reguläre Spielzeit im Rugby Union der Erwachsenen?",
+      "80",
+      "Gesamt : 80"
+    ],
+    "pt-BR": [
+      "Quantos minutos regulamentares dura uma partida de rugby union adulto?",
+      "80",
+      "Total : 80"
+    ]
+  },
+  "counts-Quante carte ha un mazzo di tarocchi standard completo?/How many cards are in a complete standard tarot deck?": {
+    "es": [
+      "¿Cuántas cartas tiene una baraja de tarot estándar completa?",
+      "78",
+      "Total : 78"
+    ],
+    "fr": [
+      "Combien de cartes compte un jeu de tarot classique complet ?",
+      "78",
+      "Total : 78"
+    ],
+    "de": [
+      "Wie viele Karten hat ein vollständiges Standard-Tarotdeck?",
+      "78",
+      "Gesamt : 78"
+    ],
+    "pt-BR": [
+      "Quantas cartas tem um baralho de tarô padrão completo?",
+      "78",
+      "Total : 78"
+    ]
+  },
+  "counts-Quante caselle ci sono sulla ruota della roulette europea a zero singolo?/How many pockets are on a single-zero European roulette wheel?": {
+    "es": [
+      "¿Cuántas casillas tiene la ruleta europea de un solo cero?",
+      "37",
+      "Total : 37"
+    ],
+    "fr": [
+      "Combien de cases compte une roulette européenne à zéro unique ?",
+      "37",
+      "Total : 37"
+    ],
+    "de": [
+      "Wie viele Fächer hat ein europäischer Roulettekessel mit einer Null?",
+      "37",
+      "Gesamt : 37"
+    ],
+    "pt-BR": [
+      "Quantas casas tem uma roleta europeia com um único zero?",
+      "37",
+      "Total : 37"
+    ]
+  },
+  "counts-Quanti colori ha la bandiera nazionale del Sudafrica?/How many colours are on the South African national flag?": {
+    "es": [
+      "¿Cuántos colores tiene la bandera de Sudáfrica?",
+      "6",
+      "Total : 6"
+    ],
+    "fr": [
+      "Combien de couleurs compte le drapeau sud-africain ?",
+      "6",
+      "Total : 6"
+    ],
+    "de": [
+      "Wie viele Farben hat die Flagge Südafrikas?",
+      "6",
+      "Gesamt : 6"
+    ],
+    "pt-BR": [
+      "Quantas cores tem a bandeira da África do Sul?",
+      "6",
+      "Total : 6"
+    ]
+  },
+  "counts-Quanti tasti neri ha un pianoforte standard da 88 tasti?/How many black keys does a standard 88-key piano have?": {
+    "es": [
+      "¿Cuántas teclas negras tiene un piano de 88 teclas?",
+      "36",
+      "Total : 36"
+    ],
+    "fr": [
+      "Combien de touches noires compte un piano de 88 touches ?",
+      "36",
+      "Total : 36"
+    ],
+    "de": [
+      "Wie viele schwarze Tasten hat ein Klavier mit 88 Tasten?",
+      "36",
+      "Gesamt : 36"
+    ],
+    "pt-BR": [
+      "Quantas teclas pretas tem um piano de 88 teclas?",
+      "36",
+      "Total : 36"
+    ]
+  },
+  "counts-Quanti stati compongono il Messico, esclusa Città del Messico?/How many states are in Mexico, excluding Mexico City?": {
+    "es": [
+      "¿Cuántos estados tiene México sin contar la Ciudad de México?",
+      "31",
+      "Total : 31"
+    ],
+    "fr": [
+      "Combien d’États compte le Mexique hors Mexico ?",
+      "31",
+      "Total : 31"
+    ],
+    "de": [
+      "Wie viele Bundesstaaten hat Mexiko ohne Mexiko-Stadt?",
+      "31",
+      "Gesamt : 31"
+    ],
+    "pt-BR": [
+      "Quantos estados tem o México sem contar a Cidade do México?",
+      "31",
+      "Total : 31"
+    ]
+  },
+  "counts-Quanti cantoni ha la Svizzera?/How many cantons does Switzerland have?": {
+    "es": [
+      "¿Cuántos cantones tiene Suiza?",
+      "26",
+      "Total : 26"
+    ],
+    "fr": [
+      "Combien de cantons compte la Suisse ?",
+      "26",
+      "Total : 26"
+    ],
+    "de": [
+      "Wie viele Kantone hat die Schweiz?",
+      "26",
+      "Gesamt : 26"
+    ],
+    "pt-BR": [
+      "Quantos cantões tem a Suíça?",
+      "26",
+      "Total : 26"
+    ]
+  },
+  "counts-Quanti stati federati ha la Germania?/How many federal states does Germany have?": {
+    "es": [
+      "¿Cuántos estados federados tiene Alemania?",
+      "16",
+      "Total : 16"
+    ],
+    "fr": [
+      "Combien de Länder compte l’Allemagne ?",
+      "16",
+      "Total : 16"
+    ],
+    "de": [
+      "Wie viele Bundesländer hat Deutschland?",
+      "16",
+      "Gesamt : 16"
+    ],
+    "pt-BR": [
+      "Quantos estados federados tem a Alemanha?",
+      "16",
+      "Total : 16"
+    ]
+  },
+  "counts-Quante prefetture ha il Giappone?/How many prefectures does Japan have?": {
+    "es": [
+      "¿Cuántas prefecturas tiene Japón?",
+      "47",
+      "Total : 47"
+    ],
+    "fr": [
+      "Combien de préfectures compte le Japon ?",
+      "47",
+      "Total : 47"
+    ],
+    "de": [
+      "Wie viele Präfekturen hat Japan?",
+      "47",
+      "Gesamt : 47"
+    ],
+    "pt-BR": [
+      "Quantas prefeituras tem o Japão?",
+      "47",
+      "Total : 47"
+    ]
+  },
+  "counts-Quante province ha il Canada?/How many provinces does Canada have?": {
+    "es": [
+      "¿Cuántas provincias tiene Canadá?",
+      "10",
+      "Total : 10"
+    ],
+    "fr": [
+      "Combien de provinces compte le Canada ?",
+      "10",
+      "Total : 10"
+    ],
+    "de": [
+      "Wie viele Provinzen hat Kanada?",
+      "10",
+      "Gesamt : 10"
+    ],
+    "pt-BR": [
+      "Quantas províncias tem o Canadá?",
+      "10",
+      "Total : 10"
+    ]
+  },
+  "counts-Quanti caratteri ha il codice ISBN moderno, senza trattini?/How many digits does a modern ISBN have?": {
+    "es": [
+      "¿Cuántos dígitos tiene un ISBN moderno?",
+      "13",
+      "Total : 13"
+    ],
+    "fr": [
+      "Combien de chiffres compte un ISBN moderne ?",
+      "13",
+      "Total : 13"
+    ],
+    "de": [
+      "Wie viele Ziffern hat eine moderne ISBN?",
+      "13",
+      "Gesamt : 13"
+    ],
+    "pt-BR": [
+      "Quantos dígitos tem um ISBN moderno?",
+      "13",
+      "Total : 13"
+    ]
+  },
+  "counts-Quanti lati ha una moneta britannica da 50 pence?/How many sides does a British 50p coin have?": {
+    "es": [
+      "¿Cuántos lados tiene una moneda británica de 50 peniques?",
+      "7",
+      "Total : 7"
+    ],
+    "fr": [
+      "Combien de côtés a une pièce britannique de 50 pence ?",
+      "7",
+      "Total : 7"
+    ],
+    "de": [
+      "Wie viele Seiten hat eine britische 50-Pence-Münze?",
+      "7",
+      "Gesamt : 7"
+    ],
+    "pt-BR": [
+      "Quantos lados tem a moeda britânica de 50 pence?",
+      "7",
+      "Total : 7"
+    ]
+  },
+  "tech-fu inviato il primo SMS/was the first SMS sent": {
+    "es": [
+      "¿En qué año se envió el primer SMS?",
+      "1992",
+      "se envió el primer SMS · 1992"
+    ],
+    "fr": [
+      "En quelle année le premier SMS a-t-il été envoyé ?",
+      "1992",
+      "le premier SMS a-t-il été envoyé · 1992"
+    ],
+    "de": [
+      "In welchem Jahr wurde die erste SMS verschickt?",
+      "1992",
+      "wurde die erste SMS verschickt · 1992"
+    ],
+    "pt-BR": [
+      "Em que ano foi enviado o primeiro SMS?",
+      "1992",
+      "foi enviado o primeiro SMS · 1992"
+    ]
+  },
+  "tech-fu presentato il primo iPhone/was the first iPhone unveiled": {
+    "es": [
+      "¿En qué año se presentó el primer iPhone?",
+      "2007",
+      "se presentó el primer iPhone · 2007"
+    ],
+    "fr": [
+      "En quelle année le premier iPhone a-t-il été présenté ?",
+      "2007",
+      "le premier iPhone a-t-il été présenté · 2007"
+    ],
+    "de": [
+      "In welchem Jahr wurde das erste iPhone vorgestellt?",
+      "2007",
+      "wurde das erste iPhone vorgestellt · 2007"
+    ],
+    "pt-BR": [
+      "Em que ano foi apresentado o primeiro iPhone?",
+      "2007",
+      "foi apresentado o primeiro iPhone · 2007"
+    ]
+  },
+  "tech-fu fondata Microsoft/was Microsoft founded": {
+    "es": [
+      "¿En qué año se fundó Microsoft?",
+      "1975",
+      "se fundó Microsoft · 1975"
+    ],
+    "fr": [
+      "En quelle année Microsoft a-t-elle été fondée ?",
+      "1975",
+      "Microsoft a-t-elle été fondée · 1975"
+    ],
+    "de": [
+      "In welchem Jahr wurde Microsoft gegründet?",
+      "1975",
+      "wurde Microsoft gegründet · 1975"
+    ],
+    "pt-BR": [
+      "Em que ano foi fundada a Microsoft?",
+      "1975",
+      "foi fundada a Microsoft · 1975"
+    ]
+  },
+  "tech-fu fondata Apple/was Apple founded": {
+    "es": [
+      "¿En qué año se fundó Apple?",
+      "1976",
+      "se fundó Apple · 1976"
+    ],
+    "fr": [
+      "En quelle année Apple a-t-elle été fondée ?",
+      "1976",
+      "Apple a-t-elle été fondée · 1976"
+    ],
+    "de": [
+      "In welchem Jahr wurde Apple gegründet?",
+      "1976",
+      "wurde Apple gegründet · 1976"
+    ],
+    "pt-BR": [
+      "Em que ano foi fundada a Apple?",
+      "1976",
+      "foi fundada a Apple · 1976"
+    ]
+  },
+  "tech-fu fondata Google/was Google founded": {
+    "es": [
+      "¿En qué año se fundó Google?",
+      "1998",
+      "se fundó Google · 1998"
+    ],
+    "fr": [
+      "En quelle année Google a-t-elle été fondée ?",
+      "1998",
+      "Google a-t-elle été fondée · 1998"
+    ],
+    "de": [
+      "In welchem Jahr wurde Google gegründet?",
+      "1998",
+      "wurde Google gegründet · 1998"
+    ],
+    "pt-BR": [
+      "Em que ano foi fundado o Google?",
+      "1998",
+      "foi fundado o Google · 1998"
+    ]
+  },
+  "tech-fu caricato il primo video su YouTube/was the first video uploaded to YouTube": {
+    "es": [
+      "¿En qué año se subió el primer vídeo a YouTube?",
+      "2005",
+      "se subió el primer vídeo a YouTube · 2005"
+    ],
+    "fr": [
+      "En quelle année la première vidéo a-t-elle été publiée sur YouTube ?",
+      "2005",
+      "la première vidéo a-t-elle été publiée sur YouTube · 2005"
+    ],
+    "de": [
+      "In welchem Jahr wurde das erste Video auf YouTube hochgeladen?",
+      "2005",
+      "wurde das erste Video auf YouTube hochgeladen · 2005"
+    ],
+    "pt-BR": [
+      "Em que ano foi publicado o primeiro vídeo no YouTube?",
+      "2005",
+      "foi publicado o primeiro vídeo no YouTube · 2005"
+    ]
+  },
+  "tech-fu lanciata Wikipedia/did Wikipedia launch": {
+    "es": [
+      "¿En qué año se lanzó Wikipedia?",
+      "2001",
+      "se lanzó Wikipedia · 2001"
+    ],
+    "fr": [
+      "En quelle année Wikipédia a-t-elle été lancée ?",
+      "2001",
+      "Wikipédia a-t-elle été lancée · 2001"
+    ],
+    "de": [
+      "In welchem Jahr startete Wikipedia?",
+      "2001",
+      "startete Wikipedia · 2001"
+    ],
+    "pt-BR": [
+      "Em que ano foi lançada a Wikipédia?",
+      "2001",
+      "foi lançada a Wikipédia · 2001"
+    ]
+  },
+  "tech-debuttò la prima PlayStation in Giappone/did the original PlayStation launch in Japan": {
+    "es": [
+      "¿En qué año se lanzó la primera PlayStation en Japón?",
+      "1994",
+      "se lanzó la primera PlayStation en Japón · 1994"
+    ],
+    "fr": [
+      "En quelle année la première PlayStation est-elle sortie au Japon ?",
+      "1994",
+      "la première PlayStation est-elle sortie au Japon · 1994"
+    ],
+    "de": [
+      "In welchem Jahr erschien die erste PlayStation in Japan?",
+      "1994",
+      "erschien die erste PlayStation in Japan · 1994"
+    ],
+    "pt-BR": [
+      "Em que ano foi lançado o primeiro PlayStation no Japão?",
+      "1994",
+      "foi lançado o primeiro PlayStation no Japão · 1994"
+    ]
+  },
+  "tech-uscì il primo Game Boy in Giappone/was the first Game Boy released in Japan": {
+    "es": [
+      "¿En qué año salió la primera Game Boy en Japón?",
+      "1989",
+      "salió la primera Game Boy en Japón · 1989"
+    ],
+    "fr": [
+      "En quelle année la première Game Boy est-elle sortie au Japon ?",
+      "1989",
+      "la première Game Boy est-elle sortie au Japon · 1989"
+    ],
+    "de": [
+      "In welchem Jahr erschien der erste Game Boy in Japan?",
+      "1989",
+      "erschien der erste Game Boy in Japan · 1989"
+    ],
+    "pt-BR": [
+      "Em que ano foi lançado o primeiro Game Boy no Japão?",
+      "1989",
+      "foi lançado o primeiro Game Boy no Japão · 1989"
+    ]
+  },
+  "tech-fu pubblicato il primo messaggio su Twitter/was the first tweet posted": {
+    "es": [
+      "¿En qué año se publicó el primer tuit?",
+      "2006",
+      "se publicó el primer tuit · 2006"
+    ],
+    "fr": [
+      "En quelle année le premier tweet a-t-il été publié ?",
+      "2006",
+      "le premier tweet a-t-il été publié · 2006"
+    ],
+    "de": [
+      "In welchem Jahr wurde der erste Tweet veröffentlicht?",
+      "2006",
+      "wurde der erste Tweet veröffentlicht · 2006"
+    ],
+    "pt-BR": [
+      "Em que ano foi publicado o primeiro tuíte?",
+      "2006",
+      "foi publicado o primeiro tuíte · 2006"
+    ]
+  },
+  "tech-fu lanciato Instagram/did Instagram launch": {
+    "es": [
+      "¿En qué año se lanzó Instagram?",
+      "2010",
+      "se lanzó Instagram · 2010"
+    ],
+    "fr": [
+      "En quelle année Instagram a-t-il été lancé ?",
+      "2010",
+      "Instagram a-t-il été lancé · 2010"
+    ],
+    "de": [
+      "In welchem Jahr startete Instagram?",
+      "2010",
+      "startete Instagram · 2010"
+    ],
+    "pt-BR": [
+      "Em que ano foi lançado o Instagram?",
+      "2010",
+      "foi lançado o Instagram · 2010"
+    ]
+  },
+  "tech-fu lanciato il primo iPod/did the first iPod launch": {
+    "es": [
+      "¿En qué año salió el primer iPod?",
+      "2001",
+      "salió el primer iPod · 2001"
+    ],
+    "fr": [
+      "En quelle année le premier iPod est-il sorti ?",
+      "2001",
+      "le premier iPod est-il sorti · 2001"
+    ],
+    "de": [
+      "In welchem Jahr erschien der erste iPod?",
+      "2001",
+      "erschien der erste iPod · 2001"
+    ],
+    "pt-BR": [
+      "Em que ano foi lançado o primeiro iPod?",
+      "2001",
+      "foi lançado o primeiro iPod · 2001"
+    ]
+  },
+  "tech-uscì il primo Macintosh/was the original Macintosh released": {
+    "es": [
+      "¿En qué año salió el primer Macintosh?",
+      "1984",
+      "salió el primer Macintosh · 1984"
+    ],
+    "fr": [
+      "En quelle année le premier Macintosh est-il sorti ?",
+      "1984",
+      "le premier Macintosh est-il sorti · 1984"
+    ],
+    "de": [
+      "In welchem Jahr erschien der erste Macintosh?",
+      "1984",
+      "erschien der erste Macintosh · 1984"
+    ],
+    "pt-BR": [
+      "Em que ano foi lançado o primeiro Macintosh?",
+      "1984",
+      "foi lançado o primeiro Macintosh · 1984"
+    ]
+  },
+  "tech-fu pubblicato Windows 1.0/was Windows 1.0 released": {
+    "es": [
+      "¿En qué año salió Windows 1.0?",
+      "1985",
+      "salió Windows 1.0 · 1985"
+    ],
+    "fr": [
+      "En quelle année Windows 1.0 est-il sorti ?",
+      "1985",
+      "Windows 1.0 est-il sorti · 1985"
+    ],
+    "de": [
+      "In welchem Jahr erschien Windows 1.0?",
+      "1985",
+      "erschien Windows 1.0 · 1985"
+    ],
+    "pt-BR": [
+      "Em que ano saiu o Windows 1.0?",
+      "1985",
+      "saiu o Windows 1.0 · 1985"
+    ]
+  },
+  "tech-fu pubblicata la prima versione di Android per il mercato consumer/was the first commercial Android version released": {
+    "es": [
+      "¿En qué año salió la primera versión comercial de Android?",
+      "2008",
+      "salió la primera versión comercial de Android · 2008"
+    ],
+    "fr": [
+      "En quelle année la première version commerciale d’Android est-elle sortie ?",
+      "2008",
+      "la première version commerciale d’Android est-elle sortie · 2008"
+    ],
+    "de": [
+      "In welchem Jahr erschien die erste kommerzielle Android-Version?",
+      "2008",
+      "erschien die erste kommerzielle Android-Version · 2008"
+    ],
+    "pt-BR": [
+      "Em que ano saiu a primeira versão comercial do Android?",
+      "2008",
+      "saiu a primeira versão comercial do Android · 2008"
+    ]
+  },
+  "tech-uscì Pong di Atari nelle sale giochi/did Atari release the arcade game Pong": {
+    "es": [
+      "¿En qué año publicó Atari la recreativa Pong?",
+      "1972",
+      "publicó Atari la recreativa Pong · 1972"
+    ],
+    "fr": [
+      "En quelle année Atari a-t-il lancé le jeu d’arcade Pong ?",
+      "1972",
+      "Atari a-t-il lancé le jeu d’arcade Pong · 1972"
+    ],
+    "de": [
+      "In welchem Jahr veröffentlichte Atari das Arcade-Spiel Pong?",
+      "1972",
+      "veröffentlichte Atari das Arcade-Spiel Pong · 1972"
+    ],
+    "pt-BR": [
+      "Em que ano a Atari lançou o jogo de fliperama Pong?",
+      "1972",
+      "a Atari lançou o jogo de fliperama Pong · 1972"
+    ]
+  },
+  "tech-uscì Pac-Man nelle sale giochi giapponesi/did Pac-Man reach Japanese arcades": {
+    "es": [
+      "¿En qué año llegó Pac-Man a los salones recreativos de Japón?",
+      "1980",
+      "llegó Pac-Man a los salones recreativos de Japón · 1980"
+    ],
+    "fr": [
+      "En quelle année Pac-Man est-il arrivé dans les salles d’arcade japonaises ?",
+      "1980",
+      "Pac-Man est-il arrivé dans les salles d’arcade japonaises · 1980"
+    ],
+    "de": [
+      "In welchem Jahr kam Pac-Man in japanische Spielhallen?",
+      "1980",
+      "kam Pac-Man in japanische Spielhallen · 1980"
+    ],
+    "pt-BR": [
+      "Em que ano Pac-Man chegou aos fliperamas japoneses?",
+      "1980",
+      "Pac-Man chegou aos fliperamas japoneses · 1980"
+    ]
+  },
+  "tech-fu presentata la prima Xbox al pubblico da Bill Gates a GDC/did Bill Gates unveil the original Xbox at GDC": {
+    "es": [
+      "¿En qué año presentó Bill Gates la primera Xbox en la GDC?",
+      "2000",
+      "presentó Bill Gates la primera Xbox en la GDC · 2000"
+    ],
+    "fr": [
+      "En quelle année Bill Gates a-t-il présenté la première Xbox à la GDC ?",
+      "2000",
+      "Bill Gates a-t-il présenté la première Xbox à la GDC · 2000"
+    ],
+    "de": [
+      "In welchem Jahr stellte Bill Gates die erste Xbox auf der GDC vor?",
+      "2000",
+      "stellte Bill Gates die erste Xbox auf der GDC vor · 2000"
+    ],
+    "pt-BR": [
+      "Em que ano Bill Gates apresentou o primeiro Xbox na GDC?",
+      "2000",
+      "Bill Gates apresentou o primeiro Xbox na GDC · 2000"
+    ]
+  },
+  "tech-venne fondata Amazon/was Amazon founded": {
+    "es": [
+      "¿En qué año se fundó Amazon?",
+      "1994",
+      "se fundó Amazon · 1994"
+    ],
+    "fr": [
+      "En quelle année Amazon a-t-elle été fondée ?",
+      "1994",
+      "Amazon a-t-elle été fondée · 1994"
+    ],
+    "de": [
+      "In welchem Jahr wurde Amazon gegründet?",
+      "1994",
+      "wurde Amazon gegründet · 1994"
+    ],
+    "pt-BR": [
+      "Em que ano foi fundada a Amazon?",
+      "1994",
+      "foi fundada a Amazon · 1994"
+    ]
+  },
+  "tech-fu lanciato Gmail in beta/did Gmail launch in beta": {
+    "es": [
+      "¿En qué año se lanzó la beta de Gmail?",
+      "2004",
+      "se lanzó la beta de Gmail · 2004"
+    ],
+    "fr": [
+      "En quelle année la bêta de Gmail a-t-elle été lancée ?",
+      "2004",
+      "la bêta de Gmail a-t-elle été lancée · 2004"
+    ],
+    "de": [
+      "In welchem Jahr startete die Betaversion von Gmail?",
+      "2004",
+      "startete die Betaversion von Gmail · 2004"
+    ],
+    "pt-BR": [
+      "Em que ano foi lançada a versão beta do Gmail?",
+      "2004",
+      "foi lançada a versão beta do Gmail · 2004"
+    ]
+  }
+}

@@ -10,10 +10,10 @@ const {
   awards,
 } = require("../game");
 const { local, bank, deal } = require("../questions");
-test("all facts bilingual, unique, enough plausible distinct slots", () => {
+test("all facts in six languages, unique, enough plausible distinct slots", () => {
   assert.ok(bank.length >= 300);
   assert.equal(new Set(bank.map((q) => q.id)).size, bank.length);
-  for (const lang of ["it", "en"])
+  for (const lang of ["it", "en", "es", "fr", "de", "pt-BR"])
     for (const item of bank) {
       const q = local(item, lang);
       assert.ok(
@@ -43,7 +43,7 @@ test("100 decks: six categories, two numbers, no repeats on rematch", () => {
     assert.equal(new Set(h).size, 12);
   }
 });
-test("duplicate numbers, split, cap and re-entry", () => {
+test("duplicate numbers, split, all-in and re-entry", () => {
   const q = { numeric: true, answer: "88", fakes: ["91", "93", "94", "95"] };
   const pool = cards(q, { a: "88", b: "ottantotto", c: "90", d: "ninety" });
   assert.equal(pool.length, 4);
@@ -55,13 +55,14 @@ test("duplicate numbers, split, cap and re-entry", () => {
     [],
     { [k]: -1 },
     { [k]: 1.2 },
-    { [k]: 11 },
-    { [k]: 6, [t]: 5 },
+    { [k]: 21 },
+    { [k]: 16, [t]: 5 },
     { missing: 3 },
     { [k]: "3" },
   ])
     assert.equal(validBets(x, pool, 20), false);
   assert.equal(validBets({ [k]: 3 }, pool, 2), false);
+  assert.ok(validBets({ [k]: 15, [t]: 5 }, pool, 20));
   const players = {};
   for (const id of "abcd") {
     players[id] = { id, name: id };
@@ -76,6 +77,7 @@ test("duplicate numbers, split, cap and re-entry", () => {
     round: 1,
   };
   const res = settle(r);
+  assert.deepEqual(res.allIns, ["a"]);
   assert.equal(players.a.fiches, 3);
   assert.equal(players.b.fiches, 30);
   assert.equal(players.c.fiches + players.d.fiches, 45);
@@ -85,4 +87,13 @@ test("duplicate numbers, split, cap and re-entry", () => {
   players.a.fiches = 5;
   settle(r);
   assert.equal(players.a.fiches, 0);
+});
+test("a guest's history excludes facts across languages when fresh facts remain", () => {
+  const { token } = require("../questions");
+  const history = new Set(deal("en", [], []).map((q) => token(q.id)));
+  for (const lang of ["it", "en", "fr", "es", "pt-BR", "de"]) {
+    const deck = deal(lang, [], [], [{ history: new Set() }, { history }]);
+    assert.ok(deck.every((q) => !history.has(token(q.id))));
+    deck.forEach((q) => history.add(token(q.id)));
+  }
 });

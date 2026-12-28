@@ -33,7 +33,7 @@ export function fx(type) {
     o.stop(when + len);
   }
 }
-export function Invite({ code, it }) {
+export function Invite({ code, t }) {
   const url = location.origin + location.pathname + "?room=" + code;
   const [qr, setQR] = useState(""),
     [msg, set] = useState("");
@@ -49,7 +49,7 @@ export function Invite({ code, it }) {
         return;
       }
       await navigator.clipboard.writeText(share ? url : code);
-      set(it ? "Copiato!" : "Copied!");
+      set(t.copied);
     } catch (e) {
       if (e.name !== "AbortError") set(share ? url : code);
     }
@@ -59,37 +59,21 @@ export function Invite({ code, it }) {
       {qr && <img src={qr} alt="QR" width="132" height="132" />}
       <div>
         <button className="button button-quiet" onClick={() => send(false)}>
-          {it ? "Copia codice" : "Copy code"}
+          {t.copy}
         </button>
         <button className="button button-primary" onClick={() => send(true)}>
-          {it ? "Condividi link" : "Share link"}
+          {t.share}
         </button>
         <p role="status">{msg}</p>
       </div>
     </div>
   );
 }
-export function Prizes({ list, it, top }) {
-  const labels = it
-    ? {
-        bluff: "Maestro del bluff",
-        correct: "Il professore",
-        gain: "Colpo grosso",
-        accuracy: "Detective",
-        lost: "Troppa fiducia",
-      }
-    : {
-        bluff: "Bluff master",
-        correct: "The professor",
-        gain: "Biggest swing",
-        accuracy: "Detective",
-        lost: "Too trusting",
-      };
+export function Prizes({ list, t, top }) {
+  const labels = { ...t, correct: t.correctPrize };
   const lines = list.map((a) =>
     a.field === "rival"
-      ? it
-        ? a.name + " ha ingannato " + a.other + " " + a.times + " volte"
-        : a.name + " fooled " + a.other + " " + a.times + " times"
+      ? t.highlightBluff(a.name, a.other) + " ×" + a.times
       : labels[a.field] +
         " · " +
         a.name +
@@ -111,10 +95,12 @@ export function Prizes({ list, it, top }) {
       g.fillText(text, 540, y, 960);
     }
     line("Fichy.", 210, 100, "#e5bd75");
-    line(it ? "IL TAVOLO HA PARLATO" : "THE TABLE HAS SPOKEN", 445, 38);
+    line(t.tableSpoken.toUpperCase(), 445, 38);
     line(top, 600, 108, "#e5bd75");
     lines.forEach((s, i) => line(s, 840 + i * 125, 49));
-    line(location.host, 1750, 45, "#e5bd75");
+    const mascot = document.querySelector(".mascot.winner");
+    if (mascot?.naturalWidth) g.drawImage(mascot, 428, 1490, 224, 220);
+    line(location.host, 1810, 45, "#e5bd75");
     c.toBlob(async (blob) => {
       if (!blob) return;
       const file = new File([blob], "Fichy.png", { type: "image/png" });
@@ -139,7 +125,7 @@ export function Prizes({ list, it, top }) {
         <p key={i}>{s}</p>
       ))}
       <button className="button button-quiet" onClick={share}>
-        {it ? "Condividi il risultato" : "Share results"}
+        {t.shareResult}
       </button>
     </section>
   );

@@ -35,7 +35,9 @@ for (const n of [2, 4, 8]) {
           known.includes(p) || rand() < 0.35
             ? pool[0]
             : wrong[Math.floor(rand() * wrong.length)];
-        bets[p.id] = { [card.id]: Math.min(p.fiches, rand() < 0.5 ? 5 : 10) };
+        bets[p.id] = {
+          [card.id]: rand() < 0.5 ? Math.ceil(p.fiches / 2) : p.fiches,
+        };
       }
       const res = settle({ round, pool, players, bets, q: {} });
       zeros += res.refills.length;

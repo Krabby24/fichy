@@ -28,8 +28,26 @@ const { chromium } = require("playwright");
     let [h, g, k, m] = pages;
     await h.goto(url);
     await h.locator(".home").waitFor();
+    await h.waitForSelector(".hero-render");
+    await h.evaluate(() =>
+      Promise.all(Array.from(document.images).map((i) => i.decode())),
+    );
+    await h.waitForTimeout(500);
     await h.screenshot({ path: "home.png" });
+    await g.goto(url);
+    await g.locator(".home").waitFor();
+    await g.waitForTimeout(460);
+    await g.screenshot({ path: "desktop.png" });
+    for (const lang of ["es", "fr", "de", "pt-BR", "en", "it"]) {
+      await g.selectOption("select", lang);
+      await g.locator(".home-controls>.button-link").click();
+      await g.locator("dialog").waitFor();
+      await g.keyboard.press("Escape");
+      await g.locator(".home-actions button").first().click();
+      await g.locator(".brand").click();
+    }
     await h.locator(".home-actions button").first().click();
+    await h.selectOption("form select", "es");
     await h.fill("input", "Marco");
     await h.locator("form button").click();
     let code = await h.innerText(".room-code");
@@ -44,6 +62,12 @@ const { chromium } = require("playwright");
     await h.locator(".invite img").waitFor();
     await h.screenshot({ path: "lobby.png" });
     await h.locator(".lobby-actions button").click();
+    await Promise.all([h, g, k].map((p) => p.locator(".vote").click()));
+    await h.waitForSelector(".vote", { state: "detached" });
+    await h.waitForSelector("#bluff-answer");
+    await h.screenshot({ path: "answer.png" });
+    h.once("dialog", (d) => d.dismiss());
+    await h.locator(".brand").click();
     for (let round = 1; round <= 6; round++) {
       await Promise.all(
         pages.map(async (p, i) => {
@@ -61,6 +85,10 @@ const { chromium } = require("playwright");
         pages.map(async (p) => {
           await p.locator(".answer-option").first().click();
           await p.locator(".chip-row button").first().click();
+          if (round === 1) {
+            await p.locator(".answer-option").nth(1).click();
+            await p.locator(".all-in").click();
+          }
           await p.locator(".bet-tray .button-primary").click();
         }),
       );
@@ -83,6 +111,9 @@ const { chromium } = require("playwright");
       );
     await h.locator(".results-actions .button-primary").click();
     await h.waitForSelector("#bluff-answer");
+    h.once("dialog", (d) => d.accept());
+    await h.locator(".brand").click();
+    await h.waitForSelector(".home");
     if (errors.length) throw Error(errors.join());
     game.close();
     console.log("OK rematch");

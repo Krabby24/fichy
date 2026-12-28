@@ -213,90 +213,15 @@ button.chip:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1p
 
 /* The playing pieces sit directly on the same felt as the rest of the page. */
 .home-art { grid-area: art; min-width: 0; align-self: center; text-align: center; }
-.home-art-scene { position: relative; isolation: isolate; height: clamp(215px, 31vw, 330px); }
-.home-art-oval {
-  position: absolute;
-  inset: 16% 4% 13%;
-  border: 1px solid var(--art-line);
-  border-radius: 50%;
-  box-shadow: 0 0 0 7px var(--art-trace);
-  transform: rotate(-8deg);
-}
-.home-art-shine {
-  position: absolute;
-  inset: 16% 4% 13%;
-  border-radius: 50%;
-  background: radial-gradient(ellipse at center, var(--art-glint), transparent 65%);
-  opacity: 0;
-  animation: table-glint 9s ease-in-out infinite;
-}
-.home-card {
-  position: absolute;
-  left: var(--card-x);
-  top: var(--card-y);
-  width: clamp(56px, 10vw, 92px);
-  aspect-ratio: .72;
-  perspective: 650px;
-  transform: translate(-50%, -50%) rotate(var(--card-angle));
-  animation: card-deal 9s ease-in-out var(--deal-delay) infinite;
-}
-.home-card-1 { --card-x: 30%; --card-y: 49%; --card-angle: -18deg; --card-spread: -15px; --deal-delay: 0ms; }
-.home-card-2 { --card-x: 50%; --card-y: 42%; --card-angle: -3deg; --card-spread: 0px; --deal-delay: 180ms; z-index: 2; }
-.home-card-3 { --card-x: 70%; --card-y: 48%; --card-angle: 17deg; --card-spread: 15px; --deal-delay: 360ms; }
-.home-card-turn { position: absolute; inset: 0; transform-style: preserve-3d; animation: card-turn 9s ease-in-out var(--deal-delay) infinite; }
-.home-card-face {
-  position: absolute; inset: 0; display: grid; place-items: center;
-  border: 1px solid var(--action-primary); border-radius: 10px;
-  backface-visibility: hidden; -webkit-backface-visibility: hidden;
-  font: 700 clamp(1.7rem, 4vw, 3rem)/1 Georgia, serif;
-  box-shadow: 0 6px 13px var(--art-shadow);
-}
-.home-card-face::before { content: ""; position: absolute; inset: 6px; border: 1px solid currentColor; border-radius: 6px; opacity: .42; }
-.home-card-back { background: repeating-linear-gradient(133deg, var(--table-surface) 0 4px, var(--table-light) 4px 5px); color: var(--action-primary); }
-.home-card-front { transform: rotateY(180deg); color: var(--ink-on-card); background: var(--card-surface); }
-.home-card-2 .home-card-front { color: var(--negative-ink); }
-.home-card-front small { position: absolute; top: 8px; left: 8px; font-size: .72rem; }
-.home-art-chip { position: absolute; z-index: 3; left: var(--chip-x); top: var(--chip-y); transform: translate(-50%, -50%) rotate(-10deg); animation: chip-tap 9s ease-in-out var(--chip-delay) infinite; }
-.home-art-chip-1 { --chip-x: 23%; --chip-y: 76%; --chip-delay: 0ms; }
-.home-art-chip-2 { --chip-x: 35%; --chip-y: 81%; --chip-delay: 170ms; }
-.home-art-chip-3 { --chip-x: 79%; --chip-y: 72%; --chip-delay: 340ms; }
-.home-motion-toggle { color: var(--muted-on-table); font-size: .75rem; }
-.home-art[data-paused=true] :is(.home-card, .home-card-turn, .home-art-shine, .home-art-chip) { animation-play-state: paused; }
-
-.answer-tile { animation: card-enter 380ms cubic-bezier(.2,.75,.25,1) both; }
-.answer-tile:nth-child(2n) { animation-delay: 35ms; }
-.answer-tile:nth-child(3n) { animation-delay: 70ms; }
-
 @keyframes screen-arrive { from { opacity: .64; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes card-enter { from { opacity: .55; translate: 0 7px; } to { opacity: 1; translate: 0 0; } }
 @keyframes result-turn { from { transform: perspective(850px) rotateX(13deg) translateY(7px); opacity: .66; } to { transform: perspective(850px) rotateX(0deg) translateY(0); opacity: 1; } }
 @keyframes score-land { 0% { scale: .88; } 65% { scale: 1.08; } 100% { scale: 1; } }
 @keyframes loading-deal { 0%, 100% { transform: translateY(0) rotate(-9deg); opacity: 1; } 50% { transform: translateY(-5px) rotate(8deg); opacity: .62; } }
-@keyframes card-deal {
-  0%, 81%, 100% { transform: translate(-50%, -50%) rotate(var(--card-angle)); }
-  25%, 61% { transform: translate(calc(-50% + var(--card-spread)), -61%) rotate(var(--card-angle)); }
-}
-@keyframes card-turn { 0%, 14%, 81%, 100% { transform: rotateY(0deg); } 30%, 58% { transform: rotateY(180deg); } }
-@keyframes chip-tap {
-  0%, 32%, 76%, 100% { transform: translate(-50%, -50%) rotate(-10deg); }
-  42% { transform: translate(-50%, -96%) rotate(49deg); }
-  53% { transform: translate(-50%, -50%) rotate(88deg); }
-}
-@keyframes table-glint {
-  0%, 20%, 62%, 100% { opacity: 0; transform: translateX(-8%); }
-  40% { opacity: .85; transform: translateX(8%); }
-}
-
 @media (max-width: 680px) {
   .table-home .table-body { width: min(100%, 420px); }
   .home { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "art" "controls"; text-align: center; }
   .home-copy .muted { margin-inline: auto; }
-  .home-art-scene { height: clamp(153px, 47vw, 215px); }
-  .home-card { width: clamp(47px, 15vw, 68px); }
-  .home-card-1 { --card-spread: -9px; }
-  .home-card-3 { --card-spread: 9px; }
-  .home-art-chip .chip { width: 35px; height: 35px; }
-  .home-art-chip .chip-face { width: 23px; height: 23px; font-size: .7rem; }
   .home-actions { display: grid; gap: 10px; justify-content: stretch; margin-top: var(--space-2); }
   .home-actions .button { width: 100%; }
   .form { max-width: none; }
@@ -304,9 +229,9 @@ button.chip:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1p
   .table-body { padding-bottom: max(22px, env(safe-area-inset-bottom)); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .table-body, .home-art-shine, .home-card, .home-card-turn, .home-art-chip,
+  .table-body,
   .answer-tile { animation: none; }
-  .home-motion-toggle { display: none; }
+
 }
 
 /* Between rounds: a small deck gathers, spreads and settles back on the felt. */

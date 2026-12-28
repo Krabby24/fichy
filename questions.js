@@ -1,5 +1,5 @@
 const bank = [...require("./bank"), ...require("./approved.json")];
-const { shuffle, norm } = require("./game");
+const { shuffle } = require("./game");
 const aliases = [
   [
     "USA",
@@ -20,7 +20,10 @@ const aliases = [
 function local(item, lang) {
   const data = item[lang],
     answer = data.answer;
-  const also = aliases.find((a) => a.includes(answer)) || [];
+  const variants = Object.values(item)
+    .filter((x) => x?.answer)
+    .map((x) => x.answer);
+  const also = aliases.find((a) => variants.some((v) => a.includes(v))) || [];
   let fakes = data.fakes;
   if (item.kind === "year" || item.kind === "count") {
     const n = Number(answer);
@@ -40,35 +43,71 @@ function local(item, lang) {
   return {
     ...data,
     id: item.id,
+    kind: item.kind,
     source: item.source,
     numeric: item.kind !== "name",
     fakes,
-    aliases: [...data.aliases, ...also, answer.replace(/^The /, "")],
+    aliases: [
+      ...data.aliases,
+      ...also,
+      ...variants,
+      answer.replace(/^The /, ""),
+    ],
   };
 }
-function deal(lang, seen, recent) {
-  const categories = [...new Set(bank.map((q) => q.cat))];
-  const pick = (kind) =>
-    shuffle(
-      categories.filter((c) =>
-        bank.some((q) => q.cat === c && q.kind === kind),
-      ),
-    );
-  const plan = shuffle([
-    pick("year")[0],
-    pick("count")[0],
-    ...pick("name").slice(0, 4),
-  ]);
-  return plan.map((cat) => {
-    const options = shuffle(bank.filter((q) => q.cat === cat));
-    const score = (q) =>
-      1000 * Number(seen.includes(q.id)) + (recent.lastIndexOf(q.id) + 1);
-    const q = options.sort((a, b) => score(a) - score(b))[0];
-    seen.push(q.id);
-    recent.push(q.id);
-    if (seen.length > 100) seen.shift();
-    if (recent.length > 100) recent.shift();
-    return local(q, lang);
-  });
+const { createHash } = require("node:crypto");
+const tokens = new Map(
+  bank.map((q) => [
+    q.id,
+    createHash("sha256").update(q.id).digest("hex").slice(0, 12),
+  ]),
+);
+const token = (id) => tokens.get(id);
+function choose(options, lang, seen, recent, players) {
+  // Prefer a new fact for everyone, then the least exposed. Break ties at random.
+  const history = new Set(seen);
+  const histories = players.map(
+    (p) => new Map([...p.history].map((id, i) => [id, i + 1])),
+  );
+  const scores = shuffle(options).map((q) => ({
+    q,
+    score:
+      (history.has(q.id) ? 100000 + seen.lastIndexOf(q.id) : 0) +
+      histories.reduce(
+        (n, h) =>
+          n +
+          (h.has(token(q.id))
+            ? 1000 + Math.min(350, h.get(token(q.id))) / 4
+            : 0),
+        0,
+      ) +
+      recent.lastIndexOf(q.id) +
+      1,
+  }));
+  const q = scores.sort((a, b) => a.score - b.score)[0].q;
+  seen.push(q.id);
+  recent.push(q.id);
+  if (seen.length > 350) seen.shift();
+  if (recent.length > 100) recent.shift();
+  return local(q, lang);
 }
-module.exports = { deal, local, bank };
+function deal(lang, seen, recent, players = []) {
+  const pool = bank.filter((q) => q[lang]);
+  const deck = [];
+  const used = new Set();
+  for (const kind of ["count", "year", "name", "name", "name", "name"]) {
+    const options = pool.filter((q) => q.kind === kind && !used.has(q.cat));
+    const q = choose(options, lang, seen, recent, players);
+    used.add(options.find((x) => x.id === q.id).cat);
+    deck.push(q);
+  }
+  return shuffle(deck);
+}
+function replace(r, recent, players) {
+  const cat = bank.find((q) => q.id === r.q.id).cat;
+  const options = bank.filter(
+    (q) => q[r.lang] && q.cat === cat && q.id !== r.q.id,
+  );
+  return choose(options, r.lang, r.seen, recent, players);
+}
+module.exports = { deal, local, bank, replace, token };
