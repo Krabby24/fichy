@@ -10,8 +10,8 @@ async function until(fn) {
   }
   throw Error("Timed out waiting for state");
 }
-async function setup(t, n, choices = [], lobby = false) {
-  const game = createGame({ log: () => {}, grace: 80 });
+async function setup(t, n, choices = [], lobby = false, custom, config) {
+  const game = createGame({ log: () => {}, grace: 80, custom });
   await new Promise((resolve) => game.server.listen(0, "127.0.0.1", resolve));
   const url = "http://127.0.0.1:" + game.server.address().port;
   const clients = [];
@@ -45,7 +45,12 @@ async function setup(t, n, choices = [], lobby = false) {
     return c;
   }
   const a = client();
-  await a.send("create", { avatar: choices[0], language: "en", name: "A" });
+  await a.send("create", {
+    avatar: choices[0],
+    language: "en",
+    name: "A",
+    custom: config,
+  });
   for (let i = 1; i < n; i++)
     await client().send("join", {
       name: "guest" + i,
@@ -270,4 +275,38 @@ test("one card and shared payout for London/Londra, with personal prompts, revea
   await until(() => c.v.results.correctAnswer === "Viena");
   assert.deepEqual(a.v.results.deltas, c.v.results.deltas);
   assert.equal(c.v.results.hint, item["pt-BR"].hint);
+});
+test("Custom: protected topic, host transfer, abort and start Classic in the same room", async (t) => {
+  const { createCustom } = require("../custom");
+  let signal;
+  const custom = createCustom({
+    folder: null,
+    generate: async (args) => {
+      signal = args.signal;
+      args.stage("checking");
+      return new Promise((_, reject) =>
+        signal.addEventListener("abort", () => reject(Error("abort")), {
+          once: true,
+        }),
+      );
+    },
+  });
+  const config = { title: "Motori", level: "fan" };
+  const {
+    clients: [a, b, c],
+  } = await setup(t, 3, [], true, custom, config);
+  await until(() => c.v?.custom?.stage === "checking");
+  assert.doesNotMatch(JSON.stringify(b.v), /Motori/);
+  assert.equal(await a.send("start"), "customPending");
+  assert.equal(await b.send("classic"), "invalid");
+  assert.equal(await a.send("leave"), null);
+  await until(() => b.v.hostId === b.v.me);
+  assert.doesNotMatch(JSON.stringify(b.v), /Motori/);
+  assert.equal(await b.send("classic"), null);
+  await until(() => !b.v.custom);
+  assert.equal(signal.aborted, true);
+  assert.equal(await b.send("start"), null);
+  await until(() => c.v.phase === "answering");
+  assert.equal(c.v.code, a.session.code);
+  assert.equal(c.v.custom, undefined);
 });

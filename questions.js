@@ -66,7 +66,8 @@ const tokens = new Map(
     createHash("sha256").update(q.id).digest("hex").slice(0, 12),
   ]),
 );
-const token = (id) => tokens.get(id);
+const token = (id) =>
+  tokens.get(id) ?? createHash("sha256").update(id).digest("hex").slice(0, 12);
 // Select in order of exposure, not by a fixed quota from a small category.
 // A year can replace an exhausted count bucket. Keep two numeric slots.
 function plan(seen, recent, players, reserved = new Set()) {
@@ -169,6 +170,6 @@ function replace(r, recent, players) {
   return record(q, r.seen, recent);
 }
 function display(q, lang) {
-  return byId.get(q.id)[lang];
+  return q.variants?.[lang] ?? byId.get(q.id)[lang];
 }
 module.exports = { deal, local, bank, replace, token, display };

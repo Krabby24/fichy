@@ -5,3 +5,4 @@ candidates.json
 *.log
 *.png
 .DS_Store
+.fichy-data/

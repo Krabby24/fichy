@@ -1,3 +1,10 @@
+import {
+  Mode,
+  Preparation,
+  ShareTheme,
+  challenge,
+  initialMode,
+} from "./Custom";
 import { Avatar, AvatarButton, preferredAvatar, saveAvatar } from "./Avatars";
 import HomeScene, { LobbyWalker } from "./HomeScene";
 import {
@@ -673,13 +680,21 @@ function HomeScreen({
 }
 
 function CreateRoomScreen({ onBack, onCreated, t }) {
+  const [mode, setMode] = useState(initialMode);
+  const valid = !mode.custom || mode.title.trim().length >= 2;
   const [name, setName] = useState("");
 
   const handleCreate = (event) => {
     event.preventDefault();
     if (!name.trim()) return;
 
-    onCreated(name.trim());
+    if (valid)
+      onCreated(
+        name.trim(),
+        mode.custom
+          ? { title: mode.title.trim(), level: mode.level }
+          : undefined,
+      );
   };
   return (
     <Table t={t} className="table-entry">
@@ -700,7 +715,12 @@ function CreateRoomScreen({ onBack, onCreated, t }) {
           maxLength={16}
           autoFocus
         />
-        <button className="button button-primary" disabled={!name.trim()}>
+        <Mode mode={mode} set={setMode} t={t} />
+        <button
+          type="submit"
+          className="button button-primary"
+          disabled={!name.trim() || !valid}
+        >
           {t.enterTable}
         </button>
       </form>
@@ -770,11 +790,12 @@ function JoinRoomScreen({ onBack, onJoined, t, lang, change }) {
   );
 }
 
-function LobbyScreen({ room, myId, onStart, onChoose, t }) {
+function LobbyScreen({ room, myId, onStart, onChoose, send, t }) {
   const avatar = room.players.find((p) => p.id === myId).avatar;
   const isHost = room.hostId === myId;
   const players = room.players || [];
-  const canStart = players.filter((p) => p.connected).length >= 2;
+  const busy = room.custom && room.custom.stage !== "ready";
+  const canStart = !busy && players.filter((p) => p.connected).length >= 2;
   const handleStart = () => {
     if (!canStart) return;
 
@@ -784,15 +805,25 @@ function LobbyScreen({ room, myId, onStart, onChoose, t }) {
     <Table t={t} label={t.playersAtTable}>
       <div className="lobby-grid">
         <section>
-          <LobbyWalker />
+          {!room.custom && <LobbyWalker />}
           <span className="eyebrow">{t.roomCode}</span>
           <h1 className="room-code">{room.code}</h1>
           <p className="muted">{t.shareCode}</p>
           <Invite code={room.code} t={t} />
-          <div className="rule-note">
-            <strong>{t.howToPlay}</strong>
-            <p>{t.howToPlayText}</p>
-          </div>
+          {room.custom ? (
+            <Preparation
+              key={String(isHost)}
+              info={room.custom}
+              host={isHost}
+              t={t}
+              send={send}
+            />
+          ) : (
+            <div className="rule-note">
+              <strong>{t.howToPlay}</strong>
+              <p>{t.howToPlayText}</p>
+            </div>
+          )}
         </section>
         <section>
           <h2 className="section-title">
@@ -813,20 +844,26 @@ function LobbyScreen({ room, myId, onStart, onChoose, t }) {
             onChoose={onChoose}
             t={t}
           />
-          <div className="actions lobby-actions">
-            {isHost ? (
-              <button
-                type="button"
-                className="button button-primary"
-                onClick={handleStart}
-                disabled={!canStart}
-              >
-                {canStart ? t.startGame : t.needTwoPlayers}
-              </button>
-            ) : (
-              <p className="muted">{t.waitingHostStart}</p>
-            )}
-          </div>
+          {!room.custom?.error && (
+            <div className="actions lobby-actions">
+              {isHost ? (
+                <button
+                  type="button"
+                  className="button button-primary"
+                  onClick={handleStart}
+                  disabled={!canStart}
+                >
+                  {busy
+                    ? t.customPending
+                    : canStart
+                      ? t.startGame
+                      : t.needTwoPlayers}
+                </button>
+              ) : (
+                <p className="muted">{t.waitingHostStart}</p>
+              )}
+            </div>
+          )}
         </section>
       </div>
     </Table>
@@ -1229,6 +1266,7 @@ function RoundLoadingScreen({ t, roomCode, round, total }) {
 }
 
 function ResultsScreen({
+  custom,
   onFlag,
   flagged,
   results,
@@ -1369,6 +1407,16 @@ function ResultsScreen({
           </span>
           <h1>{allShown ? correctAnswer : question || t.revealedAnswers}</h1>
           {allShown && hint && <p>{hint}</p>}
+          {custom && allShown && results.source && (
+            <a
+              className="fact-source"
+              href={results.source}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t.source} · {new URL(results.source).hostname} ↗
+            </a>
+          )}
           <div className="reveal-delta" aria-live="polite">
             <Avatar
               id={me.avatar}
@@ -1532,6 +1580,7 @@ function ResultsScreen({
 const CELEBRATION_RAYS = Array.from({ length: 12 }, (_, i) => i);
 
 function GameOverScreen({
+  custom,
   awards,
   canRematch,
   ranking,
@@ -1622,6 +1671,7 @@ function GameOverScreen({
           ranked
           visibleCount={visibleCount}
         />
+        {finished && custom && <ShareTheme info={custom} t={t} />}
         {finished && <Prizes top={winnerNames} t={t} list={awards} />}
         <div className="actions results-actions">
           {isHost ? (
@@ -1672,7 +1722,9 @@ export default function App() {
       : "it",
   );
   const [avatar, setAvatar] = useState(preferredAvatar);
-  const [screen, setScreen] = useState(invite ? "join" : "home");
+  const [screen, setScreen] = useState(
+    invite ? "join" : challenge ? "create" : "home",
+  );
   const [view, setView] = useState(null),
     [online, connect] = useState(false),
     [error, setError] = useState("");
@@ -1840,8 +1892,14 @@ export default function App() {
           <CreateRoomScreen
             t={t}
             onBack={back}
-            onCreated={(name) =>
-              send("create", { name, language, avatar, history: historyIds() })
+            onCreated={(name, custom) =>
+              send("create", {
+                name,
+                custom,
+                language,
+                avatar,
+                history: historyIds(),
+              })
             }
           />
         );
@@ -1879,6 +1937,7 @@ export default function App() {
       );
     }
     const props = {
+      custom: v.custom,
       t,
       roomCode: v.code,
       myId: v.me,
@@ -1892,6 +1951,7 @@ export default function App() {
     if (v.phase === "lobby")
       return (
         <LobbyScreen
+          send={send}
           {...props}
           room={v}
           onChoose={(id) => send("avatar", { avatar: id })}

@@ -4,6 +4,7 @@ import App from "./App";
 import "./styles/theme.css";
 import "./styles/game.css";
 import "./styles/beta.css";
+import "./styles/custom.css";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(

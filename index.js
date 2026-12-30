@@ -15,6 +15,7 @@ const {
 } = require("./game");
 const { deal, replace, display, token: factToken } = require("./questions");
 const { language, label, clean } = require("./answers");
+const { createCustom, settings, select } = require("./custom");
 const avatarIds = Array.from({ length: 8 }, (_, id) => id);
 
 function freeAvatars(room) {
@@ -26,6 +27,7 @@ function createGame({
   log = (x) => console.log(JSON.stringify(x)),
   seconds = rules,
   grace = 7000,
+  custom = createCustom(),
   ttl = 30 * 60 * 1000,
 } = {}) {
   const app = express(),
@@ -64,6 +66,21 @@ function createGame({
         c.isCorrect ? localized.answer : label(r.q, c.text, p.lang);
       const view = {
         me: p.id,
+        custom: r.custom
+          ? {
+              title: r.custom.titles?.[p.lang] || "",
+              level: r.custom.settings.level,
+              stage: r.custom.stage,
+              error: r.custom.error,
+              // A rejected or unmoderated title is never broadcast.
+              edit:
+                p.id === r.host &&
+                p.id === r.custom.author &&
+                r.phase === "lobby"
+                  ? r.custom.settings.title
+                  : undefined,
+            }
+          : undefined,
         code: r.code,
         hostId: r.host,
         language: p.lang,
@@ -115,7 +132,33 @@ function createGame({
       p.socket.emit("view", view);
     }
   }
+  function cancel(r) {
+    const job = r.custom;
+    if (job) {
+      job.controller?.abort();
+      job.controller = null;
+      r.custom = null;
+    }
+  }
+  function prepare(r, s, config) {
+    const attempts = r.custom?.attempts || 0;
+    cancel(r);
+    r.custom = { settings: config, attempts, author: r.host };
+    const job = r.custom,
+      start = Date.now();
+    custom.prepare(r, s.handshake.address, emit).then(() => {
+      if (job === r.custom)
+        log({
+          event: "custom",
+          level: config.level,
+          status: job.error || job.stage,
+          failedStage: job.failedStage,
+          ms: Date.now() - start,
+        });
+    });
+  }
   function remove(r) {
+    cancel(r);
     clearTimeout(r.timer);
     rooms.delete(r.code);
     for (const p of connected(r)) {
@@ -146,6 +189,7 @@ function createGame({
     r.results = null;
     r.pool = [];
     r.q = r.deck.shift();
+    if (r.custom) r.seen.push(r.q.id);
     r.played.add(r.q.id);
     for (const p of connected(r)) remember(p, r.q);
     r.phase = "answering";
@@ -226,7 +270,10 @@ function createGame({
     const at = p.offline;
     setTimeout(() => {
       if (!rooms.has(r.code) || p.connected || p.offline !== at) return;
-      if (r.phase === "lobby") delete r.players[p.id];
+      if (r.phase === "lobby") {
+        delete r.players[p.id];
+        if (!Object.keys(r.players).length) return remove(r);
+      }
       check(r);
     }, grace + 5).unref();
   }
@@ -270,6 +317,8 @@ function createGame({
           const name = typeof msg.name === "string" ? msg.name.trim() : "";
           if (!name || name.length > 16) return ack("invalid");
           if (type === "create") {
+            if (msg.custom != null && !settings(msg.custom))
+              return ack("customTopic");
             if (rooms.size >= 500) return ack("full");
             let key;
             do {
@@ -325,6 +374,8 @@ function createGame({
         r.active = Date.now();
         s.data = { room: r, player: p };
         ack(null, { token: p.token, code: r.code });
+        if (type === "create" && msg.custom != null)
+          return prepare(r, s, settings(msg.custom));
         return emit(r);
       }
       if (type === "language" && r && p.socket === s) {
@@ -345,6 +396,20 @@ function createGame({
         advance(r);
         return ack("stale");
       }
+      if (r.phase === "lobby" && p.id === r.host && r.custom) {
+        if (type === "classic") {
+          cancel(r);
+          ack(null);
+          return emit(r);
+        }
+        if (type === "retry" && r.custom.stage === "error") {
+          const config = settings(msg.custom);
+          if (!config) return ack("customTopic");
+          r.active = Date.now();
+          ack(null);
+          return prepare(r, s, config);
+        }
+      }
       if (type === "avatar" && r.phase === "lobby") {
         if (p.avatar !== msg.avatar && !freeAvatars(r).includes(msg.avatar))
           return ack("avatarTaken");
@@ -359,7 +424,10 @@ function createGame({
 
           r.swapped = true;
           r.revision++;
-          r.q = replace(r, recent, ps);
+          if (r.custom) {
+            r.q = r.spares.find((q) => q.numeric === r.q.numeric);
+            r.seen.push(r.q.id);
+          } else r.q = replace(r, recent, ps);
           r.played.add(r.q.id);
           for (const x of ps) remember(x, r.q);
           r.started = Date.now();
@@ -386,6 +454,7 @@ function createGame({
         r.phase === "results" &&
         !r.flags.has(p.id)
       ) {
+        if (r.custom && !r.flags.size) custom.flag(r.q.id);
         r.flags.add(p.id);
         log({ event: "flag", fact: r.q.id, lang: p.lang });
       } else if (
@@ -394,13 +463,36 @@ function createGame({
         ["lobby", "gameover"].includes(r.phase)
       ) {
         if (connected(r).length < 2) return ack("need");
+        let customDeck;
+        if (r.custom) {
+          if (r.custom.stage !== "ready") return ack("customPending");
+          if (r.phase === "gameover") {
+            r.phase = "lobby";
+            r.q = null;
+            r.results = null;
+            r.active = Date.now();
+            ack(null);
+            return prepare(r, s, r.custom.settings);
+          }
+          // Guests can join after the first draft. Recheck every history at start.
+          customDeck = select(r, r.custom.questions);
+          if (!customDeck) {
+            ack(null);
+            return prepare(r, s, r.custom.settings);
+          }
+        }
         for (const x of Object.values(r.players)) {
           if (x.connected) reset(x);
           else delete r.players[x.id];
         }
         r.swapped = false;
         r.played = new Set();
-        r.deck = deal("en", r.seen, recent, connected(r));
+        if (customDeck) {
+          r.deck = customDeck.deck;
+          r.spares = customDeck.spares;
+          r.custom.questions = [];
+          r.custom.attempts = 0;
+        } else r.deck = deal("en", r.seen, recent, connected(r));
         r.game++;
         r.round = 0;
         r.gameStart = Date.now();

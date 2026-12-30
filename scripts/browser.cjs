@@ -71,7 +71,7 @@ const { chromium } = require("playwright");
     await h.locator(".home-actions button").first().click();
     if (await h.locator("form select").count())
       throw Error("Shared language picker");
-    await h.fill("input", "Marco");
+    await h.fill("#host-name", "Marco");
     await h.locator("form button").click();
     let code = await h.innerText(".room-code");
     await Promise.all(

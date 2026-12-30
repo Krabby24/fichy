@@ -1,6 +1,9 @@
 # Fichy · beta privata
 Party game multilingue per 2–8 persone. Se non lo sai, inventalo: guadagni le fiches che gli altri puntano sul tuo bluff.
 
+## Fichy Custom · beta privata
+Scegli Classic o Custom quando crei la stanza. Per la modalità a tema con IA, consulta [configurazione, limiti e prove](CUSTOM.md). La chiave OpenAI serve soltanto sul server. Le regole di rotazione del catalogo qui sotto descrivono Classic.
+
 ## Prova locale indipendente
 Node.js 22 o 24 e npm. Dalla radice (dove si trova package.json):
 ```

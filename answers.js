@@ -158,6 +158,14 @@ function catalog(bank, approved = []) {
 }
 function label(q, text, lang) {
   if (q.numeric) return text;
+  if (q.variants) {
+    const value = norm(text);
+    for (const row of Object.values(q.variants)) {
+      if (norm(row.answer) === value) return q.variants[lang].answer;
+      const i = row.fakes.findIndex((x) => norm(x) === value);
+      if (i >= 0) return q.variants[lang].fakes[i];
+    }
+  }
   const kind = categories[q.cat];
   return (
     indexes[kind]?.get(norm(text))?.[lang] ??
