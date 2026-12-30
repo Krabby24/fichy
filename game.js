@@ -101,12 +101,15 @@ function reset(p) {
   });
 }
 function publicPlayers(r) {
-  return Object.values(r.players).map(({ id, name, fiches, connected }) => ({
-    id,
-    name,
-    fiches,
-    connected,
-  }));
+  return Object.values(r.players).map(
+    ({ id, name, avatar, fiches, connected }) => ({
+      id,
+      name,
+      avatar,
+      fiches,
+      connected,
+    }),
+  );
 }
 function settle(r) {
   const { players: P, pool, bets, q } = r;

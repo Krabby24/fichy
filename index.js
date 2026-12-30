@@ -15,6 +15,13 @@ const {
 } = require("./game");
 const { deal, replace, display, token: factToken } = require("./questions");
 const { language, label, clean } = require("./answers");
+const avatarIds = Array.from({ length: 8 }, (_, id) => id);
+
+function freeAvatars(room) {
+  const taken = new Set(Object.values(room.players).map((p) => p.avatar));
+  return avatarIds.filter((id) => !taken.has(id));
+}
+
 function createGame({
   log = (x) => console.log(JSON.stringify(x)),
   seconds = rules,
@@ -60,6 +67,7 @@ function createGame({
         code: r.code,
         hostId: r.host,
         language: p.lang,
+        alternateAvatar: r.phase === "lobby" && p.alternateAvatar,
         players,
         phase: r.phase,
         round: r.round,
@@ -287,10 +295,16 @@ function createGame({
           }
           if (!r) return ack("missing");
           if (r.phase !== "lobby") return ack("started");
-          if (Object.keys(r.players).length >= 8) return ack("full");
+          const free = freeAvatars(r);
+          if (!free.length) return ack("full");
           if (Object.values(r.players).some((x) => norm(x.name) === norm(name)))
             return ack("name");
-          p = { name, id: randomUUID(), token: randomUUID() };
+          const avatar = free.includes(msg.avatar)
+            ? msg.avatar
+            : free[randomInt(free.length)];
+          p = { name, avatar, id: randomUUID(), token: randomUUID() };
+          p.alternateAvatar =
+            avatarIds.includes(msg.avatar) && msg.avatar !== avatar;
           p.history = new Set(
             Array.isArray(msg.history)
               ? msg.history
@@ -331,7 +345,12 @@ function createGame({
         advance(r);
         return ack("stale");
       }
-      if (type === "seen") {
+      if (type === "avatar" && r.phase === "lobby") {
+        if (p.avatar !== msg.avatar && !freeAvatars(r).includes(msg.avatar))
+          return ack("avatarTaken");
+        p.avatar = msg.avatar;
+        p.alternateAvatar = false;
+      } else if (type === "seen") {
         if (!voting(r) || r.votes.has(p.id)) return ack("stale");
         r.votes.add(p.id);
         const ps = connected(r);

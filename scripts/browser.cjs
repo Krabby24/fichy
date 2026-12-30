@@ -34,13 +34,13 @@ const { chromium } = require("playwright");
     );
     await h.waitForSelector(".hero-render.running");
     await h.locator(".still-life").click();
-    const paused = await h.locator(".hero-render").evaluate((el) =>
-      el
-        .getAnimations({ subtree: true })
-        .filter((x) => x.effect.target.matches("[data-drop]"))
-        .every((a) => a.playState === "paused"),
-    );
-    if (!paused) throw Error("Stack animation did not pause");
+    const paused = await h.locator(".hero-render").evaluate((el) => {
+      const jobs = el.getAnimations({ subtree: true });
+      return jobs.length > 0 && jobs.every((a) => a.playState === "paused");
+    });
+    if (!paused) throw Error("Home animation did not pause");
+    if (await h.evaluate(() => document.body.scrollWidth > innerWidth))
+      throw Error("Home overflow");
     await h.locator(".still-life").click();
     await h.waitForTimeout(500);
     await h.screenshot({ path: "home.png" });
@@ -50,12 +50,24 @@ const { chromium } = require("playwright");
     await g.screenshot({ path: "desktop.png" });
     for (const lang of ["es", "fr", "de", "pt-BR", "en", "it"]) {
       await g.selectOption("select", lang);
-      await g.locator(".home-controls>.button-link").click();
+      await g.locator(".home-extras>.button-link").click();
       await g.locator("dialog").waitFor();
       await g.keyboard.press("Escape");
       await g.locator(".home-actions button").first().click();
       await g.locator(".brand").click();
     }
+    await h.locator(".avatar-button").click();
+    await h.waitForFunction(
+      () =>
+        document.querySelectorAll(".avatar-grid img").length === 8 &&
+        [...document.querySelectorAll(".avatar-grid img")].every(
+          (i) => i.naturalWidth > 0,
+        ),
+    );
+    await h.screenshot({ path: "picker.png" });
+    await h.locator(".avatar-grid button").first().click();
+    await h.reload();
+    await h.waitForSelector(".avatar-button img[src='/avatar-0.webp']");
     await h.locator(".home-actions button").first().click();
     if (await h.locator("form select").count())
       throw Error("Shared language picker");
@@ -72,6 +84,14 @@ const { chromium } = require("playwright");
       }),
     );
     await h.locator(".invite img").waitFor();
+    await h.waitForSelector(".is-me img[src='/avatar-0.webp']");
+    await k.locator(".avatar-button").click();
+    if ((await k.locator(".avatar-grid button:disabled").count()) !== 3)
+      throw Error("Occupied avatars not disabled");
+    await k
+      .locator(".avatar-grid button:enabled[aria-pressed=false]")
+      .first()
+      .click();
     await h.screenshot({ path: "lobby.png" });
     await h.locator(".lobby-actions button").click();
     await Promise.all([h, g, k].map((p) => p.locator(".vote").click()));
@@ -124,6 +144,43 @@ const { chromium } = require("playwright");
       if (round === 1) {
         await k.reload();
         await k.waitForSelector(".round-show");
+      }
+      await Promise.all(
+        pages.map(async (p) => {
+          await p.waitForSelector(".my-position strong");
+          const valid = await p.evaluate(() => {
+            const rank = Number.parseInt(
+              document.querySelector(".my-position strong").textContent,
+              10,
+            );
+            const row = document.querySelector(".payout-accounts .is-me");
+            const avatar = document.querySelector(".reveal-delta img");
+            return (
+              rank === Number(row.querySelector(".player-rank").textContent) &&
+              avatar.naturalWidth > 0 &&
+              avatar.src === row.querySelector("img").src &&
+              document.body.scrollWidth <= innerWidth
+            );
+          });
+          if (!valid) throw Error("Results rank, avatar or overflow");
+        }),
+      );
+      if (round === 1) {
+        await h.screenshot({ path: "reveal.png", fullPage: true });
+        await k.screenshot({ path: "tinyReveal.png", fullPage: true });
+        await g.screenshot({ path: "desktopReveal.png", fullPage: true });
+        if (
+          !(await h
+            .locator(".results-actions .button-primary")
+            .evaluate(
+              (el) =>
+                el.getBoundingClientRect().bottom <= innerHeight &&
+                el.getBoundingClientRect().bottom <=
+                  document.querySelector(".result-grid").getBoundingClientRect()
+                    .top,
+            ))
+        )
+          throw Error("Host action too low");
       }
       await h.locator(".results-actions button.button-primary").click();
       console.log("Round", round);

@@ -103,9 +103,9 @@ h2 { line-height: 1.2; }
 .player { min-width: 0; display: flex; align-items: center; gap: var(--space-2); padding: var(--space-2); background: var(--bar-surface); border: 1px solid transparent; border-radius: var(--radius-control); }
 .player.is-first, .player.is-me { border-color: var(--line); }
 .player.is-first .player-rank { color: var(--action-primary); }
-.player-rank, .player-avatar { flex: none; font-size: .8rem; font-weight: 800; }
+.player-rank { flex: none; font-size: .8rem; font-weight: 800; }
 .player-rank { font-variant-numeric: tabular-nums; }
-.player-avatar { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--card-surface); color: var(--ink-on-card); }
+
 .player-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .player-name small, .offline-tag { color: var(--muted-on-table); }
 .host-tag, .offline-tag { display: inline-block; margin-left: var(--space-1); font-size: .7rem; }
@@ -334,9 +334,9 @@ button.chip:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1p
   .payout-accounts { grid-row: 1; }
   .payout-accounts .players { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
   .payout-accounts .player { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 6px; padding: 5px 7px; }
-  .payout-accounts .player-rank, .payout-accounts .player-avatar { display: none; }
-  .payout-accounts .player-name { font-size: .82rem; }
-  .payout-accounts .player-account { grid-column: 2; grid-row: 1; }
-  .payout-accounts .delta { grid-row: 2; justify-self: start; }
+  .payout-accounts .player-rank { display: none; }
+  .payout-accounts .player-name { font-size: .82rem; grid-column:1 / -1; grid-row:1; }
+  .payout-accounts .player-account { grid-column: 2; grid-row: 2; }
+  .payout-accounts .delta { grid-row: 3; grid-column: 2; justify-self: start; }
 }
 @media (prefers-reduced-motion: reduce) { .rank-spotlight { animation: none; } }

@@ -27,7 +27,15 @@
     "invalid": "Azione non valida",
     "stale": "Il turno è cambiato",
     "network": "Connessione interrotta. Riprova.",
-    "digits": "Solo cifre"
+    "digits": "Solo cifre",
+    "createAvatar": "Crea avatar",
+    "changeAvatar": "Cambia avatar",
+    "chooseAvatar": "Scegli il tuo avatar",
+    "randomAvatar": "Casuale",
+    "avatarTaken": "Avatar già scelto. Scegline un altro.",
+    "avatarAlternate": "Il tuo avatar era già preso. Te ne abbiamo assegnato uno libero.",
+    "position": "Posizione",
+    "avatarNames": "Re|Detective|Dandy|Diva|Mago|DJ|Cowgirl|Capitano"
   },
   "en": {
     "seen": "Seen it? Swap",
@@ -57,7 +65,15 @@
     "invalid": "Invalid action",
     "stale": "Turn changed",
     "network": "Connection lost. Try again.",
-    "digits": "Digits only"
+    "digits": "Digits only",
+    "createAvatar": "Create avatar",
+    "changeAvatar": "Change avatar",
+    "chooseAvatar": "Choose your avatar",
+    "randomAvatar": "Random",
+    "avatarTaken": "Avatar taken. Choose another.",
+    "avatarAlternate": "Your avatar was taken, so we assigned you an available one.",
+    "position": "Rank",
+    "avatarNames": "King|Detective|Dandy|Diva|Wizard|DJ|Cowgirl|Captain"
   },
   "es": {
     "seen": "¿Ya la viste? Cambiar",
@@ -178,7 +194,15 @@
     "tutorialBluff": "FAROL",
     "tutorialBluffText": "Haz que apuesten por tu mentira.",
     "tutorialEnd": "Empiezas con 20. Si llegas a cero, recibes 3 para la siguiente ronda. Gana quien más tenga tras 6 rondas.",
-    "digits": "Solo cifras"
+    "digits": "Solo cifras",
+    "createAvatar": "Crear avatar",
+    "changeAvatar": "Cambiar avatar",
+    "chooseAvatar": "Elige tu avatar",
+    "randomAvatar": "Al azar",
+    "avatarTaken": "Avatar ocupado. Elige otro.",
+    "avatarAlternate": "Tu avatar ya estaba ocupado. Te asignamos uno libre.",
+    "position": "Puesto",
+    "avatarNames": "Rey|Detective|Galán|Diva|Mago|DJ|Vaquera|Capitán"
   },
   "fr": {
     "seen": "Déjà vue ? Changer",
@@ -299,7 +323,15 @@
     "tutorialBluff": "BLUFFE",
     "tutorialBluffText": "Fais miser les autres sur ton mensonge.",
     "tutorialEnd": "Tu commences avec 20. À zéro, tu reçois 3 jetons pour la manche suivante. Après 6 manches, le plus riche gagne.",
-    "digits": "Chiffres uniquement"
+    "digits": "Chiffres uniquement",
+    "createAvatar": "Créer un avatar",
+    "changeAvatar": "Changer d’avatar",
+    "chooseAvatar": "Choisis ton avatar",
+    "randomAvatar": "Au hasard",
+    "avatarTaken": "Avatar déjà pris. Choisis-en un autre.",
+    "avatarAlternate": "Ton avatar était déjà pris. On t’en a attribué un autre.",
+    "position": "Place",
+    "avatarNames": "Roi|Détective|Dandy|Diva|Mage|DJ|Cowgirl|Capitaine"
   },
   "de": {
     "seen": "Schon gesehen? Wechseln",
@@ -420,7 +452,15 @@
     "tutorialBluff": "BLUFF",
     "tutorialBluffText": "Lass andere auf deine Lüge setzen.",
     "tutorialEnd": "Du startest mit 20. Bei null bekommst du 3 für die nächste Runde. Nach 6 Runden gewinnen die meisten Chips.",
-    "digits": "Nur Ziffern"
+    "digits": "Nur Ziffern",
+    "createAvatar": "Avatar erstellen",
+    "changeAvatar": "Avatar ändern",
+    "chooseAvatar": "Wähle deinen Avatar",
+    "randomAvatar": "Zufällig",
+    "avatarTaken": "Avatar vergeben. Wähle einen anderen.",
+    "avatarAlternate": "Dein Avatar war schon vergeben. Du hast einen freien bekommen.",
+    "position": "Platz",
+    "avatarNames": "König|Detektiv|Dandy|Diva|Zauberer|DJ|Cowgirl|Kapitän"
   },
   "pt-BR": {
     "seen": "Já viu? Trocar",
@@ -541,6 +581,14 @@
     "tutorialBluff": "BLEFE",
     "tutorialBluffText": "Faça os outros apostarem na sua mentira.",
     "tutorialEnd": "Comece com 20. Se zerar, receba 3 para a próxima rodada. Após 6 rodadas, vence quem tiver mais fichas.",
-    "digits": "Apenas dígitos"
+    "digits": "Apenas dígitos",
+    "createAvatar": "Criar avatar",
+    "changeAvatar": "Trocar avatar",
+    "chooseAvatar": "Escolha seu avatar",
+    "randomAvatar": "Aleatório",
+    "avatarTaken": "Avatar em uso. Escolha outro.",
+    "avatarAlternate": "Seu avatar já estava em uso. Você recebeu um disponível.",
+    "position": "Posição",
+    "avatarNames": "Rei|Detetive|Dândi|Diva|Mago|DJ|Vaqueira|Capitão"
   }
 }

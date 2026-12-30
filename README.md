@@ -21,6 +21,8 @@ Sei round (40 s + 30 s). Si parte da 20 e si può puntare tutto anche sulla prop
 
 Il logo torna alla home con conferma a partita in corso. Il tema musicale è attivo di default per chi crea la stanza, con controlli locali separati da quelli degli effetti. Il browser potrebbe richiedere un tocco per avviare il suono. La mascotte è assente in risposta e puntata. Toccando le carte nella home si sospende il movimento.
 
+**Avatar e classifica.** Dalla home puoi scegliere uno degli otto personaggi o lasciare “Casuale”. La preferenza della home rimane nel browser. In ogni stanza il server assegna un avatar libero se non hai scelto o se il preferito è già in uso. Anche chi entra con QR può cambiare personaggio nella sala d’attesa per quel tavolo. L’avatar resta lo stesso durante la partita, alla riconnessione e nella rivincita. Dopo ogni round la posizione personale è calcolata sui saldi aggiornati: a parità di fiches si condivide la posizione (1, 1, 3). L’host prosegue dal pulsante sotto la risposta corretta.
+
 ## Contenuti
 facts.json: gruppi con riferimento editoriale indicativo, tipo, righe [id, domanda IT, domanda EN, risposta IT, risposta EN, nota IT, nota EN]. I riferimenti sono indici di partenza: prima del lancio verificare singoli fatti, alias, distrattori, difficoltà e traduzioni. La copertura delle equivalenze non è universale. Le scelte di riserva derivano da alternative per categoria e numeri vicini, non da giocatori fittizi. translations.json aggiunge ES, FR, DE e PT-BR agli stessi ID.
 

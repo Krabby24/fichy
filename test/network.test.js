@@ -10,7 +10,7 @@ async function until(fn) {
   }
   throw Error("Timed out waiting for state");
 }
-async function setup(t, n) {
+async function setup(t, n, choices = [], lobby = false) {
   const game = createGame({ log: () => {}, grace: 80 });
   await new Promise((resolve) => game.server.listen(0, "127.0.0.1", resolve));
   const url = "http://127.0.0.1:" + game.server.address().port;
@@ -45,21 +45,44 @@ async function setup(t, n) {
     return c;
   }
   const a = client();
-  await a.send("create", { language: "en", name: "A" });
+  await a.send("create", { avatar: choices[0], language: "en", name: "A" });
   for (let i = 1; i < n; i++)
     await client().send("join", {
       name: "guest" + i,
+      avatar: choices[i],
       code: a.session.code,
       language: "en",
     });
   await until(() => a.v?.players.length === n);
+  if (lobby) return { clients, client, game };
   await a.send("start");
   await until(() => clients.every((c) => c.v?.phase === "answering"));
   return { clients, client, game };
 }
+test("avatar choices, duplicate preferences and lobby changes", async (t) => {
+  const {
+    clients: [a, b, c],
+  } = await setup(t, 3, [0, 0, -1], true);
+  await until(() => c.v?.players.length === 3);
+  assert.equal(a.v.players[0].avatar, 0);
+  assert.equal(b.v.alternateAvatar, true);
+  const taken = a.v.players.map((p) => p.avatar);
+  assert.equal(new Set(taken).size, 3);
+  assert.ok(taken.every((x) => Number.isInteger(x) && x >= 0 && x < 8));
+  assert.equal(await b.send("avatar", { avatar: 0 }), "avatarTaken");
+  const free = [1, 2, 3].find((id) => !taken.includes(id));
+  assert.equal(await b.send("avatar", { avatar: free }), null);
+  await until(() => c.v.players[1].avatar === free);
+  assert.equal(b.v.alternateAvatar, false);
+  await a.send("start");
+  await until(() => b.v.phase === "answering");
+  assert.equal(await b.send("avatar", { avatar: taken[1] }), "invalid");
+});
 for (const n of [2, 8])
   test("full match and rematch with " + n, async (t) => {
     const { clients } = await setup(t, n);
+    const avatars = clients[0].v.players.map((p) => p.avatar);
+    assert.equal(new Set(avatars).size, n);
     for (let i = 1; i <= 6; i++) {
       await until(() =>
         clients.every((c) => c.v.phase === "answering" && c.v.round === i),
@@ -89,6 +112,10 @@ for (const n of [2, 8])
     await until(() => clients.every((c) => c.v.phase === "gameover"));
     await clients[0].send("start");
     await until(() => clients.every((c) => c.v.game === 2));
+    assert.deepEqual(
+      clients[0].v.players.map((p) => p.avatar),
+      avatars,
+    );
     assert.ok(clients[0].v.players.every((p) => p.fiches === 20));
   });
 test("resume preserves identity, submitted action and remaining time; transfer host and skip offline", async (t) => {
@@ -102,6 +129,10 @@ test("resume preserves identity, submitted action and remaining time; transfer h
   await back.send("resume", b.session);
   await until(() => back.v);
   assert.equal(back.v.me, b.v.me);
+  assert.deepEqual(
+    back.v.players.map((p) => p.avatar),
+    b.v.players.map((p) => p.avatar),
+  );
   assert.ok(back.v.submitted);
   assert.ok(back.v.remaining < b.v.remaining);
   a.s.disconnect();

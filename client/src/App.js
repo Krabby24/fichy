@@ -1,3 +1,4 @@
+import { Avatar, AvatarButton, preferredAvatar, saveAvatar } from "./Avatars";
 import HomeScene, { LobbyWalker } from "./HomeScene";
 import {
   HomeAction,
@@ -285,9 +286,6 @@ const TRANSLATIONS = {
 };
 
 translate(TRANSLATIONS);
-function getInitial(name) {
-  return name ? name.charAt(0).toUpperCase() : "?";
-}
 function formatDelta(d) {
   if (d > 0) return `+${d}`;
   if (d < 0) return `${d}`;
@@ -418,16 +416,7 @@ function PlayerList({
               ).padStart(2, "0")}
             </span>
           )}
-          <span
-            style={{
-              background:
-                "hsl(" + ((p.id.charCodeAt(1) * 23) % 360) + " 55% 79%)",
-            }}
-            className="player-avatar"
-            aria-hidden="true"
-          >
-            {getInitial(p.name)}
-          </span>
+          <Avatar className="player-avatar" id={p.avatar} />
           <span className="player-name">
             {p.name}
             {p.id === myId && <small> ({t.youLower})</small>}
@@ -609,8 +598,17 @@ function HomeTableArt({ paused, t, onToggle }) {
   );
 }
 
-function HomeScreen({ onHost, onJoin, language, onLanguageChange, t }) {
+function HomeScreen({
+  avatar,
+  onChoose,
+  onHost,
+  onJoin,
+  language,
+  onLanguageChange,
+  t,
+}) {
   const [tutorialOpen, setTutorialOpen] = useState(false);
+  const [choosing, setChoosing] = useState(false);
   const [motionPaused, setMotionPaused] = useState(false);
   const languagePicker = (
     <Language
@@ -628,7 +626,7 @@ function HomeScreen({ onHost, onJoin, language, onLanguageChange, t }) {
           <p className="muted">{t.tutorialIntroSubtitle}</p>
         </div>
         <HomeTableArt
-          paused={motionPaused || tutorialOpen}
+          paused={motionPaused || tutorialOpen || choosing}
           t={t}
           onToggle={() => setMotionPaused((value) => !value)}
         />
@@ -649,13 +647,21 @@ function HomeScreen({ onHost, onJoin, language, onLanguageChange, t }) {
               {t.joinRoom}
             </button>
           </div>
-          <button
-            type="button"
-            className="button button-link"
-            onClick={() => setTutorialOpen(true)}
-          >
-            {t.tutorialButton}
-          </button>
+          <div className="home-extras">
+            <AvatarButton
+              current={avatar}
+              onChoose={onChoose}
+              t={t}
+              onOpenChange={setChoosing}
+            />
+            <button
+              type="button"
+              className="button button-link"
+              onClick={() => setTutorialOpen(true)}
+            >
+              {t.tutorialButton}
+            </button>
+          </div>
           <p className="home-info">{t.homeInfo}</p>
         </div>
       </section>
@@ -764,7 +770,8 @@ function JoinRoomScreen({ onBack, onJoined, t, lang, change }) {
   );
 }
 
-function LobbyScreen({ room, myId, onStart, t }) {
+function LobbyScreen({ room, myId, onStart, onChoose, t }) {
+  const avatar = room.players.find((p) => p.id === myId).avatar;
   const isHost = room.hostId === myId;
   const players = room.players || [];
   const canStart = players.filter((p) => p.connected).length >= 2;
@@ -795,6 +802,15 @@ function LobbyScreen({ room, myId, onStart, t }) {
             players={players}
             myId={myId}
             hostId={room.hostId}
+            t={t}
+          />
+          {room.alternateAvatar && (
+            <p className="muted avatar-note">{t.avatarAlternate}</p>
+          )}
+          <AvatarButton
+            current={avatar}
+            players={players}
+            onChoose={onChoose}
             t={t}
           />
           <div className="actions lobby-actions">
@@ -1319,6 +1335,8 @@ function ResultsScreen({
     return "";
   };
   const board = [...players].sort((a, b) => b.fiches - a.fiches);
+  const me = board.find((p) => p.id === myId);
+  const position = board.findIndex((p) => p.fiches === me.fiches) + 1;
   const initialBalances = new Map(
     (startingPlayers || []).map((player) => [player.id, player.fiches]),
   );
@@ -1346,26 +1364,67 @@ function ResultsScreen({
         data-stage={settled ? "settled" : sequence.phase}
       >
         <div className="reveal">
-          {settled && results.allIns.length > 0 && (
-            <div className="all-in-show">
-              ALL-IN · {formatNameList(results.allIns, t.locale)}
-            </div>
-          )}
           <span className="eyebrow">
             {allShown ? t.answerWas : t.tableVerdict}
           </span>
           <h1>{allShown ? correctAnswer : question || t.revealedAnswers}</h1>
           {allShown && hint && <p>{hint}</p>}
-          {settled && myDelta !== 0 && (
-            <p className="reveal-delta">
-              <Mascot mood={myDelta > 0 ? "cheer" : "oops"} />
-              {t.you}{" "}
-              <span
-                className={myDelta > 0 ? "delta delta-pos" : "delta delta-neg"}
-              >
-                {formatDelta(myDelta)}
-              </span>
-            </p>
+          <div className="reveal-delta" aria-live="polite">
+            <Avatar
+              id={me.avatar}
+              className={
+                settled
+                  ? myDelta > 0
+                    ? "cheer"
+                    : myDelta < 0
+                      ? "oops"
+                      : ""
+                  : ""
+              }
+            />
+            <strong>{t.you}</strong>
+            {settled && (
+              <>
+                <span
+                  className={
+                    "delta " +
+                    (myDelta > 0 ? "delta-pos" : myDelta < 0 ? "delta-neg" : "")
+                  }
+                >
+                  {formatDelta(myDelta)}
+                </span>
+                <span className="my-position">
+                  {t.position}{" "}
+                  <strong>
+                    {position}
+                    {t.locale.startsWith("it") ? "°" : ""} / {board.length}
+                  </strong>
+                </span>
+              </>
+            )}
+          </div>
+        </div>
+        <div className="actions results-actions">
+          {isHost ? (
+            <button
+              type="button"
+              className="button button-primary"
+              onClick={handleNext}
+              disabled={!settled}
+            >
+              {isLastRound ? t.finalResults : t.nextRound}
+            </button>
+          ) : (
+            <p className="muted">{t.waitingHost}</p>
+          )}
+          {!settled && (
+            <button
+              type="button"
+              className="button button-link"
+              onClick={() => setSkipped(true)}
+            >
+              {t.skipAnimation}
+            </button>
           )}
         </div>
         <div className="result-grid cinematic-grid">
@@ -1420,6 +1479,11 @@ function ResultsScreen({
           </section>
           <section className="result-section payout-accounts">
             <h2 className="section-title">{t.chipAccounts}</h2>
+            {settled && results.allIns.length > 0 && (
+              <div className="all-in-show">
+                ALL-IN · {formatNameList(results.allIns, t.locale)}
+              </div>
+            )}
             <PlayerList
               players={shownPlayers}
               myId={myId}
@@ -1460,29 +1524,6 @@ function ResultsScreen({
             </button>
           </>
         )}
-        <div className="actions results-actions">
-          {isHost ? (
-            <button
-              type="button"
-              className="button button-primary"
-              onClick={handleNext}
-              disabled={!settled}
-            >
-              {isLastRound ? t.finalResults : t.nextRound}
-            </button>
-          ) : (
-            <p className="muted">{t.waitingHost}</p>
-          )}
-          {!settled && (
-            <button
-              type="button"
-              className="button button-link"
-              onClick={() => setSkipped(true)}
-            >
-              {t.skipAnimation}
-            </button>
-          )}
-        </div>
       </div>
     </Table>
   );
@@ -1630,6 +1671,7 @@ export default function App() {
       ? localStorage.getItem(LANGUAGE_STORAGE_KEY)
       : "it",
   );
+  const [avatar, setAvatar] = useState(preferredAvatar);
   const [screen, setScreen] = useState(invite ? "join" : "home");
   const [view, setView] = useState(null),
     [online, connect] = useState(false),
@@ -1799,7 +1841,7 @@ export default function App() {
             t={t}
             onBack={back}
             onCreated={(name) =>
-              send("create", { name, language, history: historyIds() })
+              send("create", { name, language, avatar, history: historyIds() })
             }
           />
         );
@@ -1811,12 +1853,23 @@ export default function App() {
             t={t}
             onBack={back}
             onJoined={(name, code) =>
-              send("join", { name, code, language, history: historyIds() })
+              send("join", {
+                name,
+                code,
+                language,
+                avatar,
+                history: historyIds(),
+              })
             }
           />
         );
       return (
         <HomeScreen
+          avatar={avatar}
+          onChoose={(id) => {
+            setAvatar(id);
+            saveAvatar(id);
+          }}
           t={t}
           language={lang}
           onLanguageChange={setLanguage}
@@ -1837,7 +1890,14 @@ export default function App() {
       timeTotal: v.duration,
     };
     if (v.phase === "lobby")
-      return <LobbyScreen {...props} room={v} onStart={() => send("start")} />;
+      return (
+        <LobbyScreen
+          {...props}
+          room={v}
+          onChoose={(id) => send("avatar", { avatar: id })}
+          onStart={() => send("start")}
+        />
+      );
     if (dealing && v.phase === "answering")
       return <RoundLoadingScreen {...props} />;
     if (v.phase === "answering")
