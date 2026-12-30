@@ -5,6 +5,7 @@ const { topic, hash, live, fail, leaks } = require("./custom-ai");
 const { token } = require("./questions");
 const { languages } = require("./answers");
 
+const { starter } = require("./custom-seeds");
 function settings(x) {
   const title = topic(x?.title);
   return title && ["fan", "expert"].includes(x.level)
@@ -20,7 +21,7 @@ function fresh(room, questions) {
   );
 }
 function compatible(x, y) {
-  if (x.id === y.id || x.angle === y.angle) return false;
+  if (x.id === y.id) return false;
   return languages.every((l) => {
     const a = x.variants[l],
       b = y.variants[l];
@@ -32,43 +33,51 @@ function compatible(x, y) {
     );
   });
 }
-// Choose four of each type (one spare per type). Backtrack instead of
-// letting the first pick accidentally exhaust a scarce subtopic.
+// A complete game needs six cards. Choose replacements only after that succeeds.
 function select(room, questions) {
   const options = shuffle(fresh(room, questions));
-  const nums = options.filter((q) => q.numeric),
-    text = options.filter((q) => !q.numeric);
-  if (nums.length < 4 || text.length < 4) return null;
-  let budget = 6000;
+  const nums = options.filter((q) => q.numeric);
+  const text = options.filter((q) => !q.numeric);
+  if (nums.length < 3 || text.length < 3) return null;
   const graph = new Map();
   function pair(x, y) {
     const key = x.id + ":" + y.id;
     if (!graph.has(key)) graph.set(key, compatible(x, y));
     return graph.get(key);
   }
-  function search(chosen, start, years) {
-    if (chosen.length === 8) return chosen;
-    const pool = chosen.length < 4 ? nums : text;
-    for (let i = start; i <= pool.length - (4 - (chosen.length % 4)); i++) {
-      if (--budget < 0) return null;
-      const q = pool[i];
-      if (q.kind === "year" && years >= 2) continue;
-      if (!chosen.every((other) => pair(q, other))) continue;
-      const found = search(
-        [...chosen, q],
-        chosen.length === 3 ? 0 : i + 1,
-        years + Number(q.kind === "year"),
-      );
-      if (found) return found;
+  for (const diverse of [true, false]) {
+    let budget = 6000;
+    function search(chosen, start) {
+      if (chosen.length === 6) return chosen;
+      const pool = chosen.length < 3 ? nums : text;
+      for (let i = start; i <= pool.length - (3 - (chosen.length % 3)); i++) {
+        if (--budget < 0) return null;
+        const q = pool[i];
+        if (
+          diverse &&
+          q.kind === "year" &&
+          chosen.filter((x) => x.kind === "year").length >= 2
+        )
+          continue;
+        if (
+          !chosen.every(
+            (other) => (!diverse || q.angle !== other.angle) && pair(q, other),
+          )
+        )
+          continue;
+        const found = search([...chosen, q], chosen.length === 2 ? 0 : i + 1);
+        if (found) return found;
+      }
     }
-    return null;
+    const deck = search([], 0);
+    if (deck) {
+      const spares = [nums, text]
+        .map((pool) => pool.find((q) => deck.every((other) => pair(q, other))))
+        .filter(Boolean);
+      return { deck: shuffle(deck), spares };
+    }
   }
-  const picked = search([], 0, 0);
-  if (!picked) return null;
-  return {
-    deck: shuffle([...picked.slice(0, 3), ...picked.slice(4, 7)]),
-    spares: [picked[3], picked[7]],
-  };
+  return null;
 }
 function limit(name, fallback) {
   const value = Number(process.env[name]);
@@ -110,7 +119,12 @@ function archive(folder, daily) {
     read: (key) =>
       transaction((s) => {
         const entry = s.entries[key];
-        return { value: entry && entry.expires > Date.now() ? entry : null };
+        return {
+          value: {
+            entry: entry && entry.expires > Date.now() ? entry : null,
+            flags: new Set(s.flags || []),
+          },
+        };
       }),
     reserve: () =>
       transaction((s) => {
@@ -144,6 +158,7 @@ function archive(folder, daily) {
       }),
     flag: (id) =>
       transaction((s) => {
+        s.flags = [...new Set([...(s.flags || []), id])].slice(-1600);
         for (const e of Object.values(s.entries))
           e.questions = e.questions.filter((q) => q.id !== id);
         return { write: true };
@@ -158,7 +173,8 @@ function createCustom({
   timeout = 120000,
 } = {}) {
   const store = archive(folder, daily),
-    usage = new Map();
+    usage = new Map(),
+    pending = new Set();
   let active = 0;
   function admit(ip) {
     const now = Date.now();
@@ -176,6 +192,7 @@ function createCustom({
     const ctrl = new AbortController();
     job.controller = ctrl;
     job.error = null;
+    const stats = (job.stats = { requests: 0 });
     job.failedStage = undefined;
     job.questions = [];
     const current = () => room.custom === job && job.controller === ctrl;
@@ -190,40 +207,66 @@ function createCustom({
     let timer,
       charged = false;
     try {
-      const cached = await store.read(key);
+      const { entry: cached, flags } = await store.read(key);
       if (!current()) return;
-      let batch = cached;
-      if (!batch || !select(room, batch.questions)) {
+      const local = starter(title, level);
+      const combine = (entry) => {
+        const ids = new Set(flags);
+        const texts = new Set();
+        return [
+          ...(local?.questions || []),
+          ...(entry?.questions || []),
+        ].filter((q) => {
+          if (ids.has(q.id) || texts.has(norm(q.question))) return false;
+          ids.add(q.id);
+          texts.add(norm(q.question));
+          return true;
+        });
+      };
+      let questions = combine(cached);
+      let titles = local?.titles || cached?.titles;
+      stats.origin = local ? "starter" : "cache";
+      if (!select(room, questions)) {
+        if (job.cacheOnly || (!job.refill && (local || cached)))
+          fail("customFresh");
         if (!generate) fail("customOffline");
-        if (job.attempts >= 3) fail("customLimit");
+        if (job.attempts >= 3 || pending.has(key)) fail("customLimit");
         admit(ip);
         charged = true;
+        pending.add(key);
         active++;
         job.attempts++;
         await store.reserve();
         ctrl.signal.throwIfAborted();
-        const avoid = (cached?.questions || []).map((q) => q.question);
+        const avoid = questions.map((q) => q.question);
+        stats.origin = "generation";
         const deadline = new Promise((_, reject) => {
           timer = setTimeout(() => reject(new Error("timeout")), timeout);
         });
         const next = await Promise.race([
-          generate({ title, level, avoid, signal: ctrl.signal, stage }),
+          generate({ title, level, avoid, signal: ctrl.signal, stage, stats }),
           deadline,
         ]);
         if (!current()) return;
-        if (!select(room, [...(cached?.questions || []), ...next.questions]))
-          fail();
-        batch = await store.save(key, next);
+        const accepted = next.questions.filter((q) => !flags.has(q.id));
+        if (!accepted.length) fail();
+        // Keep usable cards even after an incomplete batch. Never retry by itself.
+        const saved = await store.save(key, { ...next, questions: accepted });
+        if (!current()) return;
+        questions = combine(saved);
+        titles = saved.titles;
+        if (!select(room, questions)) fail();
       }
-      if (!current()) return;
-      if (!select(room, batch.questions)) fail();
-      job.titles = batch.titles;
-      job.questions = batch.questions;
+      stats.pool = questions.length;
+      job.titles = titles;
+      job.questions = questions;
       stage("ready");
     } catch (err) {
       if (!current()) return;
       job.failedStage = job.stage;
+      if (Number.isInteger(err?.status)) stats.http = err.status;
       job.error = [
+        "customFresh",
         "customLimit",
         "customQuality",
         "customBlocked",
@@ -236,7 +279,10 @@ function createCustom({
       stage("error");
     } finally {
       clearTimeout(timer);
-      if (charged) active--;
+      if (charged) {
+        active--;
+        pending.delete(key);
+      }
       if (current()) job.controller = null;
       ctrl.abort();
     }

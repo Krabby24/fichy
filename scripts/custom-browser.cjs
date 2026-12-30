@@ -122,6 +122,14 @@ const generate = async ({ stage, level, title }) => {
     await h.waitForSelector(".share-theme");
     await h.locator(".results-actions .button-primary").click();
     await h.waitForSelector("#retry");
+    assert.equal(jobs, 1);
+    await h.locator(".preparation form button").click();
+    await h.waitForFunction(() =>
+      document
+        .querySelector(".custom-status")
+        .innerText.includes("Mancano carte"),
+    );
+    assert.equal(jobs, 2);
     await h.locator(".preparation .button-link").click();
     await h.waitForSelector(".preparation", { state: "detached" });
     assert.equal(await h.innerText(".room-code"), code);

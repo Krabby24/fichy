@@ -310,3 +310,82 @@ test("Custom: protected topic, host transfer, abort and start Classic in the sam
   assert.equal(c.v.code, a.session.code);
   assert.equal(c.v.custom, undefined);
 });
+for (const title of ["Harry Potter", "Disney"])
+  test(
+    "Custom offline: six rounds, safe rematch and shared source for " + title,
+    async (t) => {
+      const { createCustom } = require("../custom");
+      let calls = 0;
+      const custom = createCustom({
+        folder: null,
+        generate: async () => {
+          calls++;
+          throw Error("unexpected");
+        },
+      });
+      const {
+        clients: [host, guest],
+      } = await setup(t, 2, [], true, custom, { title, level: "fan" });
+      await until(() => host.v?.custom?.stage === "ready");
+      await host.send("start");
+      const history = new Set();
+      let nums = 0;
+      for (let i = 1; i <= 6; i++) {
+        await until(
+          () =>
+            host.v.phase === "answering" &&
+            guest.v.round === i &&
+            guest.v.phase === "answering",
+        );
+        history.add(host.v.fact);
+        nums += Number(host.v.numeric);
+        for (const c of [host, guest]) await c.send("answer", { answer: "99" });
+        await until(
+          () => guest.v.phase === "betting" && host.v.phase === "betting",
+        );
+        for (const c of [host, guest]) await c.send("bet", { bets: {} });
+        await until(
+          () => guest.v.phase === "results" && host.v.phase === "results",
+        );
+        assert.equal(host.v.results.source, guest.v.results.source);
+        assert.ok(host.v.results.source.startsWith("https://"));
+        await host.send("next");
+      }
+      assert.equal(nums, 3);
+      assert.equal(history.size, 6);
+      await until(() => host.v.phase === "gameover");
+      await host.send("start");
+      await until(() => host.v.custom.error === "customFresh");
+      assert.equal(calls, 0);
+    },
+  );
+test("Custom: late guest with history cannot trigger spending via start", async (t) => {
+  const { createCustom } = require("../custom");
+  const { token } = require("../questions");
+  let calls = 0;
+  const custom = createCustom({
+    folder: null,
+    generate: async () => {
+      calls++;
+      throw Error("unexpected");
+    },
+  });
+  const {
+    clients: [host],
+    game,
+    client,
+  } = await setup(t, 1, [], true, custom, { title: "Disney", level: "expert" });
+  await until(() => host.v.custom?.stage === "ready");
+  const history = game.rooms
+    .get(host.session.code)
+    .custom.questions.map((q) => token(q.id));
+  await client().send("join", {
+    name: "Tom",
+    code: host.session.code,
+    history,
+  });
+  await until(() => host.v.players.length === 2);
+  await host.send("start");
+  await until(() => host.v.custom.error === "customFresh");
+  assert.equal(calls, 0);
+});

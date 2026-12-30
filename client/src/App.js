@@ -1407,6 +1407,7 @@ function ResultsScreen({
           </span>
           <h1>{allShown ? correctAnswer : question || t.revealedAnswers}</h1>
           {allShown && hint && <p>{hint}</p>}
+          {custom && allShown && !results.source && <small>{t.aiFact}</small>}
           {custom && allShown && results.source && (
             <a
               className="fact-source"

@@ -56,6 +56,7 @@ function createGame({
   const voting = (r) =>
     r.phase === "answering" &&
     !r.swapped &&
+    (!r.custom || r.spares.some((q) => q.numeric === r.q.numeric)) &&
     Date.now() - r.started < 10000 &&
     !Object.keys(r.answers).length;
   function emit(r, only) {
@@ -140,10 +141,16 @@ function createGame({
       r.custom = null;
     }
   }
-  function prepare(r, s, config) {
+  function prepare(r, s, config, cacheOnly = false, refill = false) {
     const attempts = r.custom?.attempts || 0;
     cancel(r);
-    r.custom = { settings: config, attempts, author: r.host };
+    r.custom = {
+      settings: config,
+      attempts,
+      author: r.host,
+      cacheOnly,
+      refill,
+    };
     const job = r.custom,
       start = Date.now();
     custom.prepare(r, s.handshake.address, emit).then(() => {
@@ -153,6 +160,7 @@ function createGame({
           level: config.level,
           status: job.error || job.stage,
           failedStage: job.failedStage,
+          ...job.stats,
           ms: Date.now() - start,
         });
     });
@@ -407,7 +415,7 @@ function createGame({
           if (!config) return ack("customTopic");
           r.active = Date.now();
           ack(null);
-          return prepare(r, s, config);
+          return prepare(r, s, config, false, true);
         }
       }
       if (type === "avatar" && r.phase === "lobby") {
@@ -472,13 +480,13 @@ function createGame({
             r.results = null;
             r.active = Date.now();
             ack(null);
-            return prepare(r, s, r.custom.settings);
+            return prepare(r, s, r.custom.settings, true);
           }
           // Guests can join after the first draft. Recheck every history at start.
           customDeck = select(r, r.custom.questions);
           if (!customDeck) {
             ack(null);
-            return prepare(r, s, r.custom.settings);
+            return prepare(r, s, r.custom.settings, true);
           }
         }
         for (const x of Object.values(r.players)) {

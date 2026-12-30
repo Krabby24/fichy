@@ -16,79 +16,48 @@ const room = () => ({
   custom: { settings: subject, attempts: 0 },
 });
 const stages = () => {};
-function fake({ uncited = false, blocked = false } = {}) {
+function fake({
+  limit = 10,
+  blocked = false,
+  partial = false,
+  broken = false,
+  mode = "completed",
+} = {}) {
   const calls = [];
   const loc = (fn) => Object.fromEntries(languages.map((l) => [l, fn(l)]));
-  const rows = Array.from({ length: 16 }, (_, i) => ({
+  const rows = Array.from({ length: limit }, (_, i) => ({
     fact: "record " + i,
     angle: "section " + i,
-    kind: i < 6 ? "count" : i < 8 ? "year" : "term",
-    question: "Question " + i + "?",
-    hint: "Detail " + i,
-    answer: i < 8 ? String(i + 1990) : "Option" + i,
-    alternatives: i < 8 ? ["2007", "2008", "2009"] : ["A", "B", "C"],
+    kind: i % 2 ? "term" : "count",
+    questions: loc((l) => l + " Question " + i + "?"),
+    options:
+      i % 2
+        ? ["Option" + i, "A", "B", "C"].map((x) =>
+            languages.map((l) => x + " " + l).join("|"),
+          )
+        : [String(i + 1990), "2007", "2008", "2009"],
   }));
+  if (broken) {
+    rows[6].questions.es = "It is 1996?";
+    rows[7].options.pop();
+    rows[8].options[0] = "2007";
+  }
   function reply(body) {
     if (body.model === "omni-moderation-latest")
-      return { results: [body.input].flat().map(() => ({ flagged: blocked })) };
-    const input = JSON.parse(body.input);
-    const schema = body.text?.format?.name;
-    let data;
-    if (schema === "subject")
-      data = { allowed: true, titles: loc((l) => "Formula 1 " + l) };
-    else if (schema === "drafts") data = { items: rows };
-    else if (schema === "review")
-      data = {
-        reviews: input.facts.map((f) => ({
-          id: f.id,
-          score: 95,
-          supported: f.id !== 1,
-          unique: true,
-        })),
-      };
-    else if (schema === "localization") {
-      const l = languages.find((l) =>
-        body.instructions.includes("item to " + l + "."),
-      );
-      data = {
-        items: input.map(({ id, question, hint, answers }) => ({
-          id,
-          question: l + " " + question,
-          hint,
-          answers: answers.map((a) => a + " " + l),
-        })),
-      };
-    } else {
-      const annotations = [];
-      let text = "";
-      for (const row of input) {
-        assert.deepEqual(Object.keys(row).sort(), ["id", "question"]);
-        text += "Q" + row.id + ": " + rows[row.id - 1].answer + " ";
-        if (!uncited)
-          annotations.push({
-            type: "url_citation",
-            start_index: text.length,
-            end_index: text.length + 3,
-            url: "https://example.org/source/" + row.id,
-            title: "Source",
-          });
-        text += "[1]\n";
-      }
       return {
-        object: "response",
-        status: "completed",
-        output: [
-          { type: "web_search_call", status: "completed" },
-          {
-            type: "message",
-            content: [{ type: "output_text", text, annotations }],
-          },
-        ],
+        results: body.input.map((_, i) => ({
+          flagged: blocked || (partial && i === 10),
+        })),
       };
-    }
+    const data = {
+      allowed: true,
+      titles: loc((l) => "Formula 1 " + l),
+      items: rows,
+    };
     return {
       object: "response",
-      status: "completed",
+      status: mode,
+      usage: { input_tokens: 1000, output_tokens: 2800 },
       output: [
         {
           type: "message",
@@ -115,33 +84,82 @@ function fake({ uncited = false, blocked = false } = {}) {
   });
   return { calls, generate: provider(sdk) };
 }
-test("custom: moderation, blind lookup, editorial rejection, six languages and correct card identity", async () => {
+test("custom: exactly one generation without tools, localization and correct card identity", async () => {
   const { calls, generate } = fake();
-  const api = createCustom({ generate, folder: null });
   const r = room();
-  await api.prepare(r, "local", stages);
+  await createCustom({ generate, folder: null }).prepare(r, "ip", stages);
   assert.equal(r.custom.stage, "ready");
-  assert.equal(r.custom.questions.length, 15);
-  assert.ok(
-    calls
-      .find((c) => c.text?.format.name === "drafts")
-      .instructions.includes("dedicated experts"),
-  );
-  const q = r.custom.questions.find((q) => q.answer === "Option10");
-  assert.equal(q.source, "https://example.org/source/11");
-  assert.equal(label(q, "A it", "en"), "A");
-  const pool = cards(q, { a: "Option10 it", b: "Option10 es" });
+  assert.equal(calls.length, 3);
+  const [before, request, after] = calls;
+  assert.equal(before.model, "omni-moderation-latest");
+  assert.equal(after.model, before.model);
+  assert.equal(request.tools, undefined);
+  assert.ok(request.max_output_tokens <= 6500);
+  assert.equal(request.store, false);
+  assert.equal(request.text.format.strict, true);
+  assert.match(request.instructions, /dedicated experts/);
+  assert.equal(r.custom.stats.output, 2800);
+  const q = r.custom.questions.find((q) => q.answer === "Option1 en");
+  assert.equal(q.source, undefined);
+  assert.equal(label(q, "A it", "en"), "A en");
+  const pool = cards(q, { a: "Option1 it", b: "Option1 es" });
   assert.equal(pool.length, 4);
   assert.deepEqual(pool.find((c) => c.isCorrect).authors, ["a", "b"]);
   const { deck, spares } = select(r, r.custom.questions);
   assert.equal(deck.filter((q) => q.numeric).length, 3);
-  assert.equal(spares.filter((q) => q.numeric).length, 1);
-  assert.equal(new Set([...deck, ...spares].map((q) => q.angle)).size, 8);
-  r.players.a = { history: new Set(deck.map((q) => token(q.id))) };
-  const next = select(r, r.custom.questions);
-  assert.ok(next.deck.every((q) => !deck.includes(q)));
+  assert.equal(spares.length, 2);
 });
-test("custom: no unsupported questions, rejected topics never trigger search", async () => {
+test("custom: three bad cards and a flagged one still leave a playable 3+3", async () => {
+  const { calls, generate } = fake({ broken: true, partial: false, limit: 9 });
+  const r = room();
+  await createCustom({ generate, folder: null }).prepare(r, "ip", stages);
+  assert.equal(r.custom.stage, "ready");
+  const { deck, spares } = select(r, r.custom.questions);
+  assert.equal(deck.length, 6);
+  assert.equal(spares.length, 0);
+  assert.equal(calls.length, 3);
+  const other = fake({ partial: true });
+  const second = room();
+  await createCustom({ generate: other.generate, folder: null }).prepare(
+    second,
+    "ip",
+    stages,
+  );
+  assert.equal(second.custom.questions.length, 9);
+  assert.ok(!second.custom.questions.some((q) => q.answer === "Option9 en"));
+});
+test("custom: Harry Potter and Disney, both levels, zero API traffic, history and flags respected", async () => {
+  const { calls, generate } = fake();
+  const api = createCustom({ generate, folder: null, daily: 0 });
+  const ids = new Set();
+  for (const title of ["Harry Potter", "Disney"])
+    for (const level of ["fan", "expert"]) {
+      const r = room();
+      r.custom.settings = { title, level };
+      await api.prepare(r, "ip", stages);
+      assert.equal(r.custom.stage, "ready");
+      const { deck, spares } = select(r, r.custom.questions);
+      assert.equal(deck.filter((q) => q.numeric).length, 3);
+      assert.equal(spares.length, 2);
+      for (const q of [...deck, ...spares]) {
+        assert.ok(!ids.has(q.id));
+        ids.add(q.id);
+        assert.ok(q.source.startsWith("https://"));
+        for (const l of languages) assert.ok(q.variants[l].question);
+      }
+      r.players.a = { history: new Set(deck.map((q) => token(q.id))) };
+      await api.prepare(r, "ip", stages);
+      assert.equal(r.custom.error, "customFresh");
+      delete r.players.a;
+      await api.flag(deck[0].id);
+      await api.prepare(r, "ip", stages);
+      assert.equal(r.custom.stage, "ready");
+      assert.ok(!r.custom.questions.includes(deck[0]));
+    }
+  assert.equal(ids.size, 32);
+  assert.deepEqual(calls, []);
+});
+test("custom: blocked topics, malformed output and short batches never auto-retry", async () => {
   for (const s of [
     "  ",
     "<script>",
@@ -159,15 +177,23 @@ test("custom: no unsupported questions, rejected topics never trigger search", a
     "Sci-fi",
   ])
     assert.equal(topic(s), s);
-  for (const opts of [{ blocked: true }, { uncited: true }]) {
+  for (const opts of [
+    { blocked: true },
+    { limit: 5 },
+    { mode: "incomplete" },
+  ]) {
     const { calls, generate } = fake(opts),
       r = room();
     await createCustom({ generate, folder: null }).prepare(r, "ip", stages);
     assert.equal(
       r.custom.error,
-      opts.blocked ? "customBlocked" : "customQuality",
+      opts.blocked
+        ? "customBlocked"
+        : opts.mode
+          ? "customUnavailable"
+          : "customQuality",
     );
-    if (opts.blocked) assert.equal(calls.length, 1);
+    assert.equal(calls.filter((x) => x.text).length, opts.blocked ? 0 : 1);
   }
 });
 test("custom: archive survives restart; different difficulty cannot reuse it or bypass job budget", async (t) => {
