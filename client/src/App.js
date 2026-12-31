@@ -1,3 +1,4 @@
+import { Reveal, AnswerDeck } from "./Reveal";
 import {
   Mode,
   Preparation,
@@ -396,7 +397,6 @@ function PlayerList({
   t,
   deltas,
   ranked = false,
-  accountNodes,
   visibleCount,
 }) {
   return (
@@ -441,17 +441,7 @@ function PlayerList({
               {formatDelta(deltas[p.id])}
             </span>
           ) : null}
-          <span
-            className="player-account"
-            ref={
-              accountNodes
-                ? (node) => {
-                    if (node) accountNodes.current.set(p.id, node);
-                    else accountNodes.current.delete(p.id);
-                  }
-                : undefined
-            }
-          >
+          <span className="player-account">
             <Balance amount={p.fiches} t={t} />
           </span>
         </li>
@@ -1159,87 +1149,6 @@ function useReducedMotion() {
   return reduced;
 }
 
-function getPayoutRoutes(pool) {
-  return pool.flatMap((c) =>
-    Object.entries(c.payouts).map(([recipient, amount]) => ({
-      answerId: c.id,
-      recipient,
-      amount,
-      correct: c.isCorrect,
-    })),
-  );
-}
-
-function playPayoutFlights(layer, cards, accounts, routes) {
-  if (!layer || typeof layer.animate !== "function") return () => {};
-  const origin = layer.getBoundingClientRect();
-  const viewport = document.documentElement.clientHeight;
-  const animations = [];
-  const visible = (box) =>
-    box.width > 0 && box.bottom > 4 && box.top < viewport - 4;
-  routes.forEach((route, routeIndex) => {
-    const from = cards.get(route.answerId)?.getBoundingClientRect();
-    const target = accounts.get(route.recipient);
-    const to = target?.getBoundingClientRect();
-    if (!to || !visible(to)) return;
-    const count = Math.min(
-      route.amount > 3 ? 3 : route.amount,
-      Math.max(1, Math.floor(24 / routes.length)),
-    );
-    const at = (box, axis) =>
-      axis === "x"
-        ? box.left + box.width / 2 - origin.left
-        : box.top + box.height / 2 - origin.top;
-    const local = !from || !visible(from);
-    const x = local ? at(to, "x") - 20 : at(from, "x");
-    const y = local ? at(to, "y") + 13 : at(from, "y");
-    const dx = at(to, "x") - x,
-      dy = at(to, "y") - y;
-    const arc = Math.min(
-      50,
-      Math.max(21, (Math.abs(dx) + Math.abs(dy)) * 0.14),
-    );
-    for (let i = 0; i < count; i += 1) {
-      const chip = document.createElement("span");
-      chip.className = `payout-particle ${route.correct ? "payout-correct" : "payout-bluff"}`;
-      chip.style.left = `${x}px`;
-      chip.style.top = `${y}px`;
-      layer.appendChild(chip);
-      const move = (px, py, turn, size) =>
-        `translate(calc(-50% + ${px}px), calc(-50% + ${py}px)) rotate(${turn}deg) scale(${size})`;
-      const anim = chip.animate(
-        [
-          { opacity: 0, transform: move(0, 0, 0, 0.65) },
-          {
-            opacity: 1,
-            transform: move(dx * 0.22 + (i - 1) * 9, dy * 0.22 - arc, 65, 1),
-            offset: 0.28,
-          },
-          {
-            opacity: 1,
-            transform: move(dx * 0.76, dy * 0.76 - arc * 0.56, 180, 0.92),
-            offset: 0.78,
-          },
-          { opacity: 0, transform: move(dx, dy, 280, 0.45) },
-        ],
-        {
-          duration: 475,
-          delay: Math.min(routeIndex * 28, 142) + i * 48,
-          easing: "ease-out",
-          fill: "both",
-        },
-      );
-      anim.onfinish = () => chip.remove();
-      animations.push([anim, chip]);
-    }
-  });
-  return () =>
-    animations.forEach(([animation, chip]) => {
-      animation.cancel();
-      chip.remove();
-    });
-}
-
 function RoundLoadingScreen({ t, roomCode, round, total }) {
   return (
     <Table
@@ -1266,6 +1175,7 @@ function RoundLoadingScreen({ t, roomCode, round, total }) {
 }
 
 function ResultsScreen({
+  elapsed = 0,
   custom,
   onFlag,
   flagged,
@@ -1281,8 +1191,6 @@ function ResultsScreen({
   const {
     correctAnswer,
     hint,
-    pool,
-    bets,
     deltas,
     players,
     round,
@@ -1291,71 +1199,23 @@ function ResultsScreen({
     highlights = [],
   } = results;
 
-  const [sequence, setSequence] = useState({ shown: 0, phase: "cards" });
-  const [skipped, setSkipped] = useState(false);
+  const [finished, finish] = useState(false);
   const reduced = useReducedMotion();
-  const cards = useRef(new Map());
-  const accounts = useRef(new Map());
-  const layer = useRef(null);
-  const revealOrder = React.useMemo(
-    () => [
-      ...pool.filter((answer) => !answer.isCorrect),
-      ...pool.filter((answer) => answer.isCorrect),
-    ],
-    [pool],
-  );
-  // Card IDs and payout routes are fixed for the round, even if labels change.
-  const [routes] = useState(() => getPayoutRoutes(pool, bets, players));
-  const bypass = reduced || skipped;
-  const allShown = bypass || sequence.shown >= pool.length;
-  const settled = bypass || sequence.phase === "settled";
   const myDelta = deltas[myId] || 0;
-
-  useEffect(() => {
-    if (bypass) return undefined;
-    const jobs = [];
-    let clearFlights = () => {};
-    const lastFlip = 180 + Math.max(0, pool.length - 1) * 125;
-    for (let i = 0; i < pool.length; i += 1) {
-      jobs.push(
-        window.setTimeout(
-          () => (fx("turn"), setSequence({ shown: i + 1, phase: "cards" })),
-          180 + i * 125,
-        ),
-      );
-    }
-    const payAt = lastFlip + 420;
-    if (routes.length) {
-      jobs.push(
-        window.setTimeout(() => {
-          setSequence({ shown: pool.length, phase: "payout" });
-          fx("payout");
-          clearFlights = playPayoutFlights(
-            layer.current,
-            cards.current,
-            accounts.current,
-            routes,
-          );
-        }, payAt),
-      );
-    }
-    jobs.push(
-      window.setTimeout(
-        () => setSequence({ shown: pool.length, phase: "settled" }),
-        payAt + (routes.length ? 740 : 0),
-      ),
+  if (!finished && !reduced)
+    return (
+      <Table
+        t={t}
+        className="table-results table-showdown"
+        roomCode={roomCode}
+        label={t.round + " " + round + "/" + total}
+      >
+        <Reveal
+          {...{ results, startingPlayers, question, myId, t, elapsed }}
+          onDone={finish}
+        />
+      </Table>
     );
-    return () => {
-      jobs.forEach(window.clearTimeout);
-      clearFlights();
-    };
-  }, [bypass, pool.length, routes]);
-
-  const handleNext = () => {
-    if (!settled) return;
-
-    onNext();
-  };
   const renderHighlightText = (highlight) => {
     if (highlight.type === "bluff_success")
       return (
@@ -1375,20 +1235,6 @@ function ResultsScreen({
   const board = [...players].sort((a, b) => b.fiches - a.fiches);
   const me = board.find((p) => p.id === myId);
   const position = board.findIndex((p) => p.fiches === me.fiches) + 1;
-  const initialBalances = new Map(
-    (startingPlayers || []).map((player) => [player.id, player.fiches]),
-  );
-  const shownPlayers = settled
-    ? board
-    : [...startingPlayers]
-        .map((player) => ({
-          ...player,
-          fiches:
-            initialBalances.get(player.id) ??
-            Math.max(0, player.fiches - (deltas[player.id] || 0)),
-        }))
-        .sort((a, b) => b.fiches - a.fiches);
-
   return (
     <Table
       t={t}
@@ -1398,17 +1244,15 @@ function ResultsScreen({
     >
       <div
         className="round-show"
-        data-cinematic={!bypass}
-        data-stage={settled ? "settled" : sequence.phase}
+        data-cinematic={!reduced}
+        data-stage="settled"
       >
         <div className="reveal">
-          <span className="eyebrow">
-            {allShown ? t.answerWas : t.tableVerdict}
-          </span>
-          <h1>{allShown ? correctAnswer : question || t.revealedAnswers}</h1>
-          {allShown && hint && <p>{hint}</p>}
-          {custom && allShown && !results.source && <small>{t.aiFact}</small>}
-          {custom && allShown && results.source && (
+          <span className="eyebrow">{t.answerWas}</span>
+          <h1>{correctAnswer}</h1>
+          {hint && <p>{hint}</p>}
+          {custom && !results.source && <small>{t.aiFact}</small>}
+          {custom && results.source && (
             <a
               className="fact-source"
               href={results.source}
@@ -1421,36 +1265,25 @@ function ResultsScreen({
           <div className="reveal-delta" aria-live="polite">
             <Avatar
               id={me.avatar}
-              className={
-                settled
-                  ? myDelta > 0
-                    ? "cheer"
-                    : myDelta < 0
-                      ? "oops"
-                      : ""
-                  : ""
-              }
+              className={myDelta > 0 ? "cheer" : myDelta < 0 ? "oops" : ""}
             />
             <strong>{t.you}</strong>
-            {settled && (
-              <>
-                <span
-                  className={
-                    "delta " +
-                    (myDelta > 0 ? "delta-pos" : myDelta < 0 ? "delta-neg" : "")
-                  }
-                >
-                  {formatDelta(myDelta)}
-                </span>
-                <span className="my-position">
-                  {t.position}{" "}
-                  <strong>
-                    {position}
-                    {t.locale.startsWith("it") ? "°" : ""} / {board.length}
-                  </strong>
-                </span>
-              </>
-            )}
+
+            <span
+              className={
+                "delta " +
+                (myDelta > 0 ? "delta-pos" : myDelta < 0 ? "delta-neg" : "")
+              }
+            >
+              {formatDelta(myDelta)}
+            </span>
+            <span className="my-position">
+              {t.position}{" "}
+              <strong>
+                {position}
+                {t.locale.startsWith("it") ? "°" : ""} / {board.length}
+              </strong>
+            </span>
           </div>
         </div>
         <div className="actions results-actions">
@@ -1458,93 +1291,36 @@ function ResultsScreen({
             <button
               type="button"
               className="button button-primary"
-              onClick={handleNext}
-              disabled={!settled}
+              onClick={onNext}
             >
               {isLastRound ? t.finalResults : t.nextRound}
             </button>
           ) : (
             <p className="muted">{t.waitingHost}</p>
           )}
-          {!settled && (
-            <button
-              type="button"
-              className="button button-link"
-              onClick={() => setSkipped(true)}
-            >
-              {t.skipAnimation}
-            </button>
-          )}
         </div>
         <div className="result-grid cinematic-grid">
           <section className="result-section answer-reveal-section">
             <h2 className="section-title">{t.revealedAnswers}</h2>
-            <ul className="revealed-list flip-deck">
-              {pool.map((ans, i) => {
-                const stake = Object.values(bets || {}).reduce(
-                  (sum, slip) => sum + (parseInt(slip?.[ans.id], 10) || 0),
-                  0,
-                );
-                const open =
-                  bypass || revealOrder.indexOf(ans) < sequence.shown;
-                return (
-                  <li
-                    key={ans.id}
-                    className={
-                      ans.isCorrect ? "flip-wrap result-correct" : "flip-wrap"
-                    }
-                    data-open={open}
-                    ref={(node) => {
-                      if (node) cards.current.set(ans.id, node);
-                      else cards.current.delete(ans.id);
-                    }}
-                  >
-                    <div className="result-flip">
-                      <div
-                        className="result-face result-back"
-                        aria-hidden="true"
-                      >
-                        <span>♠</span>
-                        <small>{String.fromCharCode(65 + i)}</small>
-                      </div>
-                      <div
-                        className="result-face result-front"
-                        aria-hidden={!open}
-                      >
-                        <strong className="answer-text">{ans.text}</strong>
-                        {ans.authorName && <small>{ans.authorName}</small>}
-                        {ans.isCorrect && (
-                          <small className="answer-verdict">
-                            ✓ {t.correct}
-                          </small>
-                        )}
-                        {stake > 0 && <Balance amount={stake} t={t} />}
-                      </div>
-                    </div>
-                  </li>
-                );
-              })}
-            </ul>
+            <AnswerDeck t={t} results={results} />
           </section>
           <section className="result-section payout-accounts">
             <h2 className="section-title">{t.chipAccounts}</h2>
-            {settled && results.allIns.length > 0 && (
+            {results.allIns.length > 0 && (
               <div className="all-in-show">
                 ALL-IN · {formatNameList(results.allIns, t.locale)}
               </div>
             )}
             <PlayerList
-              players={shownPlayers}
+              players={board}
               myId={myId}
               t={t}
               ranked
-              deltas={settled ? deltas : undefined}
-              accountNodes={accounts}
+              deltas={deltas}
             />
           </section>
         </div>
-        <div className="payout-layer" aria-hidden="true" ref={layer} />
-        {settled && highlights.length > 0 && (
+        {highlights.length > 0 && (
           <section className="result-section">
             <h2 className="section-title">{t.roundHighlights}</h2>
             <ul className="highlights">
@@ -1557,22 +1333,19 @@ function ResultsScreen({
             </ul>
           </section>
         )}
-        {settled && (
-          <>
-            {results.refills.length > 0 && (
-              <p>
-                {results.refills.join(", ")} · +3 {t.refill}
-              </p>
-            )}
-            <button
-              className="button button-link"
-              disabled={flagged}
-              onClick={onFlag}
-            >
-              {flagged ? "✓" : t.report}
-            </button>
-          </>
+
+        {results.refills.length > 0 && (
+          <p>
+            {results.refills.join(", ")} · +3 {t.refill}
+          </p>
         )}
+        <button
+          className="button button-link"
+          disabled={flagged}
+          onClick={onFlag}
+        >
+          {flagged ? "✓" : t.report}
+        </button>
       </div>
     </Table>
   );
@@ -1989,6 +1762,7 @@ export default function App() {
       return (
         <ResultsScreen
           {...props}
+          elapsed={v.revealElapsed}
           results={v.results}
           flagged={v.flagged}
           onFlag={() => send("flag")}

@@ -266,7 +266,6 @@ button.chip:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1p
   height: 100%; display: grid; grid-template: 1fr / minmax(0, 1fr);
   transform-style: preserve-3d;
 }
-.round-show[data-cinematic=true] .result-flip { transition: transform 410ms cubic-bezier(.22,.72,.29,1); }
 .flip-wrap[data-open=true] .result-flip { transform: rotateY(180deg); }
 .result-face {
   grid-area: 1 / 1; display: grid; align-content: center; justify-items: center; gap: 3px;
@@ -287,17 +286,6 @@ button.chip:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1p
 .result-front .balance { font-size: .7rem; }
 .player-account { flex: none; }
 .payout-layer { position: absolute; inset: 0; z-index: 5; pointer-events: none; overflow: clip; }
-.payout-particle {
-  --payout-color: var(--chip-ochre);
-  --payout-edge: var(--chip-ochre-edge);
-  position: absolute; display: grid; place-items: center; width: 23px; height: 23px; opacity: 0;
-  border: 1px solid var(--payout-edge); border-radius: 50%; box-shadow: 0 2px var(--payout-edge);
-  background: repeating-conic-gradient(var(--chip-inlay) 0deg 19deg, var(--payout-color) 19deg 60deg);
-}
-.payout-bluff { --payout-color: var(--chip-red); --payout-edge: var(--chip-red-edge); }
-.payout-particle::after { content: ""; width: 54%; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--payout-color); background: var(--chip-inlay); }
-
-/* Keep the ranking in its normal order; uncover its rows from bottom to top. */
 .final-ceremony h1 { text-wrap: balance; }
 .final-ceremony .player[data-rank-visible=false] { visibility: hidden; }
 .final-ceremony[data-cinematic=true] .player[data-rank-visible=true] { animation: rank-arrive 380ms cubic-bezier(.2,.76,.34,1.17) both; }

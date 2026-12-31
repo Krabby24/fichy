@@ -117,6 +117,7 @@ function createGame({
         }));
       if (r.phase === "results")
         Object.assign(view, {
+          revealElapsed: Math.max(0, Date.now() - r.revealedAt),
           results: {
             ...r.results,
             correctAnswer: localized.answer,
@@ -217,6 +218,7 @@ function createGame({
       clearTimeout(r.timer);
       r.phase = "results";
       r.deadline = 0;
+      r.revealedAt = Date.now();
       r.results = settle(r);
 
       const human = r.results.pool.filter(

@@ -65,7 +65,11 @@
     "source": "Fonte",
     "shareTheme": "Condividi il tema",
     "customFresh": "Non ci sono sei carte nuove per tutti. L’host può generarne altre o passare a Classic.",
-    "aiFact": "Risposta generata dall’IA · Può contenere errori"
+    "aiFact": "Risposta generata dall’IA · Può contenere errori",
+    "bluffCard": "Bluff",
+    "gotYou": "% vi ha fregati!",
+    "gotGroup": "% vi hanno fregati!",
+    "lastCard": "E la risposta giusta è…"
   },
   "en": {
     "seen": "Seen it? Swap",
@@ -133,7 +137,11 @@
     "source": "Source",
     "shareTheme": "Share topic",
     "customFresh": "Not enough unseen cards for everyone. The host can generate more or switch to Classic.",
-    "aiFact": "AI-generated answer · May contain errors"
+    "aiFact": "AI-generated answer · May contain errors",
+    "bluffCard": "Bluff",
+    "gotYou": "% fooled you!",
+    "gotGroup": "% fooled you!",
+    "lastCard": "And the answer is…"
   },
   "es": {
     "seen": "¿Ya la viste? Cambiar",
@@ -292,7 +300,11 @@
     "source": "Fuente",
     "shareTheme": "Compartir tema",
     "customFresh": "No quedan seis cartas nuevas para todos. El anfitrión puede generar más o cambiar a Classic.",
-    "aiFact": "Respuesta de IA · Puede contener errores"
+    "aiFact": "Respuesta de IA · Puede contener errores",
+    "bluffCard": "Farol",
+    "gotYou": "¡% os ha engañado!",
+    "gotGroup": "¡% os han engañado!",
+    "lastCard": "Y la respuesta es…"
   },
   "fr": {
     "seen": "Déjà vue ? Changer",
@@ -451,7 +463,11 @@
     "source": "Source",
     "shareTheme": "Partager le thème",
     "customFresh": "Pas assez de cartes inédites pour tous. L’hôte peut en générer ou passer en mode Classic.",
-    "aiFact": "Réponse générée par IA · Erreur possible"
+    "aiFact": "Réponse générée par IA · Erreur possible",
+    "bluffCard": "Bluff",
+    "gotYou": "% vous a eus !",
+    "gotGroup": "% vous ont eus !",
+    "lastCard": "Et la bonne réponse est…"
   },
   "de": {
     "seen": "Schon gesehen? Wechseln",
@@ -610,7 +626,11 @@
     "source": "Quelle",
     "shareTheme": "Thema teilen",
     "customFresh": "Zu wenige neue Karten für alle. Der Host kann weitere erstellen oder zu Classic wechseln.",
-    "aiFact": "KI-Antwort · Fehler möglich"
+    "aiFact": "KI-Antwort · Fehler möglich",
+    "bluffCard": "Bluff",
+    "gotYou": "% hat euch erwischt!",
+    "gotGroup": "% haben euch erwischt!",
+    "lastCard": "Die richtige Antwort ist…"
   },
   "pt-BR": {
     "seen": "Já viu? Trocar",
@@ -769,6 +789,10 @@
     "source": "Fonte",
     "shareTheme": "Compartilhar tema",
     "customFresh": "Não há seis cartas novas para todos. O anfitrião pode gerar mais ou mudar para Classic.",
-    "aiFact": "Resposta gerada por IA · Pode conter erros"
+    "aiFact": "Resposta gerada por IA · Pode conter erros",
+    "bluffCard": "Blefe",
+    "gotYou": "% enganou vocês!",
+    "gotGroup": "% enganaram vocês!",
+    "lastCard": "E a resposta certa é…"
   }
 }
