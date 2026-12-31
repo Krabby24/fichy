@@ -293,7 +293,41 @@ button.chip:not(:disabled):active { transform: translateY(3px); box-shadow: 0 1p
 .winner-stage { position: relative; min-height: 143px; margin-top: 15px; display: grid; place-items: center; isolation: isolate; }
 .winner-banner { position: relative; z-index: 1; display: grid; justify-items: center; gap: 1px; width: 100%; padding: 9px; text-align: center; }
 .winner-banner > strong { color: var(--ink-on-table); font-size: clamp(1.35rem, 5vw, 2.1rem); line-height: 1.13; overflow-wrap: anywhere; min-width: 0; max-width: 100%; }
-.winner-crown { color: var(--action-primary); font: 700 2.85rem/.95 Georgia, serif; text-shadow: 0 0 18px var(--art-glint); }
+.table-final .winner-stage {
+  min-height: calc(clamp(104px, 18svh, 150px) + 108px);
+  margin-top: 6px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.winner-banner {
+  grid-template-columns: minmax(0, 1fr);
+}
+.winner-crown {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  justify-items: center;
+  width: min(100%, calc(var(--columns) * clamp(104px, 18svh, 150px)));
+  background: radial-gradient(ellipse closest-side, #ffe1854d, transparent);
+  margin-bottom: 5px;
+}
+.winner-crown .avatar {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  filter: drop-shadow(0 6px 5px #06171288);
+}
+.winner-crown:has(:nth-child(5)) {
+  width: min(100%, 32svh, 300px);
+}
+.final-ceremony .results-actions {
+  margin: 8px 0 20px;
+  justify-content: center;
+}
+.final-ceremony .results-actions .button-primary {
+  flex: 1 1 100%;
+  min-height: 52px;
+  font-size: 1.08rem;
+}
+.final-exit { margin-top: 20px; text-align: center; }
 .winner-stage[data-celebrate=true] .winner-banner { animation: champion-enter 670ms cubic-bezier(.15,.78,.27,1.16) both; }
 .winner-rays { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .winner-rays span { position: absolute; left: 50%; top: 48%; width: 7px; height: 4px; border-radius: 3px; background: var(--action-primary); opacity: 0; animation: champion-rays 760ms ease-out var(--ray-delay) both; }

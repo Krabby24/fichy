@@ -1,6 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Avatar } from "./Avatars";
-import { fx } from "./extras";
+import { fx } from "./effects";
 import { planReveal } from "./reveal-plan.mjs";
 
 function Bettors({ people, bets, card, t }) {
@@ -208,11 +208,13 @@ function Transfers({ root, plan, start, results, initial, t, myId, paying }) {
     function tick() {
       const ms = performance.now() - start - plan.payAt;
       let count = 0;
+      let justLanded = false;
       for (const [j, f] of plan.flights.entries()) {
         const node = pieces[j];
         const u = (ms - f.delay) / f.duration;
         if (u >= 1) {
           count++;
+          if (ms - f.delay - f.duration < 95) justLanded = true;
           node.style.opacity = 0;
           continue;
         }
@@ -237,6 +239,7 @@ function Transfers({ root, plan, start, results, initial, t, myId, paying }) {
           ")";
       }
       if (count !== previous) {
+        if (justLanded) fx("land");
         previous = count;
         setArrivals(count);
       }

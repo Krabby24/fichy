@@ -28,7 +28,7 @@ export function planReveal({ pool }) {
   const crowded = pool.length > 6;
   for (const [index, c] of order.entries()) {
     if (c.isCorrect) {
-      frames.push({ at, phase: "hold", shown: index });
+      frames.push({ at, phase: "hold", shown: index, sound: "hold" });
       at += 730;
     }
     frames.push({
@@ -43,7 +43,7 @@ export function planReveal({ pool }) {
       phase: c.isCorrect ? "truth" : "face",
       shown: index + 1,
       card: c.id,
-      sound: c.isCorrect ? "win" : null,
+      sound: c.isCorrect ? "win" : paid(c) ? "bluff" : null,
     });
     at += c.isCorrect
       ? 1660

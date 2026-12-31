@@ -18,7 +18,8 @@ import {
   remember,
   useMusic,
 } from "./table";
-import { Invite, Prizes, unlock, fx } from "./extras";
+import { Invite, Prizes } from "./extras";
+import { unlock, fx, silence, onVisibilityChange } from "./effects";
 const invite =
   new URLSearchParams(location.search)
     .get("room")
@@ -414,7 +415,7 @@ function PlayerList({
               ? true
               : undefined
           }
-          className={`player${p.id === myId ? " is-me" : ""}${ranked && i === 0 ? " is-first" : ""}`}
+          className={`player${p.id === myId ? " is-me" : ""}${ranked && p.fiches === players[0].fiches ? " is-first" : ""}`}
         >
           {ranked && (
             <span className="player-rank">
@@ -643,14 +644,14 @@ function HomeScreen({
             >
               {t.joinRoom}
             </button>
-          </div>
-          <div className="home-extras">
             <AvatarButton
               current={avatar}
               onChoose={onChoose}
               t={t}
               onOpenChange={setChoosing}
             />
+          </div>
+          <div className="home-extras">
             <button
               type="button"
               className="button button-link"
@@ -894,6 +895,7 @@ function AnswerScreen({
     event.preventDefault();
     if (!answer.trim() || submitted) return;
 
+    fx("seal");
     onSubmit(answer.trim());
   };
   return (
@@ -973,7 +975,7 @@ function BettingScreen({
   const remaining = myFiches - totalBet;
 
   const addBet = (answerId, amount) => {
-    fx("chip");
+    fx(amount === remaining ? "allIn" : "chip");
     setBets((prev) => {
       if (
         myFiches - Object.values(prev).reduce((sum, bet) => sum + bet, 0) <
@@ -984,6 +986,7 @@ function BettingScreen({
     });
   };
   const removeBet = (answerId) => {
+    fx("undo");
     setBets((prev) => {
       const n = { ...prev };
       delete n[answerId];
@@ -993,6 +996,7 @@ function BettingScreen({
   const handleSubmit = () => {
     if (submitted) return;
 
+    fx("seal");
     onSubmitBets(bets);
   };
 
@@ -1104,7 +1108,10 @@ function BettingScreen({
               <button
                 type="button"
                 className="button button-quiet"
-                onClick={() => setBets({})}
+                onClick={() => {
+                  fx("undo");
+                  setBets({});
+                }}
                 disabled={!totalBet}
               >
                 {t.resetBets}
@@ -1371,25 +1378,35 @@ function GameOverScreen({
   const bypass = reduced || skipped;
   const visibleCount = bypass ? ranking.length : shown;
   const finished = visibleCount >= ranking.length;
+  const top = ranking[0];
+  const winners = ranking.filter((player) => player.fiches === top.fiches);
   const spotlight =
     visibleCount > 0 && !finished
       ? ranking[ranking.length - visibleCount]
-      : undefined;
-  const top = ranking[0];
-  const winners = top
-    ? ranking.filter((player) => player.fiches === top.fiches)
-    : [];
+      : null;
+  const place = spotlight
+    ? ranking.findIndex((p) => p.fiches === spotlight.fiches) + 1
+    : 1;
   const winnerNames = formatNameList(
     winners.map((player) => player.name),
     t.locale,
   );
   useEffect(() => {
     if (bypass) return undefined;
-    const timers = ranking.map((_, index) =>
-      window.setTimeout(() => setShown(index + 1), 240 + index * 380),
+    // Everyone tied for first enters together; never announce a winner as runner-up.
+    const steps = ranking.length - winners.length + 1;
+    const timers = Array.from({ length: steps }, (_, index) =>
+      window.setTimeout(
+        () => setShown(index + 1 === steps ? ranking.length : index + 1),
+        240 + index * 480 + (index && index + 1 === steps ? 280 : 0),
+      ),
     );
     return () => timers.forEach(window.clearTimeout);
-  }, [bypass, ranking]);
+  }, [bypass, ranking, winners.length]);
+  useEffect(() => {
+    if (finished) fx("champion");
+    else if (shown) fx("rank");
+  }, [finished, shown]);
   return (
     <Table t={t} label={t.gameFinished} className="table-entry table-final">
       <div className="final-ceremony" data-cinematic={!bypass}>
@@ -1405,17 +1422,21 @@ function GameOverScreen({
               key={spotlight.id}
               aria-hidden="true"
             >
-              <span className="eyebrow">
-                #{ranking.length - visibleCount + 1}
-              </span>
+              <span className="eyebrow">#{place}</span>
               <strong>{spotlight.name}</strong>
               <Balance amount={spotlight.fiches} t={t} />
             </div>
           )}
           {finished && top && (
             <div className="winner-banner" role="status">
-              <span className="winner-crown" aria-hidden="true">
-                <Mascot mood="winner" />
+              <span
+                className="winner-crown"
+                aria-hidden="true"
+                style={{ "--columns": Math.min(4, winners.length) }}
+              >
+                {winners.map((winner) => (
+                  <Avatar key={winner.id} id={winner.avatar} />
+                ))}
               </span>
               <span className="eyebrow">
                 {winners.length > 1 ? t.sharedVictory : t.winnerLabel}
@@ -1438,15 +1459,6 @@ function GameOverScreen({
             </div>
           )}
         </div>
-        <PlayerList
-          players={ranking}
-          myId={myId}
-          t={t}
-          ranked
-          visibleCount={visibleCount}
-        />
-        {finished && custom && <ShareTheme info={custom} t={t} />}
-        {finished && <Prizes top={winnerNames} t={t} list={awards} />}
         <div className="actions results-actions">
           {isHost ? (
             <button
@@ -1464,14 +1476,6 @@ function GameOverScreen({
           ) : (
             <p className="muted">{t.waitingRematch}</p>
           )}
-          <button
-            type="button"
-            className="button button-quiet"
-            onClick={onLeave}
-            disabled={rematching}
-          >
-            {t.backHome}
-          </button>
           {!finished && (
             <button
               type="button"
@@ -1481,6 +1485,25 @@ function GameOverScreen({
               {t.skipAnimation}
             </button>
           )}
+        </div>
+        <PlayerList
+          players={ranking}
+          myId={myId}
+          t={t}
+          ranked
+          visibleCount={visibleCount}
+        />
+        {finished && custom && <ShareTheme info={custom} t={t} />}
+        {finished && <Prizes top={winnerNames} t={t} list={awards} />}
+        <div className="final-exit">
+          <button
+            type="button"
+            className="button button-quiet"
+            onClick={onLeave}
+            disabled={rematching}
+          >
+            {t.backHome}
+          </button>
         </div>
       </div>
     </Table>
@@ -1616,8 +1639,7 @@ export default function App() {
           deal(true);
           arrival = setTimeout(() => deal(false), 650);
         }
-        if (v.phase === "betting") fx("deal");
-        if (v.phase === "gameover") fx("win");
+        if (v.phase === "betting") fx("spread");
       }
       if (v.phase === "lobby" && prev && v.players.length > prev.players.length)
         fx("join");
@@ -1638,6 +1660,8 @@ export default function App() {
     });
     s.connect();
     window.addEventListener("pointerdown", unlock);
+    window.addEventListener("keydown", unlock);
+    document.addEventListener("visibilitychange", onVisibilityChange);
     return () => {
       ref.current = null;
       s.removeAllListeners();
@@ -1645,6 +1669,9 @@ export default function App() {
       clearInterval(timer);
       clearTimeout(arrival);
       window.removeEventListener("pointerdown", unlock);
+      window.removeEventListener("keydown", unlock);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      silence();
     };
   }, []);
   useEffect(() => {
@@ -1829,7 +1856,10 @@ export default function App() {
               onClick={() => {
                 localStorage.fichyQuiet = quiet ? "no" : "yes";
                 mute(!quiet);
-                if (quiet) fx("chip");
+                if (quiet) {
+                  unlock();
+                  fx("chip");
+                } else silence();
               }}
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">

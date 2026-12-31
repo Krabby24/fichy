@@ -186,6 +186,36 @@ const { chromium } = require("playwright");
       console.log("Round", round);
     }
     await h.locator(".winner-crown").waitFor();
+    for (const page of pages) {
+      await page.waitForSelector(".winner-crown img");
+      const correct = await page.evaluate(() => {
+        const champions = [...document.querySelectorAll(".winner-crown img")];
+        const first = [...document.querySelectorAll(".players .player")].filter(
+          (row) => Number(row.querySelector(".player-rank").textContent) === 1,
+        );
+        return (
+          champions.length === first.length &&
+          champions.every(
+            (img, i) =>
+              img.src === first[i].querySelector("img").src &&
+              img.width > first[i].querySelector("img").width,
+          )
+        );
+      });
+      if (!correct) throw Error("Winner portrait doesn't match rank");
+    }
+    const rematch = h.locator(".results-actions .button-primary");
+    if (
+      !(await rematch.evaluate(
+        (button) =>
+          button.getBoundingClientRect().bottom <=
+          Math.min(
+            innerHeight,
+            document.querySelector(".players").getBoundingClientRect().top,
+          ),
+      ))
+    )
+      throw Error("Rematch not visible above rankings");
     await h.screenshot({ path: "final.png", fullPage: true });
     const download = h.waitForEvent("download");
     await h.locator(".prizes button").click();

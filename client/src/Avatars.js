@@ -1,5 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 
+import { fx } from "./effects";
+
 const key = "fichy.avatar";
 
 export function preferredAvatar() {
@@ -90,17 +92,11 @@ export function AvatarButton({ current, players, onChoose, t, onOpenChange }) {
         onClick={() => toggle(true)}
       >
         {current === null ? (
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-            aria-hidden="true"
-          >
-            <circle cx="12" cy="12" r="10" />
-            <path d="M8 14q4 5 8 0M9 9v1m6-1v1" />
-          </svg>
+          <span className="avatar-samples" aria-hidden="true">
+            <Avatar id={3} />
+            <Avatar id={1} />
+            <Avatar id={0} />
+          </span>
         ) : (
           <Avatar id={current} />
         )}
@@ -113,6 +109,7 @@ export function AvatarButton({ current, players, onChoose, t, onOpenChange }) {
           t={t}
           close={() => toggle(false)}
           choose={(id) => {
+            fx("avatar");
             onChoose(id);
             toggle(false);
           }}

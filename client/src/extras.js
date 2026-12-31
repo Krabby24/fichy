@@ -1,38 +1,5 @@
 import React, { useEffect, useState } from "react";
 import QRCode from "qrcode";
-let ctx;
-export function unlock() {
-  try {
-    ctx ??= new AudioContext();
-    if (ctx.state === "suspended") ctx.resume().catch(() => {});
-  } catch {}
-}
-// Short, synthesized impact sounds, no audio downloads.
-export function fx(type) {
-  if (!ctx || localStorage.fichyQuiet === "yes" || document.hidden) return;
-  const spec = {
-    chip: [1900, 0.055, 2],
-    deal: [640, 0.12, 3],
-    turn: [980, 0.07, 1],
-    payout: [2400, 0.085, 4],
-    tick: [730, 0.045, 1],
-    win: [3100, 0.18, 7],
-    join: [1150, 0.1, 2],
-  }[type];
-  const [hz, len, count] = spec;
-  for (let i = 0; i < count; i++) {
-    const when = ctx.currentTime + i * (type === "win" ? 0.09 : 0.055),
-      g = ctx.createGain(),
-      o = ctx.createOscillator();
-    o.frequency.setValueAtTime(hz * (0.9 + Math.random() * 0.2), when);
-    o.frequency.exponentialRampToValueAtTime(hz * 0.38, when + len);
-    g.gain.setValueAtTime(0.043, when);
-    g.gain.exponentialRampToValueAtTime(0.0001, when + len);
-    o.connect(g).connect(ctx.destination);
-    o.start(when);
-    o.stop(when + len);
-  }
-}
 export function Invite({ code, t }) {
   const url = location.origin + location.pathname + "?room=" + code;
   const [qr, setQR] = useState(""),
