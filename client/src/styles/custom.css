@@ -1,0 +1,292 @@
+.custom-fields {
+  display: grid;
+  min-width: 0;
+  gap: 9px;
+  margin-block: 8px;
+}
+.form:has(.custom-fields) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.custom-fields fieldset {
+  border: 0;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+.custom-fields legend {
+  font-weight: 650;
+  padding: 0 0 7px;
+}
+.custom-fields fieldset label {
+  position: relative;
+  cursor: pointer;
+  min-width: 0;
+}
+.custom-fields input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  min-height: 1px;
+  height: 1px;
+  padding: 0;
+}
+.custom-fields label > span {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  text-align: center;
+  padding: 10px 4px;
+  min-height: 44px;
+  height: 100%;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #09261e8a;
+  overflow-wrap: anywhere;
+  color: var(--ink-on-table);
+}
+.custom-fields input:checked + span {
+  background: linear-gradient(145deg, #335a3d, #163e30);
+  border-color: #ffcd7d;
+  box-shadow: inset 0 0 0 1px #ffcd7d;
+}
+.custom-fields input:focus-visible + span {
+  outline: 2px solid var(--action-focus);
+  outline-offset: 3px;
+}
+.custom-fields input:checked + span:after {
+  content: "✓";
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  color: #ffce80;
+  font-size: 0.95rem;
+}
+.custom-fields .level-choice input:checked + span:after {
+  display: none;
+}
+.mode-choice img,
+.mode-choice .sleuth {
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 3px #001c1744);
+}
+.mode-choice b {
+  font-size: 1.13rem;
+  letter-spacing: -0.03em;
+}
+.mode-choice small,
+.mode-help {
+  font-weight: 450;
+  color: var(--muted-on-table);
+}
+.mode-meta {
+  color: var(--action-focus);
+  font-weight: 700;
+}
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.suggestions button {
+  background: #12382d;
+  color: var(--ink-on-table);
+  font-size: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 6px 11px;
+  min-height: 35px;
+}
+.suggestions button[aria-pressed="true"] {
+  color: var(--action-focus);
+  border-color: #ffcd7d;
+}
+.preparation {
+  background: linear-gradient(120deg, #0d3228, #0b291f);
+  border-radius: 18px;
+  padding: 13px;
+  border: 1px solid #f6e8aa45;
+}
+.preparation > .button-link {
+  padding: 7px 0 0;
+}
+.preparation .form {
+  margin-top: 10px;
+}
+.custom-status {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+.custom-status small {
+  display: block;
+  color: #ffcf80;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+}
+.custom-status strong {
+  display: block;
+  font-size: 1.06rem;
+  line-height: 1.26;
+  overflow-wrap: anywhere;
+  margin: 3px 0;
+}
+.custom-status div span {
+  font-size: 0.9rem;
+  color: var(--muted-on-table);
+}
+.sleuth,
+.inspect {
+  display: block;
+  position: relative;
+}
+.custom-status .sleuth {
+  width: clamp(74px, 20vw, 105px);
+  margin-block: 8px;
+}
+.sleuth .avatar {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.lens-light {
+  position: absolute;
+  left: 54%;
+  top: 34%;
+  width: 26%;
+  height: 26%;
+  border-radius: 50%;
+  opacity: 0;
+  background: linear-gradient(
+    120deg,
+    transparent 35%,
+    #fff9 49%,
+    transparent 64%
+  );
+  background-size: 300% 100%;
+}
+.steps {
+  display: flex;
+  gap: 4px;
+  margin-top: 12px;
+}
+.steps i {
+  flex: 1;
+  background: #ffffff2e;
+  height: 4px;
+  border-radius: 4px;
+}
+.steps .active,
+.steps .done {
+  background: #ffcf80;
+}
+.fact-source {
+  display: inline-block;
+  color: var(--muted-on-card);
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+  padding-block: 5px;
+}
+.share-theme {
+  text-align: center;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .investigating .inspect {
+    transform-origin: 50% 91%;
+    animation: inspect 4.6s ease-in-out infinite;
+  }
+  .investigating .lens-light {
+    animation: glint 4.6s ease-in-out infinite;
+  }
+  .steps .active {
+    animation: searchlight 1.15s ease-in-out infinite alternate;
+  }
+}
+@keyframes inspect {
+  0%,
+  100% {
+    transform: translateX(-4px) rotate(-5deg);
+  }
+  17% {
+    transform: translateX(1px) rotate(4deg);
+  }
+  24%,
+  36% {
+    transform: translate(6px, -3px) rotate(10deg) scale(1.09);
+  }
+  51% {
+    transform: rotate(0);
+  }
+  61% {
+    transform: scale(1.05, 0.93);
+  }
+  67% {
+    transform: translateY(-8px) rotate(-6deg);
+  }
+  73% {
+    transform: scale(1.04, 0.95);
+  }
+  84% {
+    transform: rotate(-8deg);
+  }
+}
+@keyframes glint {
+  0%,
+  19% {
+    opacity: 0;
+    background-position: 100% 0;
+  }
+  26% {
+    opacity: 1;
+  }
+  39%,
+  100% {
+    opacity: 0;
+    background-position: 0 0;
+  }
+}
+@keyframes searchlight {
+  from {
+    opacity: 0.3;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (max-width: 680px) {
+  .form:has(.custom-fields) > .button-primary {
+    width: 100%;
+    margin-top: 0;
+  }
+  .mode-choice img,
+  .mode-choice .sleuth {
+    width: 50px;
+    height: 50px;
+  }
+  .custom-fields label > span {
+    padding: 7px 3px;
+    font-size: 0.91rem;
+  }
+  .custom-fields .mode-choice small {
+    font-size: 0.74rem;
+  }
+  .custom-fields {
+    margin-block: 3px;
+    gap: 7px;
+  }
+  .suggestions button {
+    font-size: 0.77rem;
+    padding-inline: 8px;
+  }
+  .custom-status strong {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,99 @@
+import React, { useEffect, useState } from "react";
+import QRCode from "qrcode";
+export function Invite({ code, t }) {
+  const url = location.origin + location.pathname + "?room=" + code;
+  const [qr, setQR] = useState(""),
+    [msg, set] = useState("");
+  useEffect(() => {
+    QRCode.toDataURL(url, { width: 264, margin: 3, color: { dark: "#102e25" } })
+      .then(setQR)
+      .catch(() => {});
+  }, [url]);
+  async function send(share) {
+    try {
+      if (share && navigator.share) {
+        await navigator.share({ title: "Fichy", url });
+        return;
+      }
+      await navigator.clipboard.writeText(share ? url : code);
+      set(t.copied);
+    } catch (e) {
+      if (e.name !== "AbortError") set(share ? url : code);
+    }
+  }
+  return (
+    <div className="invite">
+      {qr && <img src={qr} alt="QR" width="132" height="132" />}
+      <div>
+        <button className="button button-quiet" onClick={() => send(false)}>
+          {t.copy}
+        </button>
+        <button className="button button-primary" onClick={() => send(true)}>
+          {t.share}
+        </button>
+        <p role="status">{msg}</p>
+      </div>
+    </div>
+  );
+}
+export function Prizes({ list, t, top }) {
+  const labels = { ...t, correct: t.correctPrize };
+  const lines = list.map((a) =>
+    a.field === "rival"
+      ? t.highlightBluff(a.name, a.other) + " ×" + a.times
+      : labels[a.field] +
+        " · " +
+        a.name +
+        " · " +
+        a.value +
+        (a.field === "accuracy" ? "%" : ""),
+  );
+  async function share() {
+    const c = document.createElement("canvas");
+    c.width = 1080;
+    c.height = 1920;
+    const g = c.getContext("2d");
+    g.fillStyle = "#10352b";
+    g.fillRect(0, 0, c.width, c.height);
+    function line(text, y, size, color = "#fff4df") {
+      g.textAlign = "center";
+      g.fillStyle = color;
+      g.font = "bold " + size + "px system-ui";
+      g.fillText(text, 540, y, 960);
+    }
+    line("Fichy.", 210, 100, "#e5bd75");
+    line(t.tableSpoken.toUpperCase(), 445, 38);
+    line(top, 600, 108, "#e5bd75");
+    lines.forEach((s, i) => line(s, 840 + i * 125, 49));
+    const mascot = document.querySelector(".mascot.winner");
+    if (mascot?.naturalWidth) g.drawImage(mascot, 428, 1490, 224, 220);
+    line(location.host, 1810, 45, "#e5bd75");
+    c.toBlob(async (blob) => {
+      if (!blob) return;
+      const file = new File([blob], "Fichy.png", { type: "image/png" });
+      try {
+        if (navigator.canShare?.({ files: [file] })) {
+          await navigator.share({ files: [file] });
+          return;
+        }
+      } catch (e) {
+        if (e.name === "AbortError") return;
+      }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = file.name;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+    });
+  }
+  return (
+    <section className="prizes">
+      {lines.map((s, i) => (
+        <p key={i}>{s}</p>
+      ))}
+      <button className="button button-quiet" onClick={share}>
+        {t.shareResult}
+      </button>
+    </section>
+  );
+}
